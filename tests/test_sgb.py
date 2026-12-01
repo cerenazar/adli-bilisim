@@ -93,3 +93,18 @@ def test_baslangic_tarihi_son_kayittan_bir_gun_once(con, tmp_path):
     sunucu = SahteSunucu({("PH", "domain"): [kayit(1, date="2026-11-30 23:10:00")]})
     sgb.topla(con, tmp_path / "ham", getter=sunucu, uyku=lambda s: None)
     assert sgb.baslangic_tarihi(con, "PH", "domain", 3) == "2026-11-29"
+
+
+def test_json_olmayan_yanit_delil_olarak_saklanir(con, tmp_path):
+    waf = b"<html>Request blocked</html>"
+    with pytest.raises(RuntimeError, match="JSON değil"):
+        sgb.topla(con, tmp_path / "ham", getter=lambda url: (200, waf), uyku=lambda s: None)
+    sha, = con.execute("SELECT sha256 FROM ham_yanit").fetchone()
+    assert sha == hashlib.sha256(waf).hexdigest()
+
+
+def test_son_denemeden_sonra_beklemez():
+    bekleyisler = []
+    with pytest.raises(RuntimeError, match="3 denemede"):
+        sgb.saygili_get("u", getter=lambda url: (503, b""), uyku=bekleyisler.append, deneme=3)
+    assert bekleyisler == [10.0, 20.0]

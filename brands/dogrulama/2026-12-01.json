@@ -1,5 +1,5 @@
 {
-  "kontrol_utc": "2026-12-01T19:06:40Z",
+  "kontrol_utc": "2026-12-01T20:47:42Z",
   "sonuclar": [
     {
       "alan_adi": "turkiye.gov.tr",
@@ -127,7 +127,7 @@
     {
       "alan_adi": "vakifbank.com.tr",
       "ip": [
-        "195.142.202.197"
+        "195.142.200.234"
       ],
       "http_durum": 200,
       "son_url": "https://www.vakifbank.com.tr/tr",
@@ -412,6 +412,224 @@
       "baslik": "Error",
       "marka": "whatsapp",
       "baslikta_marka_var": false
+    },
+    {
+      "alan_adi": "enabiz.gov.tr",
+      "ip": [
+        "212.175.172.9"
+      ],
+      "http_durum": 200,
+      "son_url": "https://enabiz.gov.tr/Account/Login?_st=1",
+      "baslik": "e-Nabız",
+      "marka": "enabiz",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "gib.gov.tr",
+      "ip": [
+        "212.133.164.183",
+        "212.133.164.6"
+      ],
+      "http_durum": 200,
+      "son_url": "https://gib.gov.tr/",
+      "baslik": "Gelir İdaresi Başkanlığı",
+      "marka": "gib",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "uyap.gov.tr",
+      "ip": [
+        "212.175.130.123"
+      ],
+      "http_durum": 200,
+      "son_url": "https://uyap.gov.tr/",
+      "baslik": "UYAP Bilişim Sistemi",
+      "marka": "uyap",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "afad.gov.tr",
+      "ip": [
+        "2.58.140.36"
+      ],
+      "http_durum": 200,
+      "son_url": "https://afad.gov.tr/",
+      "baslik": "T.C. İçişleri Bakanlığı Afet ve Acil Durum Yönetimi Başkanlığı",
+      "marka": "afad",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "egm.gov.tr",
+      "ip": [
+        "2.58.141.248"
+      ],
+      "http_durum": 200,
+      "son_url": "https://egm.gov.tr/",
+      "baslik": "T.C. İçişleri Bakanlığı Emniyet Genel Müdürlüğü",
+      "marka": "egm",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "denizbank.com",
+      "ip": [
+        "195.85.255.162"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.denizbank.com/",
+      "baslik": "DenizBank",
+      "marka": "denizbank",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "qnb.com.tr",
+      "ip": [
+        "62.108.66.36"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.qnb.com.tr/",
+      "baslik": "QNB Bankacılık ve Finans Hizmetleri",
+      "marka": "qnb",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "enpara.com",
+      "ip": [
+        "62.108.91.30"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.enpara.com/",
+      "baslik": "Bankanın güzeli | Enpara",
+      "marka": "enpara",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "binance.com",
+      "ip": [
+        "13.196.130.125",
+        "57.180.161.254",
+        "57.182.189.81"
+      ],
+      "hata": "URLError: <urlopen error [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1032)>",
+      "marka": "binance",
+      "baslikta_marka_var": false
+    },
+    {
+      "alan_adi": "binance.tr",
+      "ip": [
+        "3.169.107.25",
+        "3.169.107.51",
+        "3.169.107.63",
+        "3.169.107.89"
+      ],
+      "hata": "URLError: <urlopen error [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1032)>",
+      "marka": "binance",
+      "baslikta_marka_var": false
+    },
+    {
+      "alan_adi": "paribu.com",
+      "ip": [
+        "104.18.4.98",
+        "104.18.5.98"
+      ],
+      "hata": "URLError: <urlopen error [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1032)>",
+      "marka": "paribu",
+      "baslikta_marka_var": false
+    },
+    {
+      "alan_adi": "turkishairlines.com",
+      "ip": [
+        "195.175.183.98",
+        "195.175.183.99",
+        "2a02:26f0:fa00::213:c139",
+        "2a02:26f0:fa00::213:c141"
+      ],
+      "hata": "TimeoutError: The read operation timed out",
+      "marka": "thy",
+      "baslikta_marka_var": false
+    },
+    {
+      "alan_adi": "suratkargo.com.tr",
+      "ip": [
+        "104.18.24.222",
+        "104.18.25.222"
+      ],
+      "http_durum": 200,
+      "son_url": "https://suratkargo.com.tr/",
+      "baslik": "Anasayfa",
+      "marka": "surat",
+      "baslikta_marka_var": false
+    },
+    {
+      "alan_adi": "hepsijet.com",
+      "ip": [
+        "92.45.19.71"
+      ],
+      "http_durum": 403,
+      "son_url": "https://www.hepsijet.com/",
+      "baslik": "Hepsiburada | Güvenlik",
+      "marka": "hepsijet",
+      "baslikta_marka_var": false
+    },
+    {
+      "alan_adi": "n11.com",
+      "ip": [
+        "34.49.226.209"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.n11.com:443/",
+      "baslik": "n11 - Aradığın Her Şey n11'de Seni Bekliyor!",
+      "marka": "n11",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "amazon.com.tr",
+      "ip": [
+        "3.253.179.206",
+        "3.254.238.56",
+        "3.254.239.182"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.amazon.com.tr/",
+      "baslik": "",
+      "marka": "amazon",
+      "baslikta_marka_var": false
+    },
+    {
+      "alan_adi": "bim.com.tr",
+      "ip": [
+        "104.18.14.91",
+        "104.18.15.91",
+        "2606:4700::6812:e5b",
+        "2606:4700::6812:f5b"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.bim.com.tr/",
+      "baslik": "Anasayfa - Bim A.Ş",
+      "marka": "bim",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "migros.com.tr",
+      "ip": [
+        "99.83.255.107"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.migros.com.tr:443/",
+      "baslik": "Migros Sanal Market | Online Market Alışverişi",
+      "marka": "migros",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "instagram.com",
+      "ip": [
+        "185.60.218.174",
+        "2a03:2880:f223:e5:face:b00c:0:4420"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.instagram.com/",
+      "baslik": "Instagram",
+      "marka": "instagram",
+      "baslikta_marka_var": true
     }
   ]
 }

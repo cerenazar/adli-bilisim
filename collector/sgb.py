@@ -21,6 +21,7 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import http.client
 import json
 import logging
 import sqlite3
@@ -107,7 +108,7 @@ def http_get(url: str, zaman_asimi: float = 60) -> tuple[int, bytes]:
     istek = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/json"})
     try:
         with urllib.request.urlopen(istek, timeout=zaman_asimi) as yanit:
-            return yanit.status, yanit.read()
+            return yanit.status, yanit.read()  # okuma sırasında kopma -> saygili_get yeniden dener
     except urllib.error.HTTPError as e:
         return e.code, e.read()
 
@@ -123,17 +124,19 @@ def saygili_get(
     for i in range(deneme):
         try:
             durum, govde = getter(url)
-        except (urllib.error.URLError, TimeoutError) as e:
-            durum, govde = -1, str(e).encode()
+        except (urllib.error.URLError, TimeoutError, ConnectionError, http.client.HTTPException) as e:
+            durum, govde = -1, f"{type(e).__name__}: {e}".encode()
         if durum == 200:
             return durum, govde
         if durum == 429 or durum >= 500 or durum == -1:
+            if i == deneme - 1:
+                break  # son denemeden sonra boşuna bekleme
             bekle = taban_bekleme * (2**i)
             log.warning("HTTP %s, %.0f sn bekleniyor (deneme %d/%d)", durum, bekle, i + 1, deneme)
             uyku(bekle)
             continue
         raise RuntimeError(f"Beklenmeyen HTTP {durum}: {govde[:200]!r}")
-    raise RuntimeError(f"{deneme} denemede başarısız: {url}")
+    raise RuntimeError(f"{deneme} denemede başarısız (son durum {durum}): {url}")
 
 
 def istek_url(desc: str, tur: str, date_gte: str, sayfa: int, sayfa_boyutu: int) -> str:
@@ -198,6 +201,14 @@ def baslangic_tarihi(con: sqlite3.Connection, desc: str, tur: str, varsayilan_gu
     return gun.strftime("%Y-%m-%d")
 
 
+class BozukYanit(RuntimeError):
+    """API 200 döndü ama gövde beklenen JSON değil. Gövde delil olarak saklanabilsin diye taşınır."""
+
+    def __init__(self, mesaj: str, url: str, durum: int, govde: bytes):
+        super().__init__(mesaj)
+        self.url, self.durum, self.govde = url, durum, govde
+
+
 def sayfalari_cek(desc: str, tur: str, date_gte: str, sayfa_boyutu: int,
                   getter: HttpGetter, uyku: Callable[[float], None], istek_arasi: float
                   ) -> Iterator[tuple[str, int, bytes, list[dict]]]:
@@ -206,10 +217,13 @@ def sayfalari_cek(desc: str, tur: str, date_gte: str, sayfa_boyutu: int,
     while True:
         url = istek_url(desc, tur, date_gte, sayfa, sayfa_boyutu)
         durum, govde = saygili_get(url, getter=getter, uyku=uyku)
-        veri = json.loads(govde)
+        try:
+            veri = json.loads(govde)
+        except ValueError as e:  # ör. araya giren bir güvenlik duvarının HTML sayfası
+            raise BozukYanit(f"Yanıt JSON değil: {e}", url, durum, govde) from e
         for alan in ("totalCount", "models", "page", "pageCount"):
-            if alan not in veri:
-                raise RuntimeError(f"Yanıt şeması değişmiş: '{alan}' alanı yok")
+            if not isinstance(veri, dict) or alan not in veri:
+                raise BozukYanit(f"Yanıt şeması değişmiş: '{alan}' alanı yok", url, durum, govde)
         modeller = veri["models"]
         yield url, durum, govde, modeller
         sayfa_sayisi = veri["pageCount"]
@@ -243,6 +257,8 @@ def topla(con: sqlite3.Connection, ham_klasor: Path, varsayilan_gun: int = 3, sa
         con.execute("UPDATE calisma SET bitis_utc=?, durum='tamam', yeni_kayit=? WHERE id=?",
                     (simdi_utc(), toplam_yeni, calisma_id))
     except Exception as e:
+        if isinstance(e, BozukYanit):  # beklenmeyen gövdeyi de delil olarak sakla
+            ham_kaydet(con, ham_klasor, calisma_id, e.url, e.durum, e.govde, 0, "bozuk")
         con.execute("UPDATE calisma SET bitis_utc=?, durum='hata', yeni_kayit=?, hata=? WHERE id=?",
                     (simdi_utc(), toplam_yeni, repr(e), calisma_id))
         con.commit()
@@ -259,7 +275,8 @@ def main() -> None:
     p.add_argument("--sayfa-boyutu", type=int, default=1000)
     p.add_argument("--istek-arasi", type=float, default=5.0, help="İstekler arası bekleme (sn)")
     a = p.parse_args()
-    logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
+    logging.Formatter.converter = time.gmtime  # günlükler UTC
+    logging.basicConfig(level=logging.INFO, format="%(asctime)sZ %(levelname)s %(message)s")
     con = db_ac(a.db)
     yeni = topla(con, a.ham, a.gun, a.sayfa_boyutu, istek_arasi=a.istek_arasi)
     toplam = con.execute("SELECT COUNT(*) FROM sgb_kayit").fetchone()[0]
