@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# --- Ham veri: KVKK ve 7545 gereği GitHub'a gitmez ---
+# Toplanan tüm ham veri (SQLite, API yanıtları, sayfa yakalamaları, loglar)
+data/
+# Ham API örnekleri (yerelde delil olarak tutulur)
+collector/raw_samples/
+# Anonimleştirilmemiş mesaj kaynakları
+messages/raw/
+
+# Proje dosyalarının kopyaları
+turkce-oltalama-proje/
+turkce-oltalama-proje.zip

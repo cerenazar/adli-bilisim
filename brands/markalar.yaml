@@ -1,0 +1,210 @@
+# Türk marka bilgi tabanı (H1: en az 15 kurum)
+#
+# resmi_alan_adlari : kurumun kendi alan adları. "dogrulama" alanı brands/dogrula.py tarafından
+#                     doldurulur (DNS + HTTPS + sayfa başlığı). Betik geçse bile son kontrolü
+#                     insan yapar: dogrulama.insan_onayi true yapılmadan alan adı "resmî" sayılmaz.
+# anahtar_sozcukler : mesaj metninde ve alan adında markayı yakalamak için (küçük harf, Türkçe
+#                     karakterli ve ASCII yazımlar birlikte).
+# tema              : kargo | hgs | edevlet | banka | operator | konut | eticaret | saglik | fatura
+#                     | uluslararasi (Türk olmayan ama Türk kullanıcıları hedef alan markalar)
+# logolar           : brands/logolar/<id>/ altına sonra eklenecek.
+
+markalar:
+  - id: edevlet
+    ad: e-Devlet Kapısı
+    tema: edevlet
+    resmi_alan_adlari: [turkiye.gov.tr]
+    anahtar_sozcukler: [e-devlet, edevlet, e devlet, türkiye.gov, turkiye-gov, turkiyegov]
+
+  - id: ptt
+    ad: PTT
+    tema: kargo
+    resmi_alan_adlari: [ptt.gov.tr, pttavm.com]
+    anahtar_sozcukler: [ptt, pttavm, ptt avm, ptt kargo, pttkargo, ptt ekspres, posta ve telgraf]
+
+  - id: hgs
+    ad: HGS (Hızlı Geçiş Sistemi)
+    tema: hgs
+    resmi_alan_adlari: [hgs.ptt.gov.tr]   # hgs.com.tr çözümlenmiyor (01.12.2026); HGS'yi PTT işletiyor
+    anahtar_sozcukler: [hgs, hızlı geçiş, hizli gecis, geçiş ücreti, gecis ucreti, ihlalli geçiş]
+
+  - id: kgm
+    ad: Karayolları Genel Müdürlüğü
+    tema: hgs
+    resmi_alan_adlari: [kgm.gov.tr]
+    anahtar_sozcukler: [kgm, karayolları, karayollari, otoyol]
+
+  - id: sgk
+    ad: Sosyal Güvenlik Kurumu
+    tema: edevlet
+    resmi_alan_adlari: [sgk.gov.tr]
+    anahtar_sozcukler: [sgk, sosyal güvenlik, sosyal guvenlik, prim borcu]
+
+  - id: ziraat
+    ad: Ziraat Bankası
+    tema: banka
+    resmi_alan_adlari: [ziraatbank.com.tr]
+    anahtar_sozcukler: [ziraat, ziraatbank, ziraat bankası, ziraatmobile, ziraat mobil]
+
+  - id: garanti
+    ad: Garanti BBVA
+    tema: banka
+    resmi_alan_adlari: [garantibbva.com.tr]
+    anahtar_sozcukler: [garanti, garantibbva, garanti bbva, bonus]
+
+  - id: isbank
+    ad: Türkiye İş Bankası
+    tema: banka
+    resmi_alan_adlari: [isbank.com.tr]
+    anahtar_sozcukler: [işbank, isbank, iş bankası, is bankasi, işcep, iscep, maximum]
+
+  - id: akbank
+    ad: Akbank
+    tema: banka
+    resmi_alan_adlari: [akbank.com]
+    anahtar_sozcukler: [akbank, axess]
+
+  - id: yapikredi
+    ad: Yapı Kredi
+    tema: banka
+    resmi_alan_adlari: [yapikredi.com.tr]
+    anahtar_sozcukler: [yapı kredi, yapikredi, yapi kredi, world card, worldcard]
+
+  - id: vakifbank
+    ad: VakıfBank
+    tema: banka
+    resmi_alan_adlari: [vakifbank.com.tr]
+    anahtar_sozcukler: [vakıfbank, vakifbank, vakıf bank, vakif bank]
+
+  - id: halkbank
+    ad: Halkbank
+    tema: banka
+    resmi_alan_adlari: [halkbank.com.tr]
+    anahtar_sozcukler: [halkbank, halk bankası, halk bankasi, paraf]
+
+  - id: teb
+    ad: Türk Ekonomi Bankası
+    tema: banka
+    resmi_alan_adlari: [teb.com.tr]
+    anahtar_sozcukler: [teb, türk ekonomi bankası, cepteteb]
+
+  - id: yurtici
+    ad: Yurtiçi Kargo
+    tema: kargo
+    resmi_alan_adlari: [yurticikargo.com]
+    anahtar_sozcukler: [yurtiçi, yurtici, yurtiçi kargo, yurticikargo]
+
+  - id: aras
+    ad: Aras Kargo
+    tema: kargo
+    resmi_alan_adlari: [araskargo.com.tr]
+    anahtar_sozcukler: [aras kargo, araskargo]
+
+  - id: mng
+    ad: MNG Kargo / DHL eCommerce
+    tema: kargo
+    resmi_alan_adlari: [mngkargo.com.tr, dhlecommerce.com.tr]   # mngkargo.com.tr -> dhlecommerce.com.tr yönleniyor (01.12.2026)
+    anahtar_sozcukler: [mng, mng kargo, mngkargo, dhl, dhl ecommerce]
+
+  - id: turkcell
+    ad: Turkcell
+    tema: operator
+    resmi_alan_adlari: [turkcell.com.tr]
+    anahtar_sozcukler: [turkcell, paycell]
+
+  - id: turktelekom
+    ad: Türk Telekom
+    tema: operator
+    resmi_alan_adlari: [turktelekom.com.tr]
+    anahtar_sozcukler: [türk telekom, turk telekom, turktelekom]
+
+  - id: vodafone
+    ad: Vodafone Türkiye
+    tema: operator
+    resmi_alan_adlari: [vodafone.com.tr]
+    anahtar_sozcukler: [vodafone]
+
+  - id: toki
+    ad: TOKİ
+    tema: konut
+    resmi_alan_adlari: [toki.gov.tr]
+    anahtar_sozcukler: [toki, sosyal konut, kura sonuçları]
+
+  - id: pazarama
+    ad: Pazarama
+    tema: eticaret
+    resmi_alan_adlari: [pazarama.com]
+    anahtar_sozcukler: [pazarama]
+
+  - id: mhrs
+    ad: MHRS / Sağlık Bakanlığı
+    tema: saglik   # 01.12.2026 taramasında "MHRS Online Randevu Sistemi" başlıklı oltalama sayfası bulundu
+    resmi_alan_adlari: [mhrs.gov.tr, saglik.gov.tr]
+    anahtar_sozcukler: [mhrs, merkezi hekim randevu, hekim randevu, sağlık bakanlığı, saglik bakanligi, e-nabız, enabiz]
+
+  # --- 01.12.2026 gece taramasında taklit edildiği görülen, sonradan eklenen markalar ---
+  - id: trendyol
+    ad: Trendyol
+    tema: eticaret   # trendyool.cc, trendyooll.com gibi yazım hatası (typosquat) alan adları görüldü
+    resmi_alan_adlari: [trendyol.com]
+    anahtar_sozcukler: [trendyol, trendyol go, trendyolgo]
+
+  - id: hepsiburada
+    ad: Hepsiburada
+    tema: eticaret   # "HepsiKredi" başlıklı oltalama sayfası görüldü
+    resmi_alan_adlari: [hepsiburada.com]
+    anahtar_sozcukler: [hepsiburada, hepsi burada, hepsikredi, hepsipay, hepsiexpress]
+
+  - id: a101
+    ad: A101
+    tema: eticaret
+    resmi_alan_adlari: [a101.com.tr]
+    anahtar_sozcukler: [a101, a 101, aldın aldın, aldin aldin]
+
+  - id: sahibinden
+    ad: sahibinden.com
+    tema: eticaret   # isahibinden.com.tr, sahiblndenkaskodestek.com görüldü
+    resmi_alan_adlari: [sahibinden.com]
+    anahtar_sozcukler: [sahibinden, sahibinden.com, s-param güvende, param güvende]
+
+  - id: tkgm
+    ad: Tapu ve Kadastro Genel Müdürlüğü
+    tema: edevlet    # *.web.app üzerinde 3 tapu temalı sayfa görüldü
+    resmi_alan_adlari: [tkgm.gov.tr]
+    anahtar_sozcukler: [tapu, tkgm, kadastro, web tapu, webtapu, tapu harcı, tapu harci]
+
+  - id: tarimkredi
+    ad: Tarım Kredi Kooperatifleri
+    tema: eticaret   # "Kooperatif Market" taklidi; market sitesinin resmî alan adı doğrulanmadı
+    resmi_alan_adlari: [tarimkredi.org.tr]
+    anahtar_sozcukler: [tarım kredi, tarim kredi, tarımkredi, kooperatif market, koop market, tarım kredi market]
+
+  - id: yesilirmak
+    ad: Yeşilırmak Elektrik (Çalık Enerji)
+    tema: fatura     # calik-yedas-yesilirmak-elektrik-dagitim-a-s.pages.dev görüldü (Samsun)
+    resmi_alan_adlari: [yesilirmakedas.com]   # başlık "YEDAŞ | Ana Sayfa", kayıt 2013 (01.12.2026). yedas.com.tr sertifika uyuşmuyor; yepas.com.tr başka şirket (ekmek)
+    anahtar_sozcukler: [yeşilırmak, yesilirmak, yedaş, yedas, çalık enerji, calik enerji]
+
+  - id: netflix
+    ad: Netflix
+    tema: uluslararasi
+    resmi_alan_adlari: [netflix.com]
+    anahtar_sozcukler: [netflix]
+
+  - id: spotify
+    ad: Spotify
+    tema: uluslararasi
+    resmi_alan_adlari: [spotify.com]
+    anahtar_sozcukler: [spotify]
+
+  - id: snapchat
+    ad: Snapchat
+    tema: uluslararasi
+    resmi_alan_adlari: [snapchat.com]
+    anahtar_sozcukler: [snapchat]
+
+  - id: whatsapp
+    ad: WhatsApp
+    tema: uluslararasi
+    resmi_alan_adlari: [whatsapp.com]
+    anahtar_sozcukler: [whatsapp, whats app]

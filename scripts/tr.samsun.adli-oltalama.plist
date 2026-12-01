@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Toplayıcı + sayfa yakalayıcıyı 2 saatte bir çalıştırır (yalnızca Mac açıkken).
+  Kurulum:   cp scripts/tr.samsun.adli-oltalama.plist ~/Library/LaunchAgents/
+             launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/tr.samsun.adli-oltalama.plist
+  Kaldırma:  launchctl bootout gui/$(id -u)/tr.samsun.adli-oltalama
+-->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>tr.samsun.adli-oltalama</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/zsh</string>
+    <string>/Users/cerenazar/Lessons/adli/adli-final/scripts/periyodik.sh</string>
+  </array>
+  <key>StartInterval</key>
+  <integer>7200</integer>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>StandardOutPath</key>
+  <string>/Users/cerenazar/Lessons/adli/adli-final/data/logs/launchd.out</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/cerenazar/Lessons/adli/adli-final/data/logs/launchd.err</string>
+</dict>
+</plist>
