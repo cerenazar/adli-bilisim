@@ -35,8 +35,8 @@ markalar:
     ad: Karayolları Genel Müdürlüğü
     tema: hgs
     resmi_alan_adlari: [kgm.gov.tr]
-    anahtar_sozcukler: [kgm, karayolları, karayollari]
-    zayif_sozcukler: [otoyol]
+    anahtar_sozcukler: [kgm, karayolları genel müdürlüğü]
+    zayif_sozcukler: [karayolları, otoyol]
 
   - id: sgk
     ad: Sosyal Güvenlik Kurumu
@@ -49,7 +49,8 @@ markalar:
     ad: Ziraat Bankası
     tema: banka
     resmi_alan_adlari: [ziraatbank.com.tr]
-    anahtar_sozcukler: [ziraat, ziraatbank, ziraat bankası, ziraatmobile, ziraat mobil]
+    anahtar_sozcukler: [ziraatbank, ziraat bankası, ziraatmobile, ziraat mobil, ziraat katılım]
+    zayif_sozcukler: [ziraat]   # "Ziraat Mühendisleri Odası" gibi kullanımlar var
 
   - id: garanti
     ad: Garanti BBVA
@@ -100,7 +101,7 @@ markalar:
     ad: Yurtiçi Kargo
     tema: kargo
     resmi_alan_adlari: [yurticikargo.com]
-    anahtar_sozcukler: [yurtiçi kargo, yurticikargo]
+    anahtar_sozcukler: [yurtiçi kargo, yurticikargo, yurt içi kargo]
     zayif_sozcukler: [yurtiçi]
 
   - id: aras
@@ -164,13 +165,14 @@ markalar:
     ad: Hepsiburada
     tema: eticaret   # "HepsiKredi" başlıklı oltalama sayfası görüldü
     resmi_alan_adlari: [hepsiburada.com]
-    anahtar_sozcukler: [hepsiburada, hepsi burada, hepsikredi, hepsipay, hepsiexpress]
+    anahtar_sozcukler: [hepsiburada, hepsikredi, hepsipay, hepsiexpress]
+    zayif_sozcukler: [hepsi burada]   # "indirimlerin hepsi burada"
 
   - id: a101
     ad: A101
     tema: eticaret
     resmi_alan_adlari: [a101.com.tr]
-    anahtar_sozcukler: [a101, a 101, aldın aldın, aldin aldin]
+    anahtar_sozcukler: [a101, aldın aldın]
 
   - id: sahibinden
     ad: sahibinden.com
@@ -190,7 +192,8 @@ markalar:
     ad: Tarım Kredi Kooperatifleri
     tema: eticaret   # "Kooperatif Market" taklidi; market sitesinin resmî alan adı doğrulanmadı
     resmi_alan_adlari: [tarimkredi.org.tr]
-    anahtar_sozcukler: [tarım kredi, tarımkredi, kooperatif market, koop market]
+    anahtar_sozcukler: [tarımkredi, tarım kredi kooperatif, kooperatif market, koop market]
+    zayif_sozcukler: [tarım kredi]   # "tarım kredisi" genel bir kredi türü
 
   - id: yesilirmak
     ad: Yeşilırmak Elektrik (Çalık Enerji)

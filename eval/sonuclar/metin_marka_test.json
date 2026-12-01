@@ -1,0 +1,585 @@
+{
+  "oltanom_bolum": "test",
+  "oltanom": {
+    "genel": {
+      "mesaj": 1434,
+      "iddia_edilen": 1339,
+      "dogru": 1339,
+      "kesinlik": 1.0,
+      "duyarlilik": 0.934,
+      "f1": 0.966
+    },
+    "eslenmeyen_kurumlar": [],
+    "phishing": {
+      "mesaj": 591,
+      "iddia_edilen": 591,
+      "dogru": 591,
+      "kesinlik": 1.0,
+      "duyarlilik": 1.0,
+      "f1": 1.0
+    },
+    "legitimate": {
+      "mesaj": 843,
+      "iddia_edilen": 748,
+      "dogru": 748,
+      "kesinlik": 1.0,
+      "duyarlilik": 0.887,
+      "f1": 0.94
+    },
+    "kanal_email": {
+      "mesaj": 275,
+      "iddia_edilen": 180,
+      "dogru": 180,
+      "kesinlik": 1.0,
+      "duyarlilik": 0.655,
+      "f1": 0.791
+    },
+    "kanal_sms": {
+      "mesaj": 1159,
+      "iddia_edilen": 1159,
+      "dogru": 1159,
+      "kesinlik": 1.0,
+      "duyarlilik": 1.0,
+      "f1": 1.0
+    },
+    "marka_bazinda": {
+      "instagram": {
+        "mesaj": 31,
+        "iddia_edilen": 0,
+        "dogru": 0,
+        "kesinlik": 0.0,
+        "duyarlilik": 0.0,
+        "f1": 0.0
+      },
+      "netflix": {
+        "mesaj": 35,
+        "iddia_edilen": 0,
+        "dogru": 0,
+        "kesinlik": 0.0,
+        "duyarlilik": 0.0,
+        "f1": 0.0
+      },
+      "whatsapp": {
+        "mesaj": 29,
+        "iddia_edilen": 0,
+        "dogru": 0,
+        "kesinlik": 0.0,
+        "duyarlilik": 0.0,
+        "f1": 0.0
+      },
+      "akbank": {
+        "mesaj": 58,
+        "iddia_edilen": 58,
+        "dogru": 58,
+        "kesinlik": 1.0,
+        "duyarlilik": 1.0,
+        "f1": 1.0
+      },
+      "amazon": {
+        "mesaj": 53,
+        "iddia_edilen": 53,
+        "dogru": 53,
+        "kesinlik": 1.0,
+        "duyarlilik": 1.0,
+        "f1": 1.0
+      },
+      "aras": {
+        "mesaj": 32,
+        "iddia_edilen": 32,
+        "dogru": 32,
+        "kesinlik": 1.0,
+        "duyarlilik": 1.0,
+        "f1": 1.0
+      },
+      "denizbank": {
+        "mesaj": 65,
+        "iddia_edilen": 65,
+        "dogru": 65,
+        "kesinlik": 1.0,
+        "duyarlilik": 1.0,
+        "f1": 1.0
+      },
+      "egm": {
+        "mesaj": 90,
+        "iddia_edilen": 90,
+        "dogru": 90,
+        "kesinlik": 1.0,
+        "duyarlilik": 1.0,
+        "f1": 1.0
+      },
+      "enpara": {
+        "mesaj": 67,
+        "iddia_edilen": 67,
+        "dogru": 67,
+        "kesinlik": 1.0,
+        "duyarlilik": 1.0,
+        "f1": 1.0
+      },
+      "garanti": {
+        "mesaj": 66,
+        "iddia_edilen": 66,
+        "dogru": 66,
+        "kesinlik": 1.0,
+        "duyarlilik": 1.0,
+        "f1": 1.0
+      },
+      "halkbank": {
+        "mesaj": 62,
+        "iddia_edilen": 62,
+        "dogru": 62,
+        "kesinlik": 1.0,
+        "duyarlilik": 1.0,
+        "f1": 1.0
+      },
+      "hepsiburada": {
+        "mesaj": 51,
+        "iddia_edilen": 51,
+        "dogru": 51,
+        "kesinlik": 1.0,
+        "duyarlilik": 1.0,
+        "f1": 1.0
+      },
+      "hepsijet": {
+        "mesaj": 35,
+        "iddia_edilen": 35,
+        "dogru": 35,
+        "kesinlik": 1.0,
+        "duyarlilik": 1.0,
+        "f1": 1.0
+      },
+      "isbank": {
+        "mesaj": 69,
+        "iddia_edilen": 69,
+        "dogru": 69,
+        "kesinlik": 1.0,
+        "duyarlilik": 1.0,
+        "f1": 1.0
+      },
+      "mng": {
+        "mesaj": 43,
+        "iddia_edilen": 43,
+        "dogru": 43,
+        "kesinlik": 1.0,
+        "duyarlilik": 1.0,
+        "f1": 1.0
+      },
+      "n11": {
+        "mesaj": 53,
+        "iddia_edilen": 53,
+        "dogru": 53,
+        "kesinlik": 1.0,
+        "duyarlilik": 1.0,
+        "f1": 1.0
+      },
+      "ptt": {
+        "mesaj": 32,
+        "iddia_edilen": 32,
+        "dogru": 32,
+        "kesinlik": 1.0,
+        "duyarlilik": 1.0,
+        "f1": 1.0
+      },
+      "qnb": {
+        "mesaj": 63,
+        "iddia_edilen": 63,
+        "dogru": 63,
+        "kesinlik": 1.0,
+        "duyarlilik": 1.0,
+        "f1": 1.0
+      },
+      "sgk": {
+        "mesaj": 75,
+        "iddia_edilen": 75,
+        "dogru": 75,
+        "kesinlik": 1.0,
+        "duyarlilik": 1.0,
+        "f1": 1.0
+      },
+      "surat": {
+        "mesaj": 30,
+        "iddia_edilen": 30,
+        "dogru": 30,
+        "kesinlik": 1.0,
+        "duyarlilik": 1.0,
+        "f1": 1.0
+      },
+      "trendyol": {
+        "mesaj": 43,
+        "iddia_edilen": 43,
+        "dogru": 43,
+        "kesinlik": 1.0,
+        "duyarlilik": 1.0,
+        "f1": 1.0
+      },
+      "turkcell": {
+        "mesaj": 38,
+        "iddia_edilen": 38,
+        "dogru": 38,
+        "kesinlik": 1.0,
+        "duyarlilik": 1.0,
+        "f1": 1.0
+      },
+      "turktelekom": {
+        "mesaj": 40,
+        "iddia_edilen": 40,
+        "dogru": 40,
+        "kesinlik": 1.0,
+        "duyarlilik": 1.0,
+        "f1": 1.0
+      },
+      "vakifbank": {
+        "mesaj": 60,
+        "iddia_edilen": 60,
+        "dogru": 60,
+        "kesinlik": 1.0,
+        "duyarlilik": 1.0,
+        "f1": 1.0
+      },
+      "vodafone": {
+        "mesaj": 34,
+        "iddia_edilen": 34,
+        "dogru": 34,
+        "kesinlik": 1.0,
+        "duyarlilik": 1.0,
+        "f1": 1.0
+      },
+      "yapikredi": {
+        "mesaj": 69,
+        "iddia_edilen": 69,
+        "dogru": 69,
+        "kesinlik": 1.0,
+        "duyarlilik": 1.0,
+        "f1": 1.0
+      },
+      "yurtici": {
+        "mesaj": 28,
+        "iddia_edilen": 28,
+        "dogru": 28,
+        "kesinlik": 1.0,
+        "duyarlilik": 1.0,
+        "f1": 1.0
+      },
+      "ziraat": {
+        "mesaj": 83,
+        "iddia_edilen": 83,
+        "dogru": 83,
+        "kesinlik": 1.0,
+        "duyarlilik": 1.0,
+        "f1": 1.0
+      }
+    },
+    "hata_turleri": [
+      [
+        "netflix -> nan",
+        35
+      ],
+      [
+        "instagram -> nan",
+        31
+      ],
+      [
+        "whatsapp -> nan",
+        29
+      ]
+    ],
+    "hata_ornekleri": [
+      {
+        "beklenen": "instagram",
+        "tahmin": NaN,
+        "metin": "Konu: Yeni giris bildirimi\n\nMerhaba Merve,\nHesabiniza Istanbul, Turkiye konumundan yeni bir cihazla giris yapildi. Bu sizseniz herhangi bir islem yapmaniza gerek yok. Degilseiz uygulamadaki Ayarlar > "
+      },
+      {
+        "beklenen": "netflix",
+        "tahmin": NaN,
+        "metin": "KONU: Yeni giris bildirimi\n\nMerhaba Ahmet,\nHesabiniza Istanbul, Turkiye konumundan yeni bir cihazla giris yapildi. Bu sizseniz herhangi bir islem yapmaniza gerek yok. Degilseniz uygulamadaki Ayarlar >"
+      },
+      {
+        "beklenen": "instagram",
+        "tahmin": NaN,
+        "metin": "Konu: Yeni giriş bildirimi\n\nMerhaba Ahmet,\nHesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar >"
+      },
+      {
+        "beklenen": "netflix",
+        "tahmin": NaN,
+        "metin": "Konu: Yeni giriş bildirimi\n\nMerhaba Mustafa,\nHesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz hrhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar "
+      },
+      {
+        "beklenen": "whatsapp",
+        "tahmin": NaN,
+        "metin": "Konu: Yeni giriş bildirimi\n\nMerhaba Ayşe,\nHesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değlseniz uygulamadaki Ayarlar > G"
+      },
+      {
+        "beklenen": "whatsapp",
+        "tahmin": NaN,
+        "metin": "Konu: Yeni giris bildirimi\n\nMerhaba Zeynep,\nHesabiniza Istanbul, Turkiye konumundan yeni bir cihazla giris yapildi. Bu sizseniz herangi bir islem yapmaniza gerek yok. Degilseniz uygulamadaki Ayarlar >"
+      },
+      {
+        "beklenen": "netflix",
+        "tahmin": NaN,
+        "metin": "Konu: Yeni giriş bildirimi\n\nMerhaba Merve,\nHesabınıza İstanbul, Türkye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > "
+      },
+      {
+        "beklenen": "whatsapp",
+        "tahmin": NaN,
+        "metin": "Konu: Yeni giriş bildirimi\n\nMerhaba Esra,\nHesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > "
+      },
+      {
+        "beklenen": "instagram",
+        "tahmin": NaN,
+        "metin": "Konu: Yeni giriş bildirimi\n\nMerhaba Merve,\nHesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar >"
+      },
+      {
+        "beklenen": "netflix",
+        "tahmin": NaN,
+        "metin": "KONU: Yeni giris bildirimi\n\nMerhaba Elif,\nHesabiniza Istanbul, Turkiye konumundan yeni bir cihazla giris yapildi. Bu sizseniz herhangi bir islem yapmaniza gerek yok. Degilseniz uygulamadaki Ayarlar > "
+      },
+      {
+        "beklenen": "instagram",
+        "tahmin": NaN,
+        "metin": "Konu: Yeni giriş bildirimi\n\nMerhaba Esra,\nHesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > "
+      },
+      {
+        "beklenen": "whatsapp",
+        "tahmin": NaN,
+        "metin": "Konu: Yeni giriş bildirimi\n\nMerhaba Fatma,\nHesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarar > "
+      },
+      {
+        "beklenen": "instagram",
+        "tahmin": NaN,
+        "metin": "Konu: Yeni giriş bildirimi\n\nMerhaba Hüseyin,\nHesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar"
+      },
+      {
+        "beklenen": "whatsapp",
+        "tahmin": NaN,
+        "metin": "Konu: Yeni giriş bildirimi\n\nMerhaba Emre,\nHesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > "
+      },
+      {
+        "beklenen": "netflix",
+        "tahmin": NaN,
+        "metin": "Konu: Yeni giriş bildirimi\n\nMerhaba Emine,\nHesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar >"
+      },
+      {
+        "beklenen": "instagram",
+        "tahmin": NaN,
+        "metin": "Konu: Yeni giriş bildirimi\n\nMerhaba Elif,\nHesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar > "
+      },
+      {
+        "beklenen": "netflix",
+        "tahmin": NaN,
+        "metin": "Konu: Yeni giriş bildirimi\n\nMerhaba Elif,\nHesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmaıza gerek yok. Değilseniz uygulamadaki Ayarlar > G"
+      },
+      {
+        "beklenen": "netflix",
+        "tahmin": NaN,
+        "metin": "Konu: Yeni giriş bildirimi\n\nMerhaba Fatma,\nHesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uyulamadaki Ayarlar > "
+      },
+      {
+        "beklenen": "instagram",
+        "tahmin": NaN,
+        "metin": "Konu: Yeni giriş bildirimi\n\nMerhaba Zeynep,\nHesabınıza İstanbul, Türkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar "
+      },
+      {
+        "beklenen": "instagram",
+        "tahmin": NaN,
+        "metin": "Konu: Yeni giriş bildirimi\n\nMerhaba Zeynep,\nHesabınıza İstanbul, Trkiye konumundan yeni bir cihazla giriş yapıldı. Bu sizseniz herhangi bir işlem yapmanıza gerek yok. Değilseniz uygulamadaki Ayarlar >"
+      }
+    ]
+  },
+  "imc25": {
+    "turkce_satir": 95,
+    "kapsamda": {
+      "mesaj": 56,
+      "iddia_edilen": 41,
+      "dogru": 41,
+      "kesinlik": 1.0,
+      "duyarlilik": 0.732,
+      "f1": 0.845
+    },
+    "kapsam_disi_satir": 39,
+    "kapsam_disinda_marka_iddiasi": [
+      [
+        "whatsapp",
+        1
+      ],
+      [
+        "hgs",
+        1
+      ]
+    ],
+    "gizleme_bulunan_satir": 4,
+    "hatalar": [
+      {
+        "beklenen": "binance",
+        "tahmin": NaN,
+        "metin": "<URL>nance kullanicisi hesabinizdaki supheli islemler sebebi <NAMED_ENTITY><URL><NAMED_ENTITY> hesabinizi dogrulayiniz."
+      },
+      {
+        "beklenen": "binance",
+        "tahmin": NaN,
+        "metin": "Sn.<NAMED_ENTITY>.<NAMED_ENTITY> ve <NAMED_ENTITY> link Uzerinden Dogrulayarak Kısıtlamayı Kaldırın."
+      },
+      {
+        "beklenen": "binance",
+        "tahmin": NaN,
+        "metin": "<URL>nance kullanicisi hesabiniz <URL><NAMED_ENTITY>. <URL> SMS iptal için RETS yaz 4607 gönder <DATE_TIME>"
+      },
+      {
+        "beklenen": "binance",
+        "tahmin": NaN,
+        "metin": "<URL>nance kullanicisi hesanizdaki supheli islemler sebebi ile hesabiniz <URL>tfen <NAMED_ENTITY> dogralayin."
+      },
+      {
+        "beklenen": "binance",
+        "tahmin": NaN,
+        "metin": "Sn.<NAMED_ENTITY>.<NAMED_ENTITY> ve <NAMED_ENTITY> link Üzerinden Doğrulayarak <NAMED_ENTITY>."
+      },
+      {
+        "beklenen": "binance",
+        "tahmin": NaN,
+        "metin": "<NAMED_ENTITY> Hesabini Onaylamayan Kullanıcılarımızın Varlıkları BLOKE <NAMED_ENTITY> Onaylamak için http://b..."
+      },
+      {
+        "beklenen": "binance",
+        "tahmin": NaN,
+        "metin": "<URL>nance kullanıcısı hesabınızdaki süpheli işlemler sebebi ile hesabınız <NAMED_ENTITY>."
+      },
+      {
+        "beklenen": "binance",
+        "tahmin": NaN,
+        "metin": "Sn.<NAMED_ENTITY>.<NAMED_ENTITY> ve <NAMED_ENTITY> link Uzerinden Dogrulayarak Kısıtlamayı Kaldirin."
+      },
+      {
+        "beklenen": "binance",
+        "tahmin": NaN,
+        "metin": "<URL>nance kullanici hesabiniz <URL><NAMED_ENTITY>. <URL> SMS iptal için RETS yaz 4607 gönder <DATE_TIME>"
+      },
+      {
+        "beklenen": "binance",
+        "tahmin": NaN,
+        "metin": "Sn.<NAMED_ENTITY>.<NAMED_ENTITY> ve <NAMED_ENTITY> link <LOCATION>."
+      },
+      {
+        "beklenen": "denizbank",
+        "tahmin": NaN,
+        "metin": "<NAMED_ENTITY>; 348TL <NAMED_ENTITY> ladeniz Bulunmaktadır.Hesabiniza aktarmak icin; <URL> <US_DRIVER_LICENSE>"
+      },
+      {
+        "beklenen": "denizbank",
+        "tahmin": NaN,
+        "metin": "<NAMED_ENTITY>; 348TL <NAMED_ENTITY> ladeniz <LOCATION> dır.Hesabınıza aktarmak için; <URL> <US_DRIVER_LICENSE>"
+      },
+      {
+        "beklenen": "denizbank",
+        "tahmin": NaN,
+        "metin": "<NAMED_ENTITY> BonusPuan Kampanyasi! Internet Bankaciligina Giris Yapin Aninda 150TL Bonus-Puan Kazanin! KATILIM"
+      },
+      {
+        "beklenen": "vakifbank",
+        "tahmin": NaN,
+        "metin": "VKFBNK Pandemi DESTEK YARDIMINIZ HESABINIZA AKTARILMISTIR ALMAK ICIN BASVUR : <NAMED_ENTITY>"
+      },
+      {
+        "beklenen": "vakifbank",
+        "tahmin": NaN,
+        "metin": "Bireysel Limitleriniz Gü<URL><NAMED_ENTITY> <URL> <NAMED_ENTITY>"
+      }
+    ]
+  },
+  "kisisel_mesajlar": {
+    "mesaj": 2215,
+    "marka_iddiasi": 13,
+    "iddialar": [
+      {
+        "marka": "whatsapp",
+        "kanit": [
+          "whatsapp"
+        ],
+        "metin": "Abim whatsapptan yazdım ama iletilmedi"
+      },
+      {
+        "marka": "whatsapp",
+        "kanit": [
+          "whatsapp"
+        ],
+        "metin": "Arkadaşlar WhatsApp 'tan Onurla yazıştık . Ahmet ile birlikte her gün 17.30 'da müşavirler. Kaan''ın boş günü olduğu içi"
+      },
+      {
+        "marka": "garanti",
+        "kanit": [
+          "garanti bankası"
+        ],
+        "metin": "Garanti bankası benim adıma "
+      },
+      {
+        "marka": "a101",
+        "kanit": [
+          "a101"
+        ],
+        "metin": "Kardes yarin sabah A101 e ugramam lazim. Eger sen de gidersen yarin senin arabayla  gidelim. Sana uymazsa yarin ben beni"
+      },
+      {
+        "marka": "instagram",
+        "kanit": [
+          "instagram"
+        ],
+        "metin": "Nevsehiremi gittin aileni görmeye Instagramda görmüştüm"
+      },
+      {
+        "marka": "whatsapp",
+        "kanit": [
+          "whatsapp"
+        ],
+        "metin": "Not. SMS ücreti sorun olmasın diye yarışmayı WhatsApp  üzerinden yapabilir miyiz?"
+      },
+      {
+        "marka": "mng",
+        "kanit": [
+          "mng"
+        ],
+        "metin": "Onur bey iyi akşamlar kusura bakmayın bu saatte rahatsız ediyorum kargonuzu bugün teslim edebildim dün kargo görevlisi g"
+      },
+      {
+        "marka": "ptt",
+        "kanit": [
+          "ptt"
+        ],
+        "metin": "PTT ile mi gönderdiniz?"
+      },
+      {
+        "marka": "ptt",
+        "kanit": [
+          "ptt"
+        ],
+        "metin": "Sitede get komisyonu malum. Komisyonu koyarsamda size uyacak mi? Son 425 dusunuyorum komisyonla 460 oluyo sanirim oda 3 "
+      },
+      {
+        "marka": "sahibinden",
+        "kanit": [
+          "sahibinden"
+        ],
+        "metin": "Slm sahibinden com daki ilanını gördüm.  Bende tayin oldum ev arıyorum.  Yabanci biri olarak mevki neresi söyler misin. "
+      },
+      {
+        "marka": "ptt",
+        "kanit": [
+          "ptt"
+        ],
+        "metin": "Son fiyatiniz ne olur get yada ptt ile kapida konrollu odeme mumkunmu"
+      },
+      {
+        "marka": "surat",
+        "kanit": [
+          "sürat kargo"
+        ],
+        "metin": "Sürat kargo ama yarın sorduralım bende dışardaydım daha sağlıklı olur :)"
+      },
+      {
+        "marka": "yapikredi",
+        "kanit": [
+          "yapı kredi"
+        ],
+        "metin": "Yapı kredi"
+      }
+    ]
+  }
+}

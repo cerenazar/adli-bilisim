@@ -31,7 +31,7 @@ def test_hedef_url_alan_adini_https_ile_kurar():
     assert run.hedef_url({"url": "http://a.com/x", "type": "url"}) == "http://a.com/x"
 
 
-def yakalama_klasoru(cikti, yid, html=b"<html>PTT</html>", bozuk=False):
+def yakalama_klasoru(cikti, yid, html=b"<html>" + b"PTT " * 200 + b"</html>", bozuk=False):
     k = cikti / yid
     k.mkdir(parents=True)
     (k / "html.txt").write_bytes(html)
@@ -129,3 +129,23 @@ def test_uc_denemeden_sonra_birakilir(con):
     for no in (1, 2, 3):
         _deneme_ekle(con, 2, no, saat_once=7 * no)
     assert 2 not in [a["id"] for a in run.adaylari_sec(con, saat=72, limit=10)]
+
+
+def test_icerik_durumu():
+    assert run.icerik_durumu("Plesk Obsidian 18.0.82", 5000) == "park"
+    assert run.icerik_durumu("Domain Default page", 5000) == "park"
+    assert run.icerik_durumu("", 120) == "bos"
+    assert run.icerik_durumu("Security Check Required", 5000) == "engel"
+    assert run.icerik_durumu("MHRS Online Randevu Sistemi", 5000) is None
+    assert run.icerik_durumu("Redirecting...", 5000) == "park"
+
+
+def test_park_sayfasi_canli_sayilmaz(con, tmp_path, monkeypatch):
+    monkeypatch.setattr(run, "PROJE_KOKU", tmp_path)
+    monkeypatch.setattr(run, "mesru_alanlar", lambda: set())
+    cikti = tmp_path / "pages" / "c6"
+    yakalama_klasoru(cikti, "PG-7", html=b"<html>" + b"x" * 1000 + b"</html>")
+    info = cikti / "PG-7" / "info.json"
+    b = json.loads(info.read_text()); b["sayfa_basligi"] = "Plesk Obsidian 18.0.82"; info.write_text(json.dumps(b))
+    run.sonuclari_isle(con, cikti, [{"yakalama_id": "PG-7", "sgb_id": 2, "url": "https://yeni.xyz/", "deneme_no": 1}])
+    assert con.execute("SELECT canli_mi, icerik_durumu FROM sayfa_yakalama").fetchone() == (0, "park")

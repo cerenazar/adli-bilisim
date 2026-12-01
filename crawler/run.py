@@ -21,6 +21,7 @@ import fcntl
 import hashlib
 import json
 import logging
+import re
 import sqlite3
 import subprocess
 import time
@@ -68,7 +69,8 @@ CREATE TABLE IF NOT EXISTS sayfa_yakalama (
     butunluk_ok        INTEGER NOT NULL,          -- konteyner ve ana makine özetleri aynı mı
     cikis_ip           TEXT,                      -- sayfanın görüldüğü IP (Tor çıkışı)
     tr_engelli         INTEGER,                   -- Türkiye'den ISS engeli var mı (1/0, NULL: bilinmiyor)
-    site_disi          INTEGER                    -- son adres başka bir siteye mi yönlendi (1/0)
+    site_disi          INTEGER,                   -- son adres başka bir siteye mi yönlendi (1/0)
+    icerik_durumu      TEXT                       -- NULL: içerik var | park | bos | engel (bkz. icerik_durumu())
 );
 CREATE INDEX IF NOT EXISTS ix_yakalama_sgb ON sayfa_yakalama(sgb_id);
 """
@@ -78,7 +80,8 @@ def tablo_hazirla(con: sqlite3.Connection) -> None:
     con.executescript(SEMA)
     # Eski şemayla oluşmuş tabloya yeni sütunları ekle
     var = {r[1] for r in con.execute("PRAGMA table_info(sayfa_yakalama)")}
-    for sutun, tip in (("cikis_ip", "TEXT"), ("tr_engelli", "INTEGER"), ("site_disi", "INTEGER")):
+    for sutun, tip in (("cikis_ip", "TEXT"), ("tr_engelli", "INTEGER"), ("site_disi", "INTEGER"),
+                       ("icerik_durumu", "TEXT")):
         if sutun not in var:
             con.execute(f"ALTER TABLE sayfa_yakalama ADD COLUMN {sutun} {tip}")
     con.commit()
@@ -145,6 +148,28 @@ def mesru_alanlar() -> set[str]:
 def mesru_siteye_mi(son: str | None, mesru: set[str]) -> bool:
     s = host_al(son)
     return any(s == a or s.endswith("." + a) for a in mesru)
+
+
+# Alan adı alınmış ama oltalama kiti henüz kurulmamış (ya da kaldırılmış) sayfaların başlıkları.
+# 02.12.2026'da 134 canlı yakalamanın taslak etiketlerinden çıkarıldı (data/etiketler/sayfa_taslak.jsonl).
+PARK_BASLIKLARI = re.compile(
+    r"plesk|default (web site |web )?page|web server's default page|servers\.guru|^404 not found|"
+    r"^index of /|account suspended|domain (is )?for sale|bu alan ad[ıi] sat[ıi]l[ıi]k|^redirecting\.\.\.$",
+    re.I)
+ENGEL_BASLIKLARI = re.compile(r"security check required|bir dakika l[üu]tfen|just a moment|attention required", re.I)
+BOS_HTML_BAYT = 600  # bundan küçük DOM: içerik yok
+
+
+def icerik_durumu(baslik: str | None, html_boyutu: int | None) -> str | None:
+    """Sayfa yüklendi ama ortada oltalama içeriği yoksa nedenini döner. Bu sayfalar canlı sayılmaz ve
+    6 saat sonra yeniden denenir: kit sonradan kurulabilir ya da engel aşılabilir."""
+    if html_boyutu is not None and html_boyutu < BOS_HTML_BAYT:
+        return "bos"
+    if baslik and ENGEL_BASLIKLARI.search(baslik.strip()):
+        return "engel"
+    if baslik and PARK_BASLIKLARI.search(baslik.strip()):
+        return "park"
+    return None
 
 
 def site_disi_mi(hedef: str, son: str | None) -> bool:
@@ -248,14 +273,16 @@ def sonuclari_isle(con: sqlite3.Connection, cikti: Path, gorevler: list[dict]) -
         # sayfası göstermemiştir (gizleme): canlı sayılmaz, deneme hakkı kaldıysa tekrar denenir.
         # Başka bir şüpheli alan adına yönlendirme ise oltalama zincirinin parçasıdır; canlı sayılır.
         gizleme = site_disi and mesru_siteye_mi(bilgi.get("son_url"), mesru)
+        html_yolu = klasor / "html.txt"
+        icerik = icerik_durumu(bilgi.get("sayfa_basligi"), html_yolu.stat().st_size if html_yolu.exists() else None)
         canli_mi = int(bilgi.get("hata") is None and durum is not None and durum < 400
-                       and yerel["html.txt"] is not None and not gizleme)
+                       and yerel["html.txt"] is not None and not gizleme and icerik is None)
         canli += canli_mi
         con.execute(
             "INSERT INTO sayfa_yakalama (yakalama_id, sgb_id, hedef_url, deneme_no, baslangic_utc, yakalama_utc,"
             " canli_mi, http_durum, son_url, yonlendirme_zinciri, sayfa_basligi, sunucu_ip, hata, klasor,"
-            " sha256_shot, sha256_html, sha256_ilk_yanit, sha256_info, butunluk_ok, cikis_ip, tr_engelli, site_disi)"
-            " VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+            " sha256_shot, sha256_html, sha256_ilk_yanit, sha256_info, butunluk_ok, cikis_ip, tr_engelli, site_disi,"
+            " icerik_durumu) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
             (
                 g["yakalama_id"], g["sgb_id"], g["url"], g["deneme_no"],
                 bilgi.get("baslangic_utc"), bilgi.get("yakalama_utc"), canli_mi, durum,
@@ -265,7 +292,7 @@ def sonuclari_isle(con: sqlite3.Connection, cikti: Path, gorevler: list[dict]) -
                 yerel["shot.png"], yerel["html.txt"], yerel["ilk_yanit.html"], sha256(info_yolu),
                 int(butunluk), bilgi.get("cikis_ip"),
                 None if (bilgi.get("tr_erisim") or {}).get("engelli") is None else int(bilgi["tr_erisim"]["engelli"]),
-                int(site_disi),
+                int(site_disi), icerik,
             ),
         )
         islenen += 1
