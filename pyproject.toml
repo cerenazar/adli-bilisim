@@ -8,6 +8,7 @@ dependencies = [
     "pandas>=3.1.2",
     "pyarrow>=26.0.1",
     "pyyaml>=6.0.4",
+    "tldextract>=5.4.0",
     "truststore>=0.10.5",
 ]
 

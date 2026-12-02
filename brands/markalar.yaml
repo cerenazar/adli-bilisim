@@ -55,7 +55,7 @@ markalar:
   - id: garanti
     ad: Garanti BBVA
     tema: banka
-    resmi_alan_adlari: [garantibbva.com.tr]
+    resmi_alan_adlari: [garantibbva.com.tr, garanti.com.tr, garantibbvaticarikartlar.com, garantiticarikartlar.com]   # ikincil alanlar: gerçek reklam SMS'lerinde görüldü, 02.12.2026'da markanın ana sitesine yönlendiği doğrulandı
     anahtar_sozcukler: [garantibbva, garanti bbva, garanti bankası, bonus kart, bonus card]
     zayif_sozcukler: [garanti, bonus]
 
@@ -69,7 +69,7 @@ markalar:
   - id: akbank
     ad: Akbank
     tema: banka
-    resmi_alan_adlari: [akbank.com]
+    resmi_alan_adlari: [akbank.com, axess.com.tr]   # ikincil alanlar: gerçek reklam SMS'lerinde görüldü, 02.12.2026'da markanın ana sitesine yönlendiği doğrulandı
     anahtar_sozcukler: [akbank, axess]
 
   - id: yapikredi
@@ -87,14 +87,14 @@ markalar:
   - id: halkbank
     ad: Halkbank
     tema: banka
-    resmi_alan_adlari: [halkbank.com.tr]
+    resmi_alan_adlari: [halkbank.com.tr, halkbank.com, paraf.com.tr, parafcard.com.tr]   # ikincil alanlar: gerçek reklam SMS'lerinde görüldü, 02.12.2026'da markanın ana sitesine yönlendiği doğrulandı
     anahtar_sozcukler: [halkbank, halk bankası, halk bankasi, halk bank, paraf kart]
     zayif_sozcukler: [paraf]
 
   - id: teb
     ad: Türk Ekonomi Bankası
     tema: banka
-    resmi_alan_adlari: [teb.com.tr]
+    resmi_alan_adlari: [teb.com.tr, cepteteb.com.tr]   # ikincil alanlar: gerçek reklam SMS'lerinde görüldü, 02.12.2026'da markanın ana sitesine yönlendiği doğrulandı
     anahtar_sozcukler: [teb, türk ekonomi bankası, cepteteb]
 
   - id: yurtici
@@ -109,6 +109,7 @@ markalar:
     tema: kargo
     resmi_alan_adlari: [araskargo.com.tr]
     anahtar_sozcukler: [aras kargo, araskargo]
+    zayif_sozcukler: [aras]
 
   - id: mng
     ad: MNG Kargo / DHL eCommerce
@@ -268,7 +269,7 @@ markalar:
   - id: qnb
     ad: QNB Türkiye
     tema: banka
-    resmi_alan_adlari: [qnb.com.tr]
+    resmi_alan_adlari: [qnb.com.tr, qnbcard.com.tr, finansbank.com.tr, cardfinans.com.tr]   # ikincil alanlar: gerçek reklam SMS'lerinde görüldü, 02.12.2026'da markanın ana sitesine yönlendiği doğrulandı
     anahtar_sozcukler: [qnb, finansbank, cardfinans]
 
   - id: enpara

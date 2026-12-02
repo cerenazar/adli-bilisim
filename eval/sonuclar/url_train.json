@@ -1,0 +1,1803 @@
+{
+  "oltanom_bolum": "train",
+  "oltanom": {
+    "satir": 4621,
+    "tespit": {
+      "dp": 2015,
+      "yp": 50,
+      "yn": 497,
+      "dn": 2059,
+      "kesinlik": 0.976,
+      "duyarlilik": 0.802,
+      "f1": 0.88,
+      "makro_f1": 0.882
+    },
+    "teknik_bazinda_supheli_orani": {
+      "benign_other": {
+        "n": 110,
+        "supheli": 0.0
+      },
+      "combosquatting": {
+        "n": 875,
+        "supheli": 0.926
+      },
+      "free_hosting": {
+        "n": 271,
+        "supheli": 1.0
+      },
+      "gov_spoof": {
+        "n": 449,
+        "supheli": 1.0
+      },
+      "homoglyph": {
+        "n": 88,
+        "supheli": 1.0
+      },
+      "messenger_link": {
+        "n": 90,
+        "supheli": 0.0
+      },
+      "official_domain": {
+        "n": 1999,
+        "supheli": 0.025
+      },
+      "shortener": {
+        "n": 302,
+        "supheli": 0.0
+      },
+      "subdomain_abuse": {
+        "n": 170,
+        "supheli": 1.0
+      },
+      "typosquatting": {
+        "n": 267,
+        "supheli": 0.85
+      }
+    },
+    "alan_markasi": {
+      "mesaj": 2046,
+      "iddia_edilen": 1978,
+      "dogru": 1797,
+      "kesinlik": 0.908,
+      "duyarlilik": 0.878,
+      "f1": 0.893
+    },
+    "alan_markasi_teknik_bazinda": {
+      "combosquatting": {
+        "mesaj": 812,
+        "iddia_edilen": 790,
+        "dogru": 790,
+        "kesinlik": 1.0,
+        "duyarlilik": 0.973,
+        "f1": 0.986
+      },
+      "free_hosting": {
+        "mesaj": 260,
+        "iddia_edilen": 260,
+        "dogru": 260,
+        "kesinlik": 1.0,
+        "duyarlilik": 1.0,
+        "f1": 1.0
+      },
+      "gov_spoof": {
+        "mesaj": 449,
+        "iddia_edilen": 449,
+        "dogru": 268,
+        "kesinlik": 0.597,
+        "duyarlilik": 0.597,
+        "f1": 0.597
+      },
+      "homoglyph": {
+        "mesaj": 88,
+        "iddia_edilen": 88,
+        "dogru": 88,
+        "kesinlik": 1.0,
+        "duyarlilik": 1.0,
+        "f1": 1.0
+      },
+      "subdomain_abuse": {
+        "mesaj": 170,
+        "iddia_edilen": 170,
+        "dogru": 170,
+        "kesinlik": 1.0,
+        "duyarlilik": 1.0,
+        "f1": 1.0
+      },
+      "typosquatting": {
+        "mesaj": 267,
+        "iddia_edilen": 221,
+        "dogru": 221,
+        "kesinlik": 1.0,
+        "duyarlilik": 0.828,
+        "f1": 0.906
+      }
+    },
+    "resmi_alan_tanima": {
+      "mesaj": 1999,
+      "iddia_edilen": 1949,
+      "dogru": 1949,
+      "kesinlik": 1.0,
+      "duyarlilik": 0.975,
+      "f1": 0.987
+    },
+    "tespit_hatalari": [
+      {
+        "url": "https://bit.ly/igp2bTS",
+        "etiket": "phishing",
+        "teknik": "shortener"
+      },
+      {
+        "url": "https://t.ly/zmggQUe",
+        "etiket": "phishing",
+        "teknik": "shortener"
+      },
+      {
+        "url": "t.me/kripto_7kwp",
+        "etiket": "phishing",
+        "teknik": "messenger_link"
+      },
+      {
+        "url": "https://www.hgs.com.tr/yardim#iletisim",
+        "etiket": "legitimate",
+        "teknik": "official_domain"
+      },
+      {
+        "url": "https://cutt.ly/zwagBFm",
+        "etiket": "phishing",
+        "teknik": "shortener"
+      },
+      {
+        "url": "t.me/kazanc_4wto",
+        "etiket": "phishing",
+        "teknik": "messenger_link"
+      },
+      {
+        "url": "t.me/borsa_l4n8",
+        "etiket": "phishing",
+        "teknik": "messenger_link"
+      },
+      {
+        "url": "https://s.id/yEWx9Gw",
+        "etiket": "phishing",
+        "teknik": "shortener"
+      },
+      {
+        "url": "https://qnbs.net/takip?no=9105333268",
+        "etiket": "phishing",
+        "teknik": "typosquatting"
+      },
+      {
+        "url": "https://cutt.ly/iK7Scrb",
+        "etiket": "phishing",
+        "teknik": "shortener"
+      },
+      {
+        "url": "https://tinyurl.com/DntA909",
+        "etiket": "phishing",
+        "teknik": "shortener"
+      },
+      {
+        "url": "https://s.id/EF2EkOM",
+        "etiket": "phishing",
+        "teknik": "shortener"
+      },
+      {
+        "url": "https://www.hgs.com.tr/tr?id=84514",
+        "etiket": "legitimate",
+        "teknik": "official_domain"
+      },
+      {
+        "url": "t.me/kripto_aucq",
+        "etiket": "phishing",
+        "teknik": "messenger_link"
+      },
+      {
+        "url": "https://bit.ly/DH0HTIp",
+        "etiket": "phishing",
+        "teknik": "shortener"
+      },
+      {
+        "url": "t.me/kripto_q0a7",
+        "etiket": "phishing",
+        "teknik": "messenger_link"
+      },
+      {
+        "url": "https://odeme-hediye2t.support/tr/48g46b",
+        "etiket": "phishing",
+        "teknik": "combosquatting"
+      },
+      {
+        "url": "https://uyaps.com/borc-sorgula",
+        "etiket": "phishing",
+        "teknik": "typosquatting"
+      },
+      {
+        "url": "t.me/kazanc_kxtz",
+        "etiket": "phishing",
+        "teknik": "messenger_link"
+      },
+      {
+        "url": "https://adres-iade.support/borc-sorgula",
+        "etiket": "phishing",
+        "teknik": "combosquatting"
+      },
+      {
+        "url": "t.me/borsa_4a53",
+        "etiket": "phishing",
+        "teknik": "messenger_link"
+      },
+      {
+        "url": "https://www.hgs.com.tr/gonderi-takip?utm_source=sms",
+        "etiket": "legitimate",
+        "teknik": "official_domain"
+      },
+      {
+        "url": "https://is.gd/Jw9NXli",
+        "etiket": "phishing",
+        "teknik": "shortener"
+      },
+      {
+        "url": "https://t.ly/jfyAuVy",
+        "etiket": "phishing",
+        "teknik": "shortener"
+      },
+      {
+        "url": "https://bit.ly/3wolGGW",
+        "etiket": "phishing",
+        "teknik": "shortener"
+      },
+      {
+        "url": "https://rb.gy/77J1auP",
+        "etiket": "phishing",
+        "teknik": "shortener"
+      },
+      {
+        "url": "https://s.id/GGnBGd8",
+        "etiket": "phishing",
+        "teknik": "shortener"
+      },
+      {
+        "url": "https://t.ly/MDGsjWK",
+        "etiket": "phishing",
+        "teknik": "shortener"
+      },
+      {
+        "url": "https://ekbank.net",
+        "etiket": "phishing",
+        "teknik": "typosquatting"
+      },
+      {
+        "url": "basvurudestekfl.top/kart-bilgileri",
+        "etiket": "phishing",
+        "teknik": "combosquatting"
+      },
+      {
+        "url": "https://s.id/ZaBnxFZ",
+        "etiket": "phishing",
+        "teknik": "shortener"
+      },
+      {
+        "url": "https://t.ly/dMAJnzb",
+        "etiket": "phishing",
+        "teknik": "shortener"
+      },
+      {
+        "url": "https://s.id/xGpxPxJ",
+        "etiket": "phishing",
+        "teknik": "shortener"
+      },
+      {
+        "url": "https://uyep.info",
+        "etiket": "phishing",
+        "teknik": "typosquatting"
+      },
+      {
+        "url": "https://is.gd/1GBOAuj",
+        "etiket": "phishing",
+        "teknik": "shortener"
+      },
+      {
+        "url": "https://hizmet-mngpu34.vip/borc-sorgula",
+        "etiket": "phishing",
+        "teknik": "combosquatting"
+      },
+      {
+        "url": "https://bit.ly/peNcSqc",
+        "etiket": "phishing",
+        "teknik": "shortener"
+      },
+      {
+        "url": "t.me/vip_iaic",
+        "etiket": "phishing",
+        "teknik": "messenger_link"
+      },
+      {
+        "url": "https://ptts.info/adres-guncelle",
+        "etiket": "phishing",
+        "teknik": "typosquatting"
+      },
+      {
+        "url": "https://cutt.ly/R6gyLPA",
+        "etiket": "phishing",
+        "teknik": "shortener"
+      }
+    ],
+    "marka_hatalari": [
+      [
+        "gov_spoof: sgk -> edevlet",
+        63
+      ],
+      [
+        "gov_spoof: afad -> edevlet",
+        60
+      ],
+      [
+        "gov_spoof: gib -> edevlet",
+        58
+      ],
+      [
+        "typosquatting: uyap -> nan",
+        13
+      ],
+      [
+        "typosquatting: ptt -> nan",
+        11
+      ],
+      [
+        "combosquatting: hgs -> nan",
+        7
+      ],
+      [
+        "typosquatting: qnb -> nan",
+        6
+      ],
+      [
+        "typosquatting: akbank -> nan",
+        4
+      ],
+      [
+        "typosquatting: bim -> nan",
+        4
+      ],
+      [
+        "combosquatting: a101 -> nan",
+        4
+      ],
+      [
+        "typosquatting: a101 -> nan",
+        3
+      ],
+      [
+        "combosquatting: uyap -> nan",
+        3
+      ],
+      [
+        "combosquatting: mhrs -> nan",
+        3
+      ],
+      [
+        "typosquatting: aras -> nan",
+        2
+      ],
+      [
+        "typosquatting: instagram -> nan",
+        2
+      ],
+      [
+        "combosquatting: ptt -> nan",
+        2
+      ],
+      [
+        "combosquatting: mng -> nan",
+        1
+      ],
+      [
+        "combosquatting: qnb -> nan",
+        1
+      ],
+      [
+        "combosquatting: aras -> nan",
+        1
+      ],
+      [
+        "typosquatting: isbank -> nan",
+        1
+      ]
+    ],
+    "marka_hata_ornekleri": [
+      {
+        "url": "https://basvuru-edevlet49.com/borc-sorgula",
+        "beklenen": "sgk",
+        "bulunan": "edevlet"
+      },
+      {
+        "url": "https://odeme-edevletv1.com/tr/7vrhmn",
+        "beklenen": "gib",
+        "bulunan": "edevlet"
+      },
+      {
+        "url": "https://onay-edevlet.com/odeme",
+        "beklenen": "sgk",
+        "bulunan": "edevlet"
+      },
+      {
+        "url": "http://turkiye-gov-tr-sorgu.support/",
+        "beklenen": "gib",
+        "bulunan": "edevlet"
+      },
+      {
+        "url": "https://uyaps.gov-tr.com/borc-sorgula",
+        "beklenen": "uyap",
+        "bulunan": NaN
+      },
+      {
+        "url": "https://qnbs.net/takip?no=9105333268",
+        "beklenen": "qnb",
+        "bulunan": NaN
+      },
+      {
+        "url": "https://turkiye-gov-tr-dogrulama.online/kart-bilgileri",
+        "beklenen": "sgk",
+        "bulunan": "edevlet"
+      },
+      {
+        "url": "https://edevlet-sorgu.online/borc-sorgula",
+        "beklenen": "afad",
+        "bulunan": "edevlet"
+      },
+      {
+        "url": "https://uyaps.com/borc-sorgula",
+        "beklenen": "uyap",
+        "bulunan": NaN
+      },
+      {
+        "url": "https://edevlet-adres9l.store/kart-bilgileri",
+        "beklenen": "afad",
+        "bulunan": "edevlet"
+      },
+      {
+        "url": "https://e-devlet-destekl4sz.support/dogrulama",
+        "beklenen": "sgk",
+        "bulunan": "edevlet"
+      },
+      {
+        "url": "http://edevlet-iadewih2.sbs/borc-sorgula",
+        "beklenen": "sgk",
+        "bulunan": "edevlet"
+      },
+      {
+        "url": "https://ekbank.net",
+        "beklenen": "akbank",
+        "bulunan": NaN
+      },
+      {
+        "url": "guncelle-edevletfsw.com/takip?no=3057751979",
+        "beklenen": "afad",
+        "bulunan": "edevlet"
+      },
+      {
+        "url": "e-devlet-onaybzr.live/hesap/onay",
+        "beklenen": "gib",
+        "bulunan": "edevlet"
+      },
+      {
+        "url": "e-devlet-teslimat.cfd/giris",
+        "beklenen": "sgk",
+        "bulunan": "edevlet"
+      },
+      {
+        "url": "turkiye-gov-tr-onay.support/hesap/onay",
+        "beklenen": "sgk",
+        "bulunan": "edevlet"
+      },
+      {
+        "url": "https://uyep.info",
+        "beklenen": "uyap",
+        "bulunan": NaN
+      },
+      {
+        "url": "https://hizmet-mngpu34.vip/borc-sorgula",
+        "beklenen": "mng",
+        "bulunan": NaN
+      },
+      {
+        "url": "https://ptts.info/adres-guncelle",
+        "beklenen": "ptt",
+        "bulunan": NaN
+      },
+      {
+        "url": "https://turkiye-gov-tr-takip.vip/takip?no=9202783520",
+        "beklenen": "afad",
+        "bulunan": "edevlet"
+      },
+      {
+        "url": "http://turkiye-gov-tr-adres.vip/3d-secure",
+        "beklenen": "afad",
+        "bulunan": "edevlet"
+      },
+      {
+        "url": "https://e-devlet-odeme5wc.click",
+        "beklenen": "sgk",
+        "bulunan": "edevlet"
+      },
+      {
+        "url": "https://turkiye-gov-tr-kampanya.live/takip?no=1653195208",
+        "beklenen": "afad",
+        "bulunan": "edevlet"
+      },
+      {
+        "url": "http://sorgu-edevlet.com/giris",
+        "beklenen": "gib",
+        "bulunan": "edevlet"
+      }
+    ]
+  },
+  "gercek_mesru": {
+    "url": 1138,
+    "supheli": 4,
+    "yanlis_alarm_orani": 0.004,
+    "marka_bulunan": 54,
+    "supheli_ornekler": [
+      {
+        "url": "gonder.parafcard.com",
+        "puan": 3,
+        "bulgular": [
+          "marka_taklidi"
+        ],
+        "marka": "halkbank"
+      },
+      {
+        "url": "http://parafcard.com",
+        "puan": 4,
+        "bulgular": [
+          "marka_taklidi",
+          "sifresiz"
+        ],
+        "marka": "halkbank"
+      },
+      {
+        "url": "https://www.turktelekomkariyer.com/tt-yasam/ttkariyer-mobil.aspx",
+        "puan": 3,
+        "bulgular": [
+          "marka_taklidi"
+        ],
+        "marka": "turktelekom"
+      },
+      {
+        "url": "parafcard.com",
+        "puan": 3,
+        "bulgular": [
+          "marka_taklidi"
+        ],
+        "marka": "halkbank"
+      }
+    ],
+    "marka_bulunan_ornekler": [
+      {
+        "url": "BONUS.COM.TR",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "Bonus.com.tr",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "KATIL.BONUS.COM.TR",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "WWW.BONUS.COM.TR",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "bonus.com.tr",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "bonus.com.tr/2",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "bonus.com.tr/3",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "bonus.com.tr/4",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "bonus.com.tr/6",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "bonus.com.tr/7",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "bonus.com.tr/9",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "bonus.com.tr/a",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "bonus.com.tr/a1",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "bonus.com.tr/a2",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "bonus.com.tr/ac",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "bonus.com.tr/c",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "bonus.com.tr/d",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "bonus.com.tr/d5",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "bonus.com.tr/e1",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "bonus.com.tr/e5",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "bonus.com.tr/e6",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "bonus.com.tr/e8",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "bonus.com.tr/gg",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "bonus.com.tr/mk",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "bonus.com.tr/s1",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "bonus.com.tr/s2",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "bonus.com.tr/s3",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "bonus.com.tr/s4",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "bonus.com.tr/s6",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "bonus.com.tr/s7",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "bonus.com.tr/s8",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "bonus.com.tr/s9",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "bonus.com.tr/t",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "bonus.com.tr/t3",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "bonus.com.tr/t8",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "bonus.com.tr/tc",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "bonus.com.tr/tl",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "bonus.com.tr/v4",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "bonus.com.tr/v8",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "bonus.com.tr/x",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "bonus.com.tr/x2",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "bonus.com.tr/yuzde5",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "bonus.com.tr/z4",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "bonus.com.tr/zw",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "gonder.parafcard.com",
+        "marka": "halkbank",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "http://parafcard.com",
+        "marka": "halkbank",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "https://www.turktelekomkariyer.com/tt-yasam/ttkariyer-mobil.aspx",
+        "marka": "turktelekom",
+        "teknik": [
+          "birlesik"
+        ]
+      },
+      {
+        "url": "maximum.com.tr",
+        "marka": "isbank",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "parafcard.com",
+        "marka": "halkbank",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "vize.garantiucushatti.com.tr",
+        "marka": "garanti",
+        "teknik": [
+          "birlesik"
+        ]
+      },
+      {
+        "url": "www.bonus.com.tr",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "www.bonus.com.tr/7",
+        "marka": "garanti",
+        "teknik": [
+          "marka_adi"
+        ]
+      },
+      {
+        "url": "www.garantimortgage.com",
+        "marka": "garanti",
+        "teknik": [
+          "birlesik"
+        ]
+      },
+      {
+        "url": "www.maximum.com.tr",
+        "marka": "isbank",
+        "teknik": [
+          "marka_adi"
+        ]
+      }
+    ]
+  },
+  "sgb": {
+    "alan": 516,
+    "supheli": 119,
+    "marka_bulunan": 74,
+    "kategori_bazinda": {
+      "PH": {
+        "alan": 395,
+        "supheli": 76,
+        "marka_bulunan": 52
+      },
+      "BP": {
+        "alan": 121,
+        "supheli": 43,
+        "marka_bulunan": 22
+      }
+    },
+    "markalar": [
+      [
+        "teb",
+        24
+      ],
+      [
+        "ptt",
+        11
+      ],
+      [
+        "sahibinden",
+        11
+      ],
+      [
+        "trendyol",
+        5
+      ],
+      [
+        "instagram",
+        4
+      ],
+      [
+        "pazarama",
+        3
+      ],
+      [
+        "mhrs",
+        2
+      ],
+      [
+        "a101",
+        2
+      ],
+      [
+        "netflix",
+        2
+      ],
+      [
+        "garanti",
+        1
+      ],
+      [
+        "enabiz",
+        1
+      ],
+      [
+        "denizbank",
+        1
+      ],
+      [
+        "turkcell",
+        1
+      ],
+      [
+        "hepsiburada",
+        1
+      ],
+      [
+        "tarimkredi",
+        1
+      ],
+      [
+        "yesilirmak",
+        1
+      ],
+      [
+        "vakifbank",
+        1
+      ],
+      [
+        "snapchat",
+        1
+      ],
+      [
+        "spotify",
+        1
+      ]
+    ],
+    "teknikler": [
+      [
+        "birlesik",
+        52
+      ],
+      [
+        "marka_adi",
+        16
+      ],
+      [
+        "alt_alan_adi",
+        14
+      ],
+      [
+        "yazim_hatasi",
+        7
+      ],
+      [
+        "rakam_ikamesi",
+        1
+      ]
+    ],
+    "bulgular": [
+      [
+        "yeni_uzanti",
+        212
+      ],
+      [
+        "paylasimli_alan",
+        113
+      ],
+      [
+        "marka_taklidi",
+        72
+      ],
+      [
+        "supheli_sozcuk",
+        67
+      ],
+      [
+        "rakam_agirlikli",
+        59
+      ],
+      [
+        "cok_tire",
+        33
+      ],
+      [
+        "alt_alan_adi",
+        14
+      ],
+      [
+        "idn",
+        4
+      ],
+      [
+        "zayif_marka_sozcugu",
+        2
+      ]
+    ],
+    "marka_ornekleri": [
+      {
+        "alan": "ceptetebli-mobil.my-homeip.de",
+        "marka": "teb",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "ceptetebli-mobil"
+      },
+      {
+        "alan": "login-cep-teb-kredi.my-homeip.de",
+        "marka": "teb",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "login-cep-teb-kredi"
+      },
+      {
+        "alan": "basvuru.cepteteb-online.com",
+        "marka": "teb",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "cepteteb-online"
+      },
+      {
+        "alan": "banka.teb.com.se",
+        "marka": "teb",
+        "teknik": [
+          "marka_adi"
+        ],
+        "parca": "teb"
+      },
+      {
+        "alan": "trendyolexpress.cc",
+        "marka": "trendyol",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "trendyolexpress"
+      },
+      {
+        "alan": "pazarama.kargomhizlikapimda.com",
+        "marka": "pazarama",
+        "teknik": [
+          "alt_alan_adi",
+          "marka_adi"
+        ],
+        "parca": "pazarama"
+      },
+      {
+        "alan": "online-cep-teb-giris.my-homeip.de",
+        "marka": "teb",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "online-cep-teb-giris"
+      },
+      {
+        "alan": "garantihizli.duckdns.org",
+        "marka": "garanti",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "garantihizli"
+      },
+      {
+        "alan": "mhrsrandevum-enabiz.online",
+        "marka": "enabiz",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "mhrsrandevum-enabiz"
+      },
+      {
+        "alan": "basvurum.cepteteb-online.com",
+        "marka": "teb",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "cepteteb-online"
+      },
+      {
+        "alan": "basvur.cepteteb-online.com",
+        "marka": "teb",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "cepteteb-online"
+      },
+      {
+        "alan": "esube.cepteteb-online.com",
+        "marka": "teb",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "cepteteb-online"
+      },
+      {
+        "alan": "trendyol.sizin-sepette.com.tr",
+        "marka": "trendyol",
+        "teknik": [
+          "alt_alan_adi",
+          "marka_adi"
+        ],
+        "parca": "trendyol"
+      },
+      {
+        "alan": "e-sube.cepteteb-online.com",
+        "marka": "teb",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "cepteteb-online"
+      },
+      {
+        "alan": "subem.cepteteb-online.com",
+        "marka": "teb",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "cepteteb-online"
+      },
+      {
+        "alan": "ptt-avm-sepet-alisveris.com",
+        "marka": "ptt",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "ptt-avm-sepet-alisveris"
+      },
+      {
+        "alan": "tr.cepteteb-online.com",
+        "marka": "teb",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "cepteteb-online"
+      },
+      {
+        "alan": "pttavm.kargomhizlikapimda.com",
+        "marka": "ptt",
+        "teknik": [
+          "alt_alan_adi",
+          "birlesik",
+          "marka_adi"
+        ],
+        "parca": "pttavm"
+      },
+      {
+        "alan": "instagramsorgupaneli.click",
+        "marka": "instagram",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "instagramsorgupaneli"
+      },
+      {
+        "alan": "cebteteb-online-com.my-homeip.de",
+        "marka": "teb",
+        "teknik": [
+          "yazim_hatasi"
+        ],
+        "parca": "cebteteb-online-com"
+      },
+      {
+        "alan": "emekli-cepteb.ddns.net",
+        "marka": "teb",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "emekli-cepteb"
+      },
+      {
+        "alan": "instagram-clone-kappa-peach.vercel.app",
+        "marka": "instagram",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "instagram-clone-kappa-peach"
+      },
+      {
+        "alan": "ptt-avm-alisveris-islemleri.info",
+        "marka": "ptt",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "ptt-avm-alisveris-islemleri"
+      },
+      {
+        "alan": "online-cepteb.myvnc.com",
+        "marka": "teb",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "online-cepteb"
+      },
+      {
+        "alan": "pazarama.guvenli-teslim.com",
+        "marka": "pazarama",
+        "teknik": [
+          "alt_alan_adi",
+          "marka_adi"
+        ],
+        "parca": "pazarama"
+      },
+      {
+        "alan": "pazarama.ilekargotakibim.com",
+        "marka": "pazarama",
+        "teknik": [
+          "alt_alan_adi",
+          "marka_adi"
+        ],
+        "parca": "pazarama"
+      },
+      {
+        "alan": "sahibinden-guvenli-odeme-ikinci-el-alisveris-ilan22738392.workers.dev",
+        "marka": "sahibinden",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "sahibinden-guvenli-odeme-ikinci-el-alisveris-ilan22738392"
+      },
+      {
+        "alan": "param-guvende-secured.com",
+        "marka": "sahibinden",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "param-guvende-secured"
+      },
+      {
+        "alan": "sahibindenkaskomdestek.com",
+        "marka": "sahibinden",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "sahibindenkaskomdestek"
+      },
+      {
+        "alan": "sahibinden-param-guvende.ilan-siparis-tr.online",
+        "marka": "sahibinden",
+        "teknik": [
+          "alt_alan_adi",
+          "birlesik"
+        ],
+        "parca": "sahibinden-param-guvende"
+      },
+      {
+        "alan": "sahibinden.param-guvende-secured.com",
+        "marka": "sahibinden",
+        "teknik": [
+          "alt_alan_adi",
+          "marka_adi"
+        ],
+        "parca": "sahibinden"
+      },
+      {
+        "alan": "mhrsrandevumgovtr.lol",
+        "marka": "mhrs",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "mhrsrandevumgovtr"
+      },
+      {
+        "alan": "ayricaliklar-mobildeyiz.my-homeip.de",
+        "marka": "denizbank",
+        "teknik": [
+          "yazim_hatasi"
+        ],
+        "parca": "ayricaliklar-mobildeyiz"
+      },
+      {
+        "alan": "onlinesite.teb.com.se",
+        "marka": "teb",
+        "teknik": [
+          "marka_adi"
+        ],
+        "parca": "teb"
+      },
+      {
+        "alan": "turkcell-maliye.ph",
+        "marka": "turkcell",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "turkcell-maliye"
+      },
+      {
+        "alan": "online-cebteteb.my-homeip.de",
+        "marka": "teb",
+        "teknik": [
+          "yazim_hatasi"
+        ],
+        "parca": "online-cebteteb"
+      },
+      {
+        "alan": "ptt.avmalisverislerim.com",
+        "marka": "ptt",
+        "teknik": [
+          "alt_alan_adi",
+          "marka_adi"
+        ],
+        "parca": "ptt"
+      },
+      {
+        "alan": "mobilden.teb.com.se",
+        "marka": "teb",
+        "teknik": [
+          "marka_adi"
+        ],
+        "parca": "teb"
+      },
+      {
+        "alan": "hepsicredi.online",
+        "marka": "hepsiburada",
+        "teknik": [
+          "yazim_hatasi"
+        ],
+        "parca": "hepsicredi"
+      },
+      {
+        "alan": "bireysel-giris-cepteb.my-homeip.de",
+        "marka": "teb",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "bireysel-giris-cepteb"
+      },
+      {
+        "alan": "online-teb.my-homeip.de",
+        "marka": "teb",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "online-teb"
+      },
+      {
+        "alan": "cepdeteb-promosyon.my-homeip.de",
+        "marka": "teb",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "cepdeteb-promosyon"
+      },
+      {
+        "alan": "cepteteb-online.com",
+        "marka": "teb",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "cepteteb-online"
+      },
+      {
+        "alan": "tarmkoopmarketonline.blogdns.com",
+        "marka": "tarimkredi",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "tarmkoopmarketonline"
+      },
+      {
+        "alan": "cebteteb-online-com.myonlineportal.de",
+        "marka": "teb",
+        "teknik": [
+          "alt_alan_adi",
+          "yazim_hatasi"
+        ],
+        "parca": "cebteteb-online-com"
+      },
+      {
+        "alan": "sahibinden-guvenliodeme.ilan-siparis-servisi.online",
+        "marka": "sahibinden",
+        "teknik": [
+          "alt_alan_adi",
+          "birlesik"
+        ],
+        "parca": "sahibinden-guvenliodeme"
+      },
+      {
+        "alan": "trendyol.mobilservisleri-45.sbs",
+        "marka": "trendyol",
+        "teknik": [
+          "alt_alan_adi",
+          "marka_adi"
+        ],
+        "parca": "trendyol"
+      },
+      {
+        "alan": "a101-kasim-firsatlari.com",
+        "marka": "a101",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "a101-kasim-firsatlari"
+      },
+      {
+        "alan": "sahibinden-get.mobilservisleri-45.sbs",
+        "marka": "sahibinden",
+        "teknik": [
+          "alt_alan_adi",
+          "birlesik"
+        ],
+        "parca": "sahibinden-get"
+      },
+      {
+        "alan": "ptt-urunler-alisveris.sbs",
+        "marka": "ptt",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "ptt-urunler-alisveris"
+      },
+      {
+        "alan": "ptt-urunler-urun-alisveris.sbs",
+        "marka": "ptt",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "ptt-urunler-urun-alisveris"
+      },
+      {
+        "alan": "aldin-aldin.onthewifi.com",
+        "marka": "a101",
+        "teknik": [
+          "marka_adi"
+        ],
+        "parca": "aldin-aldin"
+      },
+      {
+        "alan": "ptt-urunler-magza.sbs",
+        "marka": "ptt",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "ptt-urunler-magza"
+      },
+      {
+        "alan": "ptt-urunler-satinalma.sbs",
+        "marka": "ptt",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "ptt-urunler-satinalma"
+      },
+      {
+        "alan": "ptt-urunler-secilenurun.sbs",
+        "marka": "ptt",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "ptt-urunler-secilenurun"
+      },
+      {
+        "alan": "instagramtakipcisiparisi.com.ph",
+        "marka": "instagram",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "instagramtakipcisiparisi"
+      },
+      {
+        "alan": "ceptetebmobil.my-homeip.de",
+        "marka": "teb",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "ceptetebmobil"
+      },
+      {
+        "alan": "trendyool.cc",
+        "marka": "trendyol",
+        "teknik": [
+          "yazim_hatasi"
+        ],
+        "parca": "trendyool"
+      },
+      {
+        "alan": "trendy0l.my",
+        "marka": "trendyol",
+        "teknik": [
+          "rakam_ikamesi"
+        ],
+        "parca": "trendy0l"
+      },
+      {
+        "alan": "mhrsgovtr.one",
+        "marka": "mhrs",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "mhrsgovtr"
+      },
+      {
+        "alan": "ceptetebmobili.my-homeip.de",
+        "marka": "teb",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "ceptetebmobili"
+      },
+      {
+        "alan": "calik-yedas-yesilirmak-elektrik-dagitim-a-s.pages.dev",
+        "marka": "yesilirmak",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "calik-yedas-yesilirmak-elektrik-dagitim-a-s"
+      },
+      {
+        "alan": "sahiblndenkaskodestek.com",
+        "marka": "sahibinden",
+        "teknik": [
+          "yazim_hatasi"
+        ],
+        "parca": "sahiblndenkaskodestek"
+      },
+      {
+        "alan": "isahibinden.tr",
+        "marka": "sahibinden",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "isahibinden"
+      },
+      {
+        "alan": "isahibinden.com.tr",
+        "marka": "sahibinden",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "isahibinden"
+      },
+      {
+        "alan": "vakifbank.com.ph",
+        "marka": "vakifbank",
+        "teknik": [
+          "marka_adi"
+        ],
+        "parca": "vakifbank"
+      },
+      {
+        "alan": "pttavm.mobil-paylasim.com",
+        "marka": "ptt",
+        "teknik": [
+          "alt_alan_adi",
+          "birlesik",
+          "marka_adi"
+        ],
+        "parca": "pttavm"
+      },
+      {
+        "alan": "sahibinden.ilan-siparishzmetleri.sbs",
+        "marka": "sahibinden",
+        "teknik": [
+          "alt_alan_adi",
+          "marka_adi"
+        ],
+        "parca": "sahibinden"
+      },
+      {
+        "alan": "netflix-col.vercel.app",
+        "marka": "netflix",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "netflix-col"
+      },
+      {
+        "alan": "snapchat.academy",
+        "marka": "snapchat",
+        "teknik": [
+          "marka_adi"
+        ],
+        "parca": "snapchat"
+      },
+      {
+        "alan": "all-music-spotify-vnzx.netlify.app",
+        "marka": "spotify",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "all-music-spotify-vnzx"
+      },
+      {
+        "alan": "instagramsupporte.vercel.app",
+        "marka": "instagram",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "instagramsupporte"
+      },
+      {
+        "alan": "netflix-orcin-xi.vercel.app",
+        "marka": "netflix",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "netflix-orcin-xi"
+      },
+      {
+        "alan": "ptt-sepet-alisveris-islem.sbs",
+        "marka": "ptt",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "ptt-sepet-alisveris-islem"
+      }
+    ],
+    "supheli_olmayanlar": [
+      "4axiontheravexultronicengineering.cyou",
+      "mobil-yayin.com",
+      "clsradnsong.ooguy.com",
+      "telefonmagazasi.com",
+      "kdaomcnaownr.opik.net",
+      "firsonlmks.opik.net",
+      "1axiomeltharvonicquantumengineering.cyou",
+      "muzebaharim.com",
+      "arzumindirimkeyfiss.com",
+      "arzumstindirimne.com",
+      "arzumindirimal499.com",
+      "arzumstindirimwq.com",
+      "carfilovista.com.tr",
+      "aekarackiralama.org",
+      "avnrentcar.com",
+      "gokyolu.gifts",
+      "alo182online.sbs",
+      "mhrsmskd.cfd",
+      "kiralamago.online",
+      "garentafilorental.net",
+      "avnfilo.net",
+      "adkrentacar.com",
+      "mhesers.duckdns.org",
+      "zehrasoftdanismanlik.space",
+      "systemp.live",
+      "avsarackirala.online",
+      "hemenarabakiralama.net",
+      "101-extra-online-ozel-alisveris-indirim-tr.alisveris.top",
+      "6312211422245222224552245596.xyz",
+      "mhsresem.duckdns.org",
+      "alo182burdahemen.sbs",
+      "pants.milkytuba.info",
+      "javetodimi.online",
+      "cupboard.milkytuba.info",
+      "101-extra-alisveris-indirim-mobil-online-tr.alisveris.me",
+      "koaskocnawokcsads.ooguy.com",
+      "asxcasdcsdacxczvte.com.tr",
+      "kargomhizlikapimda.com",
+      "metabingundyiz.cfd",
+      "osinigamiyor.cfd",
+      "poadvewxca.giize.com",
+      "benaxceace.giize.com",
+      "muhnhakrnsa.theworkpc.com",
+      "101-mobil-extra-sadece-bugune-ozel-alisveris-tr.trendde.top",
+      "101-extra-sadece-online-ozel-mobil-tr.shopinger.top",
+      "101-extra-mobil-bugune-ozel-online-tr.alisversinde.top",
+      "odeme-birim-10.sbs",
+      "mutluevmutluaile.mobile",
+      "online-sozlesme.odeme-birim-10.sbs",
+      "arzumindirimkeyyff.com",
+      "hizlirnvdu.duckdns.org",
+      "mhrnvdusgklabsla.cfd",
+      "101homenst.duckdns.org",
+      "101-extra-sadece-bugune-ozel-mobil-alisveris.siparisvar.top",
+      "merso070401.site",
+      "basvurularinakasimdabaslat.cloud",
+      "6xentavexoriontechnologies.cyou",
+      "a.101can-firstgecekasim.org",
+      "cuz0405.site",
+      "calarsaat.best",
+      "quia-voluptatibus-magnam.top",
+      "cez0624.site",
+      "b.101-kasimgece29w.org",
+      "101-extra-bugun-icin-gecerli-alisveris-indirimi-mobil.search-tr.online",
+      "101-extra-sadece-bugune-ozel-mobil-cep-tr.siparis.top",
+      "101-mobil-alisveris-online-tr.kasim-ozel.online",
+      "101-extra-alisveris-mobil-cep-tr.giris-mobilde.online",
+      "101-extra-online-mobil-alisveris-indirimi-tr.boy040563.site",
+      "fenvatru.cfd",
+      "101-mobil-alisvers-online-ozel-tr.sponsorda.online",
+      "101-mobil-alisveris-sadece-bugune-ozel-tr.meraz441.me",
+      "516867200712.cloud",
+      "kriptoetkinlik.online",
+      "infotrsk.casa",
+      "akeepleiadfavus.top",
+      "tarmkoopmarksonlineqq.dyndns.tv",
+      "tarmkpmarkonlin.blogdns.com",
+      "ffokncoats2c.gleeze.com",
+      "kodoacnaktnase.mywire.org",
+      "arzumstindirimszzl.com"
+    ]
+  }
+}

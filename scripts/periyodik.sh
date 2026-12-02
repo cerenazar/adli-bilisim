@@ -10,6 +10,7 @@ LOG="data/logs/$(date -u +%Y-%m-%d).log"
 {
   echo "=== $(date -u +%Y-%m-%dT%H:%M:%SZ) başladı ==="
   uv run python -m collector.sgb --gun 3
+  uv run python -m analyzers.alan_yasi --limit 100   # yeni alan adlarının kayıt tarihi (RDAP)
   if docker info >/dev/null 2>&1; then
     uv run python -m crawler.run --saat 72 --limit 150
   else
