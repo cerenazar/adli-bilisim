@@ -508,14 +508,14 @@
   "imc25": {
     "turkce_satir": 95,
     "kapsamda": {
-      "mesaj": 56,
-      "iddia_edilen": 41,
-      "dogru": 41,
+      "mesaj": 59,
+      "iddia_edilen": 43,
+      "dogru": 43,
       "kesinlik": 1.0,
-      "duyarlilik": 0.732,
-      "f1": 0.845
+      "duyarlilik": 0.729,
+      "f1": 0.843
     },
-    "kapsam_disi_satir": 39,
+    "kapsam_disi_satir": 36,
     "kapsam_disinda_marka_iddiasi": [
       [
         "whatsapp",
@@ -602,6 +602,11 @@
         "beklenen": "vakifbank",
         "tahmin": NaN,
         "metin": "Bireysel Limitleriniz Gü<URL><NAMED_ENTITY> <URL> <NAMED_ENTITY>"
+      },
+      {
+        "beklenen": "superonline",
+        "tahmin": NaN,
+        "metin": "<NAMED_ENTITY> Numaraniz:<US_BANK_NUMBER>, <NAMED_ENTITY>: <US_DRIVER_LICENSE> ile tum islemlerinizi <URL> üzerinden <NAMED_ENTITY> gerceklestirebilirsiniz. <US_DRIVER_LICENSE>"
       }
     ]
   },

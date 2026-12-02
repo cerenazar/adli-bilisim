@@ -1,0 +1,17 @@
+{
+  "marka": "amazon",
+  "dosyalar": [
+    {
+      "dosya": "01_commons.svg",
+      "tur": "commons_arama",
+      "kaynak": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "commons_dosya": "File:Amazon logo.svg",
+      "lisans": "Public domain",
+      "indirme_utc": "2026-12-02T12:53:31Z",
+      "sha256": "60a60cfd55864e76a5fec5c851ca9898363bac5027e081b9ce6c4a4325fd197a",
+      "bayt": 5530,
+      "icerik_turu": "image/svg+xml"
+    }
+  ],
+  "hatalar": []
+}

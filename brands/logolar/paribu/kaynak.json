@@ -19,6 +19,17 @@
       "sha256": "4dd40222d25e351ca69c47374359b72bd96197d1c5d3a0a241183599e2b36e9f",
       "bayt": 5185,
       "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "03_commons.svg",
+      "tur": "commons_arama",
+      "kaynak": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Paribu_logosu.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "commons_dosya": "File:Paribu logosu.svg",
+      "lisans": "Public domain",
+      "indirme_utc": "2026-12-02T12:53:32Z",
+      "sha256": "e032903fce810087534c77c5fd1ca1f78f61b8b8ee05f2a7e7bccd6ce7eacb22",
+      "bayt": 556,
+      "icerik_turu": "image/svg+xml"
     }
   ],
   "hatalar": [],

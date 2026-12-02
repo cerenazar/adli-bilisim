@@ -50,6 +50,8 @@ IMC25_ESLEME = {
     "paribu": "paribu", "vodafone": "vodafone", "isbank": "isbank", "cepteteb": "teb", "akbank": "akbank",
     "yapikredi": "yapikredi", "vkfbnk": "vakifbank", "vakifbank": "vakifbank", "hgs": "hgs",
     "e-devlet": "edevlet", "trendyol": "trendyol",
+    # 02.12.2026'da tabana eklenen kurumlar
+    "boyner büyük mağazacılık as": "boyner", "okx": "okx", "superonline": "superonline",
 }
 
 

@@ -23,15 +23,17 @@ def onceki_isaretler() -> dict[str, tuple[bool, str]]:
     sonuc = {}
     for satir in LISTE.read_text(encoding="utf-8").splitlines():
         h = [x.strip() for x in satir.strip().strip("|").split("|")]
-        if len(h) == 5 and h[0] in ("[ ]", "[x]", "[X]"):
-            sonuc[h[2]] = (h[0].lower() == "[x]", h[4])
+        if len(h) >= 5 and h[0] in ("[ ]", "[x]", "[X]"):
+            sonuc[h[2]] = (h[0].lower() == "[x]", h[-1])
     return sonuc
 
 
 def main() -> None:
-    rapor_yolu = sorted((KLASOR / "dogrulama").glob("*.json"))[-1]
+    rapor_yolu = sorted((KLASOR / "dogrulama").glob("20*.json"))[-1]  # wikidata_*.json hariç
     rapor = json.loads(rapor_yolu.read_text(encoding="utf-8"))
     eski = onceki_isaretler()
+    wd_yollar = sorted((KLASOR / "dogrulama").glob("wikidata_*.json"))
+    wd = json.loads(wd_yollar[-1].read_text(encoding="utf-8")) if wd_yollar else {"alanlar": {}}
     gecemeyen, gecen = [], []
     for s in rapor["sonuclar"]:
         ok = s.get("baslikta_marka_var") and not s.get("hata")
@@ -40,9 +42,12 @@ def main() -> None:
         if son_host and son_host.removeprefix("www.") != s["alan_adi"].removeprefix("www."):
             sonuc += f", yönlendirme: {son_host}"
         onay, not_ = eski.get(s["alan_adi"], (False, ""))
-        satir = f"| {'[x]' if onay else '[ ]'} | {s['marka']} | {s['alan_adi']} | {re.sub(r'[|]', '/', sonuc)} | {not_} |"
+        ogeler = (wd["alanlar"].get(s["alan_adi"]) or {}).get("ogeler") or []
+        wd_metin = "; ".join(f"{o['etiket']} ({o['qid']})" for o in ogeler[:3]) or "-"
+        satir = (f"| {'[x]' if onay else '[ ]'} | {s['marka']} | {s['alan_adi']} | {re.sub(r'[|]', '/', sonuc)} | "
+                 f"{wd_metin} | {not_} |")
         (gecen if ok else gecemeyen).append(satir)
-    bas = "| Onay | Marka | Alan adı | Otomatik sonuç | Not |\n|---|---|---|---|---|\n"
+    bas = "| Onay | Marka | Alan adı | Otomatik sonuç | Wikidata resmî sitesi (P856) | Not |\n|---|---|---|---|---|---|\n"
     toplam = len(gecen) + len(gecemeyen)
     onayli = sum(1 for v in eski.values() if v[0])
     LISTE.write_text(
@@ -54,6 +59,10 @@ def main() -> None:
         "verir**: alan adını adres çubuğuna elle yaz (arama sonucundan tıklama), sayfanın kurumun sitesi olduğunu ve "
         "sertifikanın kuruma ait olduğunu kontrol et, mümkünse kurumun Vikipedi sayfasındaki resmî site bağlantısıyla "
         "karşılaştır; `[ ]` → `[x]`. Şüphe varsa Not sütununa yaz.\n\n"
+        f"**Wikidata sütunu** bağımsız ikinci kaynaktır (`brands/wikidata_capraz.py`, "
+        f"{wd.get('kontrol_utc', 'yok')}): resmî sitesi (P856) tam olarak bu alan adı olan Wikidata öğeleri. Doğru "
+        "kurum görünüyorsa alan adı iki bağımsız kaynakla desteklenir. `-` alan adının yanlış olduğunu göstermez "
+        "(ikincil alanlar genelde Wikidata'da yoktur); bunlara tarayıcıda daha dikkatli bak.\n\n"
         f"## 1. Otomatik kontrolden geçemeyenler ({len(gecemeyen)})\n"
         "Bot koruması, boş başlık ya da başlıkta marka adının farklı yazılması; alan adının yanlış olduğu anlamına "
         "gelmez, ama mutlaka elle bakılmalı.\n\n" + bas + "\n".join(gecemeyen) + "\n\n"

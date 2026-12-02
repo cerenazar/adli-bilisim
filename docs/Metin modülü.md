@@ -20,7 +20,7 @@ Bir mesajı alır, şunları döndürür:
 2. **URL'ler ayrılır.** Alan adındaki marka (`ptt-kargo.xyz`) mesajın iddiası sayılmaz. Sayılsaydı
    "mesaj PTT diyor, bağlantı PTT'ye ait değil" çelişkisi hiç görülemezdi. Alan adı URL modülünün işidir.
 3. **Normalleştirme.** Türkçe küçük harf (I→ı, İ→i), ardından ASCII (ş→s, ı→i). "PTT", "Ptt", "pTT" aynı olur.
-4. **Marka arama.** Marka tabanındaki (51 marka) anahtar sözcükler aranır:
+4. **Marka arama.** Marka tabanındaki (57 kurum) anahtar sözcükler aranır:
    - Kısa sözcükler (ptt, teb, bim) tam sözcük olmalı: "tebrikler" TEB sayılmaz; "TEB'den" ve "PTTden"
      sayılır. Kesmesiz yalnızca ünsüzle başlayan ekler kabul edilir ("gib"+"i" = "gibi" olmasın diye).
    - Uzun sözcüklere ek gelebilir: "Trendyoldan".
@@ -47,7 +47,7 @@ Kurallar yalnızca Oltanom **train** bölümüne bakılarak geliştirildi; **tes
 | **Oltanom test** | 1.434 | **1,000** | **0,934** | **0,966** |
 | ↳ yalnızca oltalama | 591 | 1,000 | 1,000 | 1,000 |
 | ↳ yalnızca meşru | 843 | 1,000 | 0,887 | 0,940 |
-| **IMC25 gerçek Türkçe** (tabandaki markalar) | 56 | **1,000** | **0,732** | 0,845 |
+| **IMC25 gerçek Türkçe** (tabandaki markalar) | 59 | **1,000** | **0,729** | 0,843 |
 
 **Gerçek kişisel mesajlarda yanlış alarm:** TurkishSMSCollection'ın 2.215 "Normal" mesajında (insanlar arası
 SMS) 13 marka iddiası çıktı. 13'ü de markanın gerçekten anıldığı mesajlar ("PTT ile mi gönderdiniz?",
@@ -75,5 +75,7 @@ Düzeltmeler Oltanom/IMC25 başarımını değiştirmedi (yukarıdaki tablo düz
 
 ## Bilinen sınırlılıklar
 - Sözlükler elle yazıldı; yeni bir marka ancak tabana eklenince tanınır.
-- Oltanom sentetik; gerçek mesajlarda başarım düşük olabilir. Gerçek mesaj sayısı (IMC25: 56) küçük.
+- Oltanom sentetik; gerçek mesajlarda başarım düşük olabilir. Gerçek mesaj sayısı (IMC25: 59) küçük.
+- 02.12.2026'da tabana 6 kurum eklendi (TÜVTÜRK, FİLE, HSBC, Boyner, Superonline, OKX); IMC25 kapsamı 56'dan 59
+  mesaja çıktı. Oltanom sonuçları değişmedi (yeniden ölçüldü).
 - Tema sözlüğü basit; tema doğruluğu henüz ölçülmedi (Oltanom'un `scenario` alanı bizim temalarla birebir örtüşmüyor).

@@ -221,6 +221,32 @@ def topla(marka: dict) -> dict:
     return rapor
 
 
+def commons_ekle(marka_id: str, baslik: str) -> dict:
+    """Wikimedia Commons'taki bir dosyayı (ör. "File:Amazon logo.svg") lisans bilgisiyle aday olarak ekler.
+    Resmî sitesi bot korumalı ve Wikidata'da logosu olmayan kurumlar için."""
+    bilgi = _json("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(
+        {"action": "query", "titles": baslik, "prop": "imageinfo", "iiprop": "url|extmetadata", "format": "json"}))
+    ii = (next(iter(bilgi["query"]["pages"].values())).get("imageinfo") or [None])[0]
+    if not ii:
+        raise ValueError(f"Commons'ta bulunamadı: {baslik}")
+    _, _, icerik, veri = _commons(ii["url"])
+    hedef = LOGOLAR / marka_id
+    hedef.mkdir(parents=True, exist_ok=True)
+    kayit_yolu = hedef / "kaynak.json"
+    rapor = (json.loads(kayit_yolu.read_text(encoding="utf-8")) if kayit_yolu.exists()
+             else {"marka": marka_id, "dosyalar": [], "hatalar": []})
+    uzanti = UZANTI.get(icerik) or Path(urlsplit(ii["url"]).path).suffix.lstrip(".").lower() or "bin"
+    ad = f"{len(rapor['dosyalar']) + 1:02d}_commons.{uzanti}"
+    (hedef / ad).write_bytes(veri)
+    kayit = {"dosya": ad, "tur": "commons_arama", "kaynak": ii["url"], "commons_dosya": baslik,
+             "lisans": ((ii.get("extmetadata") or {}).get("LicenseShortName") or {}).get("value"),
+             "indirme_utc": datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"),
+             "sha256": hashlib.sha256(veri).hexdigest(), "bayt": len(veri), "icerik_turu": icerik}
+    rapor["dosyalar"].append(kayit)
+    kayit_yolu.write_text(json.dumps(rapor, ensure_ascii=False, indent=2), encoding="utf-8")
+    return kayit
+
+
 def elle_ekle(marka_id: str, dosya: Path, kaynak: str) -> dict:
     """Bot korumalı sitelerden tarayıcıyla kaydedilen logoyu kayda geçirir (SHA-256 + UTC + kaynak)."""
     hedef = LOGOLAR / marka_id
@@ -309,9 +335,14 @@ def main() -> None:
     p.add_argument("--elle", nargs=3, metavar=("MARKA", "DOSYA", "KAYNAK_URL"),
                    help="tarayıcıyla kaydedilmiş bir logoyu kayda geçir")
     p.add_argument("--sayfa", action="store_true", help="yalnızca seçim sayfasını yeniden üret")
+    p.add_argument("--commons", nargs=2, metavar=("MARKA", "DOSYA_BASLIGI"),
+                   help='Wikimedia Commons dosyasını aday olarak ekle, ör. amazon "File:Amazon logo.svg"')
     a = p.parse_args()
     markalar = yaml.safe_load((KLASOR / "markalar.yaml").read_text(encoding="utf-8"))["markalar"]
-    if a.elle:
+    if a.commons:
+        k = commons_ekle(*a.commons)
+        print(f"Eklendi: {a.commons[0]}/{k['dosya']} kod={k['sha256'][:8]} lisans={k['lisans']}")
+    elif a.elle:
         k = elle_ekle(a.elle[0], Path(a.elle[1]), a.elle[2])
         print(f"Eklendi: {a.elle[0]}/{k['dosya']} sha256={k['sha256']}")
     elif not a.sayfa:

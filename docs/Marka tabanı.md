@@ -3,62 +3,103 @@
 Dosya: `brands/markalar.yaml` · Logolar: `brands/logolar/` · Alan adı onayı: `brands/onay_listesi.md` ·
 Kapsam ölçümü: `uv run python -m eval.marka_kapsami` (sonuç: `eval/sonuclar/marka_kapsami.json`)
 
-## Öneri formundaki ölçüt ve durum (02.12.2026)
+**Durum tarihi: 02.12.2026, 18:10 UTC.** SGB verisi 2 saatte bir büyüdüğü için sayılar betik yeniden
+çalıştırıldıkça değişir; her sayının kaynağı yanında yazılı.
 
-| Ölçüt | Durum | Kanıt |
+## Öneri formundaki ölçüt ve durum
+
+| Ölçüt (öneri formu, H1) | Durum | Kanıt |
 |---|---|---|
-| En az 15 kurum | **51 kurum** | `brands/markalar.yaml` |
-| Resmî alan adı | 51 kurumun hepsinde; toplam **66 alan adı** | Otomatik ön kontrol `brands/dogrulama/2026-12-02.json`: 52'si başarılı, 14'ü bot koruması ya da başlık farkı nedeniyle elle bakılacak. İnsan onayı: `brands/onay_listesi.md` |
-| Logo | **46 kurum, 83 logo**; insan tarafından seçildi | `markalar.yaml` → `logolar` (dosya özetinin ilk 8 karakteri); kaynak, UTC ve SHA-256: `brands/logolar/<id>/kaynak.json` |
-| Anahtar sözcük | 51 kurumun hepsinde | Türkçe karakterli ve ASCII yazımlar; gündelik anlamı da olan sözcükler ayrı (`zayif_sozcukler`) |
-| Listenin her gün otomatik taranması | 2 saatte bir (launchd) | `uv run python -m eval.altyapi_ozeti`: 01.12'de 6, 02.12'de 6 toplayıcı çalışması |
+| En az 15 kurum | **57 kurum** | `brands/markalar.yaml` |
+| Resmî alan adı | 57 kurumun hepsinde; toplam **72 alan adı** | İki bağımsız otomatik kontrol, insan onayı: aşağıda |
+| Logo | **46 kurum, 83 logo**; insan seçti | `markalar.yaml` → `logolar`; kaynak, UTC, SHA-256: `brands/logolar/<id>/kaynak.json` |
+| Anahtar sözcük | 57 kurumun hepsinde | Türkçe karakterli ve ASCII yazımlar; gündelik anlamı da olan sözcükler ayrı (`zayif_sozcukler`) |
+| Listenin her gün otomatik taranması | 2 saatte bir (launchd) | `uv run python -m eval.altyapi_ozeti`: 01.12'de 6, 02.12'de 7 çalışma; 1.331 yakalamanın hepsinde delil bütünlüğü doğrulandı |
+
+### Resmî alan adlarının doğrulanması
+Bir alan adının "resmî" sayılması için üç adım var:
+
+| Adım | Ne yapıyor | Sonuç |
+|---|---|---|
+| 1. Otomatik ön kontrol (`brands/dogrula.py`) | DNS, HTTPS, yönlendirme, sayfa başlığında kurum adı | 72 alan adından 57'si geçti; 15'i bot koruması (Cloudflare), boş başlık ya da başlıkta farklı yazım nedeniyle geçemedi (`brands/dogrulama/2026-12-02.json`) |
+| 2. Bağımsız ikinci kaynak (`brands/wikidata_capraz.py`) | Wikidata'da "resmî web sitesi" (P856) tam olarak bu alan adı olan kurum | 72 alan adından 50'si doğru kurumla eşleşti. Otomatik kontrolden geçemeyen 15'in 9'u burada doğrulandı (Turkcell, A101, Sahibinden, Yurtiçi…) (`brands/dogrulama/wikidata_2026-12-02.json`) |
+| 3. İnsan onayı (`brands/onay_listesi.md`) | Tarayıcıda elle kontrol, iki kaynağın sonucu yan yana | Sürüyor |
+
+İki kaynakta da doğrulanmayan alan adları (pttavm.com, paraf.com.tr, parafcard.com.tr, hepsijet.com,
+amazon.com.tr, superonline.net) insan onayında özellikle kontrol ediliyor.
 
 ## Neden bu kurumlar? ("Türkiye'de sık taklit edilen")
 
-Kurum listesinin ilk hâli öneri aşamasındaki araştırmadan geldi (CLAUDE.md: kargo/PTT, HGS, e-Devlet/SGK, bankalar,
-operatörler, TOKİ). Sonra veride görülen kurumlar eklendi. Kurumların gerçekten taklit edildiği dört bağımsız
-kaynakla ölçüldü:
+İlk liste öneri aşamasındaki araştırmadan geldi: kargo/PTT, HGS, e-Devlet/SGK, bankalar, operatörler, TOKİ.
+Sonra **veride taklit edildiği görülen kurumlar eklendi** (02.12.2026: TÜVTÜRK, FİLE Market, HSBC Türkiye,
+Boyner, Turkcell Superonline, OKX). Bu eklemelerin resmî alan adları Wikidata'dan alındı ve ön kontrolden
+geçirildi.
+
+Kurumların gerçekten taklit edildiği dört bağımsız kaynakla ölçüldü:
 
 | Kaynak | Ne sayıldı | Sonuç |
 |---|---|---|
-| SGB oltalama alan adları (gerçek, 28.11.2026'dan beri) | Alan adında URL modülünün bulduğu marka | 654 alan adının 91'inde tabandaki bir kurum |
-| Yakalanan canlı oltalama sayfaları (gerçek) | Sayfanın taklit ettiği kurum | 130 sayfanın 36'sında tabandaki bir kurum |
-| IMC25 Türkçe mesajları (gerçek) | Veri setinin `named_entity` etiketi | 49 mesajda tabandaki bir kurum |
+| SGB oltalama alan adları (gerçek, 28.11.2026'dan beri) | Alan adında URL modülünün bulduğu kurum | 737 alan adının 101'inde (%14) tabandaki bir kurum |
+| Yakalanan canlı oltalama sayfaları (gerçek) | Sayfanın taklit ettiği kurum (taslak etiket, yoksa sayfa modülü) | 140 sayfanın 48'inde tabandaki bir kurum |
+| IMC25 Türkçe mesajları (gerçek) | Veri setinin `named_entity` etiketi | 52 mesajda tabandaki bir kurum |
 | Oltanom (sentetik) | Mesajın adına konuştuğu kurum | Setteki 40 kurumun **hepsi** tabanda |
 
-**Sonuç:** 51 kurumun **49'u** en az bir kaynakta, **32'si gerçek veride** (SGB, sayfa ya da IMC25) görülüyor.
-Gerçek veride en çok görülenler: TEB (26 alan adı), Sahibinden (12 alan adı, 1 sayfa), PTT (11 alan adı,
-4 sayfa), A101, MHRS, Trendyol, Binance (IMC25'te 20 mesaj), DenizBank, Halkbank.
+**Sonuç:** 57 kurumun **55'i** en az bir kaynakta, **39'u gerçek veride** (SGB, sayfa ya da IMC25) görülüyor.
+Gerçek veride en çok görülenler:
+
+| Kurum | Görüldüğü yer |
+|---|---|
+| TEB | 27 alan adı |
+| Sahibinden | 15 alan adı, 2 sayfa |
+| PTT | 11 alan adı, 4 sayfa |
+| A101 | 7 alan adı, 3 sayfa |
+| MHRS | 6 alan adı, 5 sayfa |
+| FİLE Market | 6 sayfa; aynı kit gleeze.com'un birçok alt alanında |
+| Binance | IMC25'te 20 mesaj |
+| DenizBank | IMC25'te 9 mesaj |
+| Halkbank | IMC25'te 7 mesaj |
 
 **Hiçbir kaynakta görülmeyen 2 kurum:**
 - **KGM (Karayolları):** Kendi sitesinde sahte borç SMS'lerine karşı uyarı duyurusu var ("Kamuoyunun Dikkatine",
   kgm.gov.tr, DuyuruDetay Parameter=2065). Şikayetvar'da Eylül–Ekim 2025'te "Karayolları Genel Müdürlüğü adına"
-  gönderilmiş otoyol borcu SMS şikâyetleri okundu (02.12.2026). Ayrıca HGS temalı mesajların hedefi olduğu için
-  tabanda tutuldu.
-- **TOKİ:** Sosyal konut kurası teması nedeniyle eklendi. Bu tema 2025–26 için ön araştırmada geçiyor, ama somut
-  bir oltalama örneği **doğrulanmadı**. Örnek bulunamazsa sınırlılık olarak raporlanacak.
+  gönderilmiş otoyol borcu SMS şikâyetleri okundu (02.12.2026). HGS temalı mesajların hedefi.
+- **TOKİ:** Kurumun kendi sitesinde, 14–25 Eylül 2026 kiralık sosyal konut başvuruları için yayımlanmış bir
+  dolandırıcılık uyarısı var (toki.gov.tr/haber/tokiden-vatandaslara-onemli-uyari, 02.12.2026'da okundu): "TOKİ
+  adını ve logosunu kullanarak telefon, SMS, WhatsApp ya da sosyal medya platformları üzerinden… ücret, kapora
+  veya işlem bedeli talep eden kişilere kesinlikle itibar edilmemesi". Şikayetvar'da da "TOKİ Adını Kullanarak
+  Gönderilen Sahte SMS" başlıklı bir şikâyet var. Henüz bizim verimizde yakalanmış bir TOKİ sayfası yok.
 
 **Yorum:** SGB alan adlarının yalnızca %14'ünde bir kurum adı geçiyor. Oltalama alan adlarının çoğu markasız:
-araç kiralama, sahte mağaza, "101-extra" gibi kampanya adları. Bu yüzden tabanın asıl işlevi, kurum taklidi
-yapan alt kümeyi tanımak; markasız dolandırıcılık bu projenin kapsamı dışında.
+araç kiralama, sahte mağaza, "101-extra" gibi kampanya adları. Tabanın işlevi, kurum taklidi yapan alt kümeyi
+tanımak; markasız dolandırıcılık bu projenin kapsamı dışında.
 
 ## Tabanın eksikleri (veride görülüp tabanda olmayanlar)
 
-| Kurum | Nerede görüldü | Not |
+| Kurum | Nerede görüldü | Neden eklenmedi |
 |---|---|---|
-| Koç (araç kiralama, "Koç Filosu") | 3 canlı sayfa | Sahte araç kiralama; resmî alan adı doğrulanmalı |
-| FİLE Market | 2 canlı sayfa | Kart ve CVV isteyen sahte market sayfası |
-| TÜVTÜRK | 1 canlı sayfa | Araç muayenesi teması |
-| HSBC, Ahlatcı Yatırım | 1'er sayfa | |
-| Boyner, Superonline, OKX, MediaMarkt | IMC25 | |
+| "Koç Filosu" (araç kiralama) | 3 canlı sayfa | Hangi gerçek kurumu taklit ettiği belirsiz; sahte bir kiralama markası olabilir |
+| Ahlatcı Yatırım | 1 canlı sayfa | Wikidata'da kaydı yok; resmî alan adı iki kaynakla doğrulanamadı |
+| MediaMarkt, Twitter ve diğerleri | IMC25, birer mesaj | Tek örnek; oltalama değil reklam ya da siyasi mesaj |
 
-Bu kurumlar resmî alan adları doğrulanınca tabana eklenecek. Doğrulama yapılmadan alan adı yazılmaz.
+## Bilinen sınırlılıklar
+- **Logo:**
+  - 11 kurumda asıl logo seçilmedi. 7'sinin adayı var (Turkcell, Amazon, TÜVTÜRK, FİLE, HSBC, Boyner, OKX).
+  - HGS, Sahibinden, HepsiJet ve Superonline'ın sitesi bot korumalı ve Wikimedia Commons'ta logoları yok; logo
+    tarayıcıyla kaydedilecek.
+  - Turkcell için Commons'ta yalnızca "Turkcell Kuzey Kıbrıs" logosu var; asıl logo bu değil.
+- **Taslak etiketler:** Sayfa sayılarındaki kurum bilgisi kısmen ajan taslak etiketlerine dayanıyor; insan
+  gözden geçirmesi sürüyor. Örneğin `hsbcau.jrni.com` HSBC'nin meşru randevu platformu olabilir.
 
 ## Nasıl güncellenir?
 1. Kurum `markalar.yaml`'a eklenir: `id`, `ad`, `tema`, `resmi_alan_adlari`, `anahtar_sozcukler`, varsa
    `zayif_sozcukler`.
-2. Alan adı ön kontrolü (`uv run python -m brands.dogrula`) ve onay listesi
-   (`uv run python -m brands.onay_listesi_uret`) yenilenir, insan onaylar.
-3. Logo adayları toplanır (`uv run python -m brands.logo_topla --marka <id>`) ve seçim sayfasından seçilir. Bot
-   korumalı sitelerde logo tarayıcıyla kaydedilip `--elle <id> <dosya> <kaynak_url>` ile eklenir.
-4. Kapsam yeniden ölçülür (`uv run python -m eval.marka_kapsami`).
+2. Doğrulama:
+   - `uv run python -m brands.dogrula`
+   - `uv run python -m brands.wikidata_capraz`
+   - `uv run python -m brands.onay_listesi_uret`
+   - insan onayı.
+3. Logo:
+   - `uv run python -m brands.logo_topla --marka <id>`, gerekirse `--commons <id> "File:..."` ya da
+     `--elle <id> <dosya> <kaynak_url>`.
+   - Seçim `brands/logolar/secim.html` sayfasından yapılır; seçilen kodlar `logolar` alanına yazılır.
+4. Kapsam yeniden ölçülür: `uv run python -m eval.marka_kapsami`.

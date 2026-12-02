@@ -534,9 +534,9 @@
   },
   "gercek_mesru": {
     "url": 1138,
-    "supheli": 4,
+    "supheli": 5,
     "yanlis_alarm_orani": 0.004,
-    "marka_bulunan": 54,
+    "marka_bulunan": 55,
     "supheli_ornekler": [
       {
         "url": "gonder.parafcard.com",
@@ -570,6 +570,15 @@
           "marka_taklidi"
         ],
         "marka": "halkbank"
+      },
+      {
+        "url": "www.superonlinebasvurusu.com",
+        "puan": 4,
+        "bulgular": [
+          "marka_taklidi",
+          "supheli_sozcuk"
+        ],
+        "marka": "superonline"
       }
     ],
     "marka_bulunan_ornekler": [
@@ -950,65 +959,72 @@
         "teknik": [
           "marka_adi"
         ]
+      },
+      {
+        "url": "www.superonlinebasvurusu.com",
+        "marka": "superonline",
+        "teknik": [
+          "birlesik"
+        ]
       }
     ]
   },
   "sgb": {
-    "alan": 516,
-    "supheli": 119,
-    "marka_bulunan": 74,
+    "alan": 654,
+    "supheli": 143,
+    "marka_bulunan": 94,
     "kategori_bazinda": {
       "PH": {
-        "alan": 395,
-        "supheli": 76,
-        "marka_bulunan": 52
+        "alan": 515,
+        "supheli": 94,
+        "marka_bulunan": 67
       },
       "BP": {
-        "alan": 121,
-        "supheli": 43,
-        "marka_bulunan": 22
+        "alan": 139,
+        "supheli": 49,
+        "marka_bulunan": 27
       }
     },
     "markalar": [
       [
         "teb",
-        24
+        26
+      ],
+      [
+        "sahibinden",
+        12
       ],
       [
         "ptt",
         11
       ],
       [
-        "sahibinden",
-        11
+        "a101",
+        7
+      ],
+      [
+        "mhrs",
+        6
       ],
       [
         "trendyol",
         5
       ],
       [
+        "pazarama",
+        4
+      ],
+      [
+        "garanti",
+        4
+      ],
+      [
         "instagram",
         4
       ],
       [
-        "pazarama",
-        3
-      ],
-      [
-        "mhrs",
-        2
-      ],
-      [
-        "a101",
-        2
-      ],
-      [
         "netflix",
         2
-      ],
-      [
-        "garanti",
-        1
       ],
       [
         "enabiz",
@@ -1045,20 +1061,36 @@
       [
         "spotify",
         1
+      ],
+      [
+        "qnb",
+        1
+      ],
+      [
+        "hsbc",
+        1
+      ],
+      [
+        "file",
+        1
+      ],
+      [
+        "tuvturk",
+        1
       ]
     ],
     "teknikler": [
       [
         "birlesik",
-        52
-      ],
-      [
-        "marka_adi",
-        16
+        66
       ],
       [
         "alt_alan_adi",
-        14
+        25
+      ],
+      [
+        "marka_adi",
+        22
       ],
       [
         "yazim_hatasi",
@@ -1072,39 +1104,39 @@
     "bulgular": [
       [
         "yeni_uzanti",
-        212
+        261
       ],
       [
         "paylasimli_alan",
-        113
+        133
       ],
       [
         "marka_taklidi",
-        72
+        89
       ],
       [
         "supheli_sozcuk",
-        67
+        74
       ],
       [
         "rakam_agirlikli",
-        59
+        66
       ],
       [
         "cok_tire",
-        33
+        37
       ],
       [
         "alt_alan_adi",
-        14
-      ],
-      [
-        "idn",
-        4
+        25
       ],
       [
         "zayif_marka_sozcugu",
-        2
+        5
+      ],
+      [
+        "idn",
+        5
       ]
     ],
     "marka_ornekleri": [
@@ -1715,6 +1747,177 @@
           "birlesik"
         ],
         "parca": "ptt-sepet-alisveris-islem"
+      },
+      {
+        "alan": "qnbfinansiibank.ph",
+        "marka": "qnb",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "qnbfinansiibank"
+      },
+      {
+        "alan": "hsbconlinemobile.ph",
+        "marka": "hsbc",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "hsbconlinemobile"
+      },
+      {
+        "alan": "mhrsrandevuonline.net",
+        "marka": "mhrs",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "mhrsrandevuonline"
+      },
+      {
+        "alan": "mhrsislem-giirs.vercel.app",
+        "marka": "mhrs",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "mhrsislem-giirs"
+      },
+      {
+        "alan": "mhrs-rndvburadan.com",
+        "marka": "mhrs",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "mhrs-rndvburadan"
+      },
+      {
+        "alan": "fileonlinemagaza.b-cdn.net",
+        "marka": "file",
+        "teknik": [
+          "alt_alan_adi",
+          "birlesik"
+        ],
+        "parca": "fileonlinemagaza"
+      },
+      {
+        "alan": "sube.internet-cepteteb.com",
+        "marka": "teb",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "internet-cepteteb"
+      },
+      {
+        "alan": "internet-cepteteb.com",
+        "marka": "teb",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "internet-cepteteb"
+      },
+      {
+        "alan": "garantidenkrediler021m2002.myonlineportal.de",
+        "marka": "garanti",
+        "teknik": [
+          "alt_alan_adi",
+          "birlesik"
+        ],
+        "parca": "garantidenkrediler021m2002"
+      },
+      {
+        "alan": "garantidenkrediler021m2056.my-homeip.com",
+        "marka": "garanti",
+        "teknik": [
+          "alt_alan_adi",
+          "birlesik"
+        ],
+        "parca": "garantidenkrediler021m2056"
+      },
+      {
+        "alan": "garantidenkrediler02220246.my-homeip.com",
+        "marka": "garanti",
+        "teknik": [
+          "alt_alan_adi",
+          "birlesik"
+        ],
+        "parca": "garantidenkrediler02220246"
+      },
+      {
+        "alan": "pazarama.size-ozel-sepetiniz.com.tr",
+        "marka": "pazarama",
+        "teknik": [
+          "alt_alan_adi",
+          "marka_adi"
+        ],
+        "parca": "pazarama"
+      },
+      {
+        "alan": "sahibinden-get.guvenle-ode-20.sbs",
+        "marka": "sahibinden",
+        "teknik": [
+          "alt_alan_adi",
+          "birlesik"
+        ],
+        "parca": "sahibinden-get"
+      },
+      {
+        "alan": "aracmuayenemtuvturk.com",
+        "marka": "tuvturk",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "aracmuayenemtuvturk"
+      },
+      {
+        "alan": "a101.kaslmlnsonunayaklastik.com",
+        "marka": "a101",
+        "teknik": [
+          "alt_alan_adi",
+          "marka_adi"
+        ],
+        "parca": "a101"
+      },
+      {
+        "alan": "a101.e-hizmetler-35.sbs",
+        "marka": "a101",
+        "teknik": [
+          "alt_alan_adi",
+          "marka_adi"
+        ],
+        "parca": "a101"
+      },
+      {
+        "alan": "a101.e-hizmetler-40.sbs",
+        "marka": "a101",
+        "teknik": [
+          "alt_alan_adi",
+          "marka_adi"
+        ],
+        "parca": "a101"
+      },
+      {
+        "alan": "a101.guvenli-siparis-onay-10.sbs",
+        "marka": "a101",
+        "teknik": [
+          "alt_alan_adi",
+          "marka_adi"
+        ],
+        "parca": "a101"
+      },
+      {
+        "alan": "a101.buayinsonfirsatlqri.com",
+        "marka": "a101",
+        "teknik": [
+          "alt_alan_adi",
+          "marka_adi"
+        ],
+        "parca": "a101"
+      },
+      {
+        "alan": "mhrsgvtr.lol",
+        "marka": "mhrs",
+        "teknik": [
+          "birlesik"
+        ],
+        "parca": "mhrsgvtr"
       }
     ],
     "supheli_olmayanlar": [

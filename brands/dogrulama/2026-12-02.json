@@ -1,5 +1,5 @@
 {
-  "kontrol_utc": "2026-12-02T12:39:00Z",
+  "kontrol_utc": "2026-12-02T12:57:20Z",
   "sonuclar": [
     {
       "alan_adi": "turkiye.gov.tr",
@@ -30,7 +30,7 @@
         "104.18.3.184"
       ],
       "http_durum": 403,
-      "son_url": "https://www.pttavm.com/",
+      "son_url": "https://pttavm.com/",
       "baslik": "Just a moment...",
       "marka": "ptt",
       "baslikta_marka_var": false
@@ -170,7 +170,7 @@
     {
       "alan_adi": "vakifbank.com.tr",
       "ip": [
-        "195.142.202.197"
+        "195.142.200.234"
       ],
       "http_durum": 200,
       "son_url": "https://www.vakifbank.com.tr/tr",
@@ -406,7 +406,7 @@
     {
       "alan_adi": "sahibinden.com",
       "ip": [
-        "85.153.138.111"
+        "85.153.147.111"
       ],
       "http_durum": 403,
       "son_url": "https://www.sahibinden.com/cs/checkLoading?returnUrl=https%3A%2F%2Fwww.sahibinden.com",
@@ -742,6 +742,76 @@
       "son_url": "https://www.instagram.com/",
       "baslik": "Instagram",
       "marka": "instagram",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "tuvturk.com.tr",
+      "ip": [
+        "94.199.34.12"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.tuvturk.com.tr/",
+      "baslik": "TÜVTÜRK Araç Muayene İstasyonları, Araç Muayene Randevusu",
+      "not": "kök başarısız (TimeoutError: The read operation timed out), www. ile denendi",
+      "marka": "tuvturk",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "file.com.tr",
+      "ip": [
+        "77.81.186.37"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.file.com.tr/",
+      "baslik": "File Market",
+      "marka": "file",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "hsbc.com.tr",
+      "ip": [
+        "212.127.100.84"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.hsbc.com.tr/",
+      "baslik": "HSBC",
+      "marka": "hsbc",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "boyner.com.tr",
+      "ip": [
+        "104.18.14.42",
+        "104.18.15.42"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.boyner.com.tr/",
+      "baslik": "İnternetin Boyner'i Online Alışverişin Adresi",
+      "marka": "boyner",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "superonline.net",
+      "ip": [
+        "176.235.24.54"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.superonline.net/",
+      "baslik": null,
+      "marka": "superonline",
+      "baslikta_marka_var": false
+    },
+    {
+      "alan_adi": "okx.com",
+      "ip": [
+        "52.197.80.249",
+        "54.248.198.194",
+        "57.181.57.224"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.okx.com/",
+      "baslik": "Buy Bitcoin, Crypto & Stocks | Crypto Exchange | OKX",
+      "marka": "okx",
       "baslikta_marka_var": true
     }
   ]

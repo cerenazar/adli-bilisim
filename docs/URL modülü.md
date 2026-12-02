@@ -22,7 +22,7 @@ Bir adresi alır, şunları döndürür:
    duckdns değil, `garantihizli`yi alan kişidir.
 2. **Resmî alan kontrolü.** Adres marka tabanındaki resmî alanlardan biri ya da onun alt alanıysa taklit aranmaz.
    En özel alan kazanır (`hgs.ptt.gov.tr` HGS'dir, PTT değil).
-3. **Alan adında marka.** 51 markanın anahtar sözcükleri ve resmî alan adlarının etiketleri, adresin her
+3. **Alan adında marka.** Marka tabanındaki kurumların (ölçüm anında 51) anahtar sözcükleri ve resmî alan adlarının etiketleri, adresin her
    etiketinde aranır:
 
    | Teknik | Örnek | Kural |

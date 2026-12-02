@@ -1,0 +1,62 @@
+{
+  "marka": "okx",
+  "alan": "okx.com",
+  "dosyalar": [
+    {
+      "dosya": "01_favicon.png",
+      "tur": "favicon",
+      "kaynak": "https://static.okx.ac/cdn/assets/imgs/291/89001A8FD7AB4038904A203EAECB68E6.png",
+      "indirme_utc": "2026-12-02T12:57:17Z",
+      "sha256": "bf0ab57fbb01883e8bca8d8ea4dd351b68907f730b0eae988bbf1154063d9f63",
+      "bayt": 722,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "02_apple_touch_icon.png",
+      "tur": "apple_touch_icon",
+      "kaynak": "https://static.okx.ac/cdn/assets/imgs/253/59830BB78B18A776.png",
+      "indirme_utc": "2026-12-02T12:57:18Z",
+      "sha256": "2c13b2131e9568bf6946cf6e980440040a3dd09ec5a4ca750b7ec1c2310a7903",
+      "bayt": 331,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "03_og_image.jpg",
+      "tur": "og_image",
+      "kaynak": "https://static.okx.ac/cdn/assets/imgs/244/84D446EF6A65AF94.jpeg",
+      "indirme_utc": "2026-12-02T12:57:18Z",
+      "sha256": "ce39319d952e827978c831cacf95bb4eee655aa4c255d3ef07d9140e5b71e004",
+      "bayt": 39124,
+      "icerik_turu": "image/jpeg"
+    }
+  ],
+  "hatalar": [],
+  "ana_sayfa": "https://www.okx.com/",
+  "elenen_adaylar": [
+    {
+      "adres": "https://static.okx.ac/cdn/assets/imgs/236/DD7AC9432E675714.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://static.okx.ac/cdn/assets/imgs/2210/499A92F3657A52EC.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://static.okx.ac/cdn/assets/imgs/2210/6279B178FADAFCC5.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://static.okx.ac/cdn/assets/imgs/236/DD7AC9432E675714.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://static.okx.ac/cdn/assets/imgs/2210/499A92F3657A52EC.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://static.okx.ac/cdn/assets/imgs/2210/6279B178FADAFCC5.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    }
+  ],
+  "wikidata": []
+}

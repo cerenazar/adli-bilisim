@@ -1,0 +1,97 @@
+{
+  "marka": "hsbc",
+  "alan": "hsbc.com.tr",
+  "dosyalar": [
+    {
+      "dosya": "01_img_logo.png",
+      "tur": "img_logo",
+      "kaynak": "https://www.hsbc.com.tr/_assets/img/logo_mobile.png",
+      "indirme_utc": "2026-12-02T12:56:57Z",
+      "sha256": "a18e1cc4aff4cfaec6b6722d7b9822e04a18a8c19dd002cdaea387ba6a31f5a1",
+      "bayt": 1161,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "02_img_logo.png",
+      "tur": "img_logo",
+      "kaynak": "https://www.hsbc.com.tr/_assets/img/logo-2x.png",
+      "indirme_utc": "2026-12-02T12:56:58Z",
+      "sha256": "ee57c6ea82a68868b8906f018b015734dfd0b5d11cff37aa45dba98e191fd065",
+      "bayt": 1372,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "03_favicon.ico",
+      "tur": "favicon",
+      "kaynak": "https://www.hsbc.com.tr/favicon.ico",
+      "indirme_utc": "2026-12-02T12:56:59Z",
+      "sha256": "c77f13723220963598e4132e2d4cbf4d46701d2d3944cc5db8c80a7b07b16f9c",
+      "bayt": 15355,
+      "icerik_turu": "image/x-icon"
+    },
+    {
+      "dosya": "04_favicon.png",
+      "tur": "favicon",
+      "kaynak": "https://www.hsbc.com.tr/_assets/img/favicon/favicon-196x196.png",
+      "indirme_utc": "2026-12-02T12:56:59Z",
+      "sha256": "77ecac4423bd03883a4d0e7e67b3ed4bf20288db2c69ce2616583b01506458bb",
+      "bayt": 602,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "05_favicon.png",
+      "tur": "favicon",
+      "kaynak": "https://www.hsbc.com.tr/_assets/img/favicon/favicon-96x96.png",
+      "indirme_utc": "2026-12-02T12:57:00Z",
+      "sha256": "03ef623f393cb311703263997bca43bc79c15f04063a1a6c161e02bf4196ba45",
+      "bayt": 328,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "06_favicon.png",
+      "tur": "favicon",
+      "kaynak": "https://www.hsbc.com.tr/_assets/img/favicon/favicon-32x32.png",
+      "indirme_utc": "2026-12-02T12:57:01Z",
+      "sha256": "a50d7a3d60d661abdcb1ce3c896e56505f39cfc84a2a0faa89715846f68adf26",
+      "bayt": 174,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "07_wikidata_p154.svg",
+      "tur": "wikidata_p154",
+      "kaynak": "https://upload.wikimedia.org/wikipedia/commons/a/aa/HSBC_logo_%282018%29.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "indirme_utc": "2026-12-02T12:57:01Z",
+      "sha256": "2483a568d5a57db10f61d14ac95befa4ec8c6c67027be9a478a6a8bf8f734249",
+      "bayt": 1671,
+      "icerik_turu": "image/svg+xml"
+    },
+    {
+      "dosya": "08_wikidata_p154.svg",
+      "tur": "wikidata_p154",
+      "kaynak": "https://upload.wikimedia.org/wikipedia/commons/5/54/HSBC.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "indirme_utc": "2026-12-02T12:57:02Z",
+      "sha256": "54c58355f26e3639b488e8e49eaa71dea79d0f588bbd45a863e61c725b165dcd",
+      "bayt": 4427,
+      "icerik_turu": "image/svg+xml"
+    }
+  ],
+  "hatalar": [],
+  "ana_sayfa": "https://www.hsbc.com.tr/",
+  "elenen_adaylar": [],
+  "wikidata": [
+    {
+      "qid": "Q1565906",
+      "etiket": "HSBC",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/HSBC_logo_%282018%29.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "commons_dosya": "HSBC logo (2018).svg",
+      "lisans": "Public domain"
+    },
+    {
+      "qid": "Q12060584",
+      "etiket": "HSBC",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/HSBC.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "commons_dosya": "HSBC.svg",
+      "lisans": "Public domain"
+    }
+  ]
+}

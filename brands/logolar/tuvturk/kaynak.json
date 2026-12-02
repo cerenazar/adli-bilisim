@@ -1,0 +1,95 @@
+{
+  "marka": "tuvturk",
+  "alan": "tuvturk.com.tr",
+  "dosyalar": [
+    {
+      "dosya": "01_img_logo.png",
+      "tur": "img_logo",
+      "kaynak": "https://tuvturk.com.tr/_next/image?url=%2Fassets%2Fimages%2Flogo.png&w=128&q=100",
+      "indirme_utc": "2026-12-02T12:56:42Z",
+      "sha256": "dd59f0d5451255d7d2650e517aefdeba964ec891be18bb69b097a2b017ddbe53",
+      "bayt": 6379,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "02_img_logo.png",
+      "tur": "img_logo",
+      "kaynak": "https://tuvturk.com.tr/_next/image?url=%2Fassets%2Fimages%2Flogo.png&w=256&q=100",
+      "indirme_utc": "2026-12-02T12:56:43Z",
+      "sha256": "a8077a286bd38c7dda0cba2e02a8912e0ac5af96606d415d3f55bbc4605cf241",
+      "bayt": 13261,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "03_img_logo.png",
+      "tur": "img_logo",
+      "kaynak": "https://tuvturk.com.tr/_next/image?url=%2Fassets%2Fimages%2Flogo.png&w=3840&q=75",
+      "indirme_utc": "2026-12-02T12:56:44Z",
+      "sha256": "9b11c0cbddefcf8c90fe57c702733edb11a1ddfadb374847644e5ca15d33b866",
+      "bayt": 892367,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "04_favicon.png",
+      "tur": "favicon",
+      "kaynak": "https://tuvturk.com.tr/icon.png?9c362f52e255a0d5",
+      "indirme_utc": "2026-12-02T12:56:46Z",
+      "sha256": "b5159fe55c4fad8d51833f29488d77429500dd84bf20084d59ef2d6b3bba2030",
+      "bayt": 3262,
+      "icerik_turu": "image/png"
+    }
+  ],
+  "hatalar": [],
+  "ana_sayfa": "https://tuvturk.com.tr/",
+  "elenen_adaylar": [
+    {
+      "adres": "https://tuvturk.com.tr/_next/static/media/search1.93ab314c.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://tuvturk.com.tr/_next/static/media/search1.93ab314c.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://tuvturk.com.tr/_next/static/media/step-by-step.0cdb99b9.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://tuvturk.com.tr/_next/static/media/step-by-step.0cdb99b9.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://tuvturk.com.tr/_next/static/media/pluse-minus.4dfa19e0.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://tuvturk.com.tr/_next/static/media/pluse-minus.4dfa19e0.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://tuvturk.com.tr/_next/static/media/location.65214f0a.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://tuvturk.com.tr/_next/static/media/location.65214f0a.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://tuvturk.com.tr/_next/static/media/report.5a2a249b.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://tuvturk.com.tr/_next/static/media/report.5a2a249b.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://tuvturk.com.tr/_next/static/media/car.02e8b803.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://tuvturk.com.tr/_next/static/media/car.02e8b803.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    }
+  ],
+  "wikidata": []
+}

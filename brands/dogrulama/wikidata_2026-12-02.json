@@ -1,0 +1,664 @@
+{
+  "kontrol_utc": "2026-12-02T18:04:09Z",
+  "kaynak": "Wikidata SPARQL, P856 (resmî web sitesi)",
+  "alanlar": {
+    "turkiye.gov.tr": {
+      "marka": "edevlet",
+      "ogeler": [
+        {
+          "qid": "Q43",
+          "etiket": "Türkiye"
+        },
+        {
+          "qid": "Q15462156",
+          "etiket": "Türkiye hükûmeti"
+        },
+        {
+          "qid": "Q25478688",
+          "etiket": "e-Devlet"
+        }
+      ],
+      "hata": null
+    },
+    "ptt.gov.tr": {
+      "marka": "ptt",
+      "ogeler": [
+        {
+          "qid": "Q3079259",
+          "etiket": "PTT"
+        }
+      ],
+      "hata": null
+    },
+    "pttavm.com": {
+      "marka": "ptt",
+      "ogeler": [],
+      "hata": null
+    },
+    "hgs.ptt.gov.tr": {
+      "marka": "hgs",
+      "ogeler": [],
+      "hata": null
+    },
+    "kgm.gov.tr": {
+      "marka": "kgm",
+      "ogeler": [],
+      "hata": null
+    },
+    "sgk.gov.tr": {
+      "marka": "sgk",
+      "ogeler": [
+        {
+          "qid": "Q6077658",
+          "etiket": "Türkiye Cumhuriyeti Sosyal Güvenlik Kurumu"
+        }
+      ],
+      "hata": null
+    },
+    "ziraatbank.com.tr": {
+      "marka": "ziraat",
+      "ogeler": [
+        {
+          "qid": "Q696003",
+          "etiket": "Türkiye Cumhuriyeti Ziraat Bankası"
+        }
+      ],
+      "hata": null
+    },
+    "garantibbva.com.tr": {
+      "marka": "garanti",
+      "ogeler": [
+        {
+          "qid": "Q322962",
+          "etiket": "Garanti BBVA"
+        }
+      ],
+      "hata": null
+    },
+    "garanti.com.tr": {
+      "marka": "garanti",
+      "ogeler": [],
+      "hata": null
+    },
+    "garantibbvaticarikartlar.com": {
+      "marka": "garanti",
+      "ogeler": [],
+      "hata": null
+    },
+    "garantiticarikartlar.com": {
+      "marka": "garanti",
+      "ogeler": [],
+      "hata": null
+    },
+    "isbank.com.tr": {
+      "marka": "isbank",
+      "ogeler": [
+        {
+          "qid": "Q909613",
+          "etiket": "Türkiye İş Bankası"
+        }
+      ],
+      "hata": null
+    },
+    "akbank.com": {
+      "marka": "akbank",
+      "ogeler": [
+        {
+          "qid": "Q416624",
+          "etiket": "Akbank"
+        }
+      ],
+      "hata": null
+    },
+    "axess.com.tr": {
+      "marka": "akbank",
+      "ogeler": [],
+      "hata": null
+    },
+    "yapikredi.com.tr": {
+      "marka": "yapikredi",
+      "ogeler": [
+        {
+          "qid": "Q8049138",
+          "etiket": "Yapı ve Kredi Bankası A.Ş."
+        }
+      ],
+      "hata": null
+    },
+    "vakifbank.com.tr": {
+      "marka": "vakifbank",
+      "ogeler": [
+        {
+          "qid": "Q1148521",
+          "etiket": "Türkiye Vakıflar Bankası"
+        }
+      ],
+      "hata": null
+    },
+    "halkbank.com.tr": {
+      "marka": "halkbank",
+      "ogeler": [
+        {
+          "qid": "Q5642504",
+          "etiket": "Türkiye Halk Bankası"
+        }
+      ],
+      "hata": null
+    },
+    "halkbank.com": {
+      "marka": "halkbank",
+      "ogeler": [],
+      "hata": null
+    },
+    "paraf.com.tr": {
+      "marka": "halkbank",
+      "ogeler": [],
+      "hata": null
+    },
+    "parafcard.com.tr": {
+      "marka": "halkbank",
+      "ogeler": [],
+      "hata": null
+    },
+    "teb.com.tr": {
+      "marka": "teb",
+      "ogeler": [
+        {
+          "qid": "Q7862447",
+          "etiket": "Türk Ekonomi Bankası"
+        }
+      ],
+      "hata": null
+    },
+    "cepteteb.com.tr": {
+      "marka": "teb",
+      "ogeler": [
+        {
+          "qid": "Q26709566",
+          "etiket": "CEPTETEB"
+        }
+      ],
+      "hata": null
+    },
+    "yurticikargo.com": {
+      "marka": "yurtici",
+      "ogeler": [
+        {
+          "qid": "Q6505802",
+          "etiket": "Yurtiçi Kargo"
+        }
+      ],
+      "hata": null
+    },
+    "araskargo.com.tr": {
+      "marka": "aras",
+      "ogeler": [
+        {
+          "qid": "Q6094691",
+          "etiket": "Aras Kargo"
+        }
+      ],
+      "hata": null
+    },
+    "mngkargo.com.tr": {
+      "marka": "mng",
+      "ogeler": [],
+      "hata": null
+    },
+    "dhlecommerce.com.tr": {
+      "marka": "mng",
+      "ogeler": [
+        {
+          "qid": "Q20472590",
+          "etiket": "DHL eCommerce"
+        }
+      ],
+      "hata": null
+    },
+    "turkcell.com.tr": {
+      "marka": "turkcell",
+      "ogeler": [
+        {
+          "qid": "Q283852",
+          "etiket": "Turkcell"
+        }
+      ],
+      "hata": null
+    },
+    "turktelekom.com.tr": {
+      "marka": "turktelekom",
+      "ogeler": [
+        {
+          "qid": "Q263700",
+          "etiket": "Türk Telekom"
+        }
+      ],
+      "hata": null
+    },
+    "vodafone.com.tr": {
+      "marka": "vodafone",
+      "ogeler": [
+        {
+          "qid": "Q1784943",
+          "etiket": "Vodafone Türkiye"
+        }
+      ],
+      "hata": null
+    },
+    "toki.gov.tr": {
+      "marka": "toki",
+      "ogeler": [
+        {
+          "qid": "Q6063551",
+          "etiket": "Toplu Konut İdaresi Başkanlığı"
+        }
+      ],
+      "hata": null
+    },
+    "pazarama.com": {
+      "marka": "pazarama",
+      "ogeler": [],
+      "hata": null
+    },
+    "mhrs.gov.tr": {
+      "marka": "mhrs",
+      "ogeler": [],
+      "hata": null
+    },
+    "saglik.gov.tr": {
+      "marka": "mhrs",
+      "ogeler": [
+        {
+          "qid": "Q4294365",
+          "etiket": "Türkiye Cumhuriyeti Sağlık Bakanlığı"
+        }
+      ],
+      "hata": null
+    },
+    "trendyol.com": {
+      "marka": "trendyol",
+      "ogeler": [
+        {
+          "qid": "Q20473304",
+          "etiket": "Trendyol"
+        }
+      ],
+      "hata": null
+    },
+    "hepsiburada.com": {
+      "marka": "hepsiburada",
+      "ogeler": [
+        {
+          "qid": "Q6042123",
+          "etiket": "hepsiburada.com"
+        }
+      ],
+      "hata": null
+    },
+    "a101.com.tr": {
+      "marka": "a101",
+      "ogeler": [
+        {
+          "qid": "Q6034496",
+          "etiket": "A101"
+        }
+      ],
+      "hata": null
+    },
+    "sahibinden.com": {
+      "marka": "sahibinden",
+      "ogeler": [
+        {
+          "qid": "Q7399617",
+          "etiket": "Sahibinden"
+        }
+      ],
+      "hata": null
+    },
+    "tkgm.gov.tr": {
+      "marka": "tkgm",
+      "ogeler": [
+        {
+          "qid": "Q119010114",
+          "etiket": "Tapu ve Kadastro Genel Müdürlüğü"
+        }
+      ],
+      "hata": null
+    },
+    "tarimkredi.org.tr": {
+      "marka": "tarimkredi",
+      "ogeler": [
+        {
+          "qid": "Q20010130",
+          "etiket": "Türkiye Tarım Kredi Kooperatifleri"
+        }
+      ],
+      "hata": null
+    },
+    "yesilirmakedas.com": {
+      "marka": "yesilirmak",
+      "ogeler": [],
+      "hata": null
+    },
+    "netflix.com": {
+      "marka": "netflix",
+      "ogeler": [
+        {
+          "qid": "Q907311",
+          "etiket": "Netflix"
+        },
+        {
+          "qid": "Q137948419",
+          "etiket": "Trafiği Öğreniyoruz"
+        }
+      ],
+      "hata": null
+    },
+    "spotify.com": {
+      "marka": "spotify",
+      "ogeler": [
+        {
+          "qid": "Q689141",
+          "etiket": "Spotify"
+        },
+        {
+          "qid": "Q60269744",
+          "etiket": "Spotify"
+        },
+        {
+          "qid": "Q87067874",
+          "etiket": "Spotify"
+        }
+      ],
+      "hata": null
+    },
+    "snapchat.com": {
+      "marka": "snapchat",
+      "ogeler": [
+        {
+          "qid": "Q333618",
+          "etiket": "Snapchat"
+        }
+      ],
+      "hata": null
+    },
+    "whatsapp.com": {
+      "marka": "whatsapp",
+      "ogeler": [
+        {
+          "qid": "Q1049511",
+          "etiket": "Q1049511"
+        }
+      ],
+      "hata": null
+    },
+    "enabiz.gov.tr": {
+      "marka": "enabiz",
+      "ogeler": [],
+      "hata": null
+    },
+    "gib.gov.tr": {
+      "marka": "gib",
+      "ogeler": [
+        {
+          "qid": "Q6029385",
+          "etiket": "Gelir İdaresi Başkanlığı"
+        }
+      ],
+      "hata": null
+    },
+    "uyap.gov.tr": {
+      "marka": "uyap",
+      "ogeler": [
+        {
+          "qid": "Q21523770",
+          "etiket": "Ulusal Yargı Ağı Bilişim Sistemi"
+        }
+      ],
+      "hata": null
+    },
+    "afad.gov.tr": {
+      "marka": "afad",
+      "ogeler": [
+        {
+          "qid": "Q5281346",
+          "etiket": "Afet ve Acil Durum Yönetimi Başkanlığı"
+        }
+      ],
+      "hata": null
+    },
+    "egm.gov.tr": {
+      "marka": "egm",
+      "ogeler": [
+        {
+          "qid": "Q943607",
+          "etiket": "Emniyet Genel Müdürlüğü"
+        }
+      ],
+      "hata": null
+    },
+    "denizbank.com": {
+      "marka": "denizbank",
+      "ogeler": [
+        {
+          "qid": "Q1115064",
+          "etiket": "Denizbank"
+        }
+      ],
+      "hata": null
+    },
+    "qnb.com.tr": {
+      "marka": "qnb",
+      "ogeler": [
+        {
+          "qid": "Q1416237",
+          "etiket": "QNB"
+        }
+      ],
+      "hata": null
+    },
+    "qnbcard.com.tr": {
+      "marka": "qnb",
+      "ogeler": [],
+      "hata": null
+    },
+    "finansbank.com.tr": {
+      "marka": "qnb",
+      "ogeler": [],
+      "hata": null
+    },
+    "cardfinans.com.tr": {
+      "marka": "qnb",
+      "ogeler": [],
+      "hata": null
+    },
+    "enpara.com": {
+      "marka": "enpara",
+      "ogeler": [
+        {
+          "qid": "Q31189787",
+          "etiket": "Enpara"
+        }
+      ],
+      "hata": null
+    },
+    "binance.com": {
+      "marka": "binance",
+      "ogeler": [
+        {
+          "qid": "Q51403327",
+          "etiket": "Binance"
+        },
+        {
+          "qid": "Q112112589",
+          "etiket": "Q112112589"
+        }
+      ],
+      "hata": null
+    },
+    "binance.tr": {
+      "marka": "binance",
+      "ogeler": [],
+      "hata": null
+    },
+    "paribu.com": {
+      "marka": "paribu",
+      "ogeler": [],
+      "hata": null
+    },
+    "turkishairlines.com": {
+      "marka": "thy",
+      "ogeler": [
+        {
+          "qid": "Q4548",
+          "etiket": "Türk Hava Yolları"
+        },
+        {
+          "qid": "Q131889667",
+          "etiket": "Q131889667"
+        }
+      ],
+      "hata": null
+    },
+    "suratkargo.com.tr": {
+      "marka": "surat",
+      "ogeler": [
+        {
+          "qid": "Q6051265",
+          "etiket": "Sürat Kargo"
+        }
+      ],
+      "hata": null
+    },
+    "hepsijet.com": {
+      "marka": "hepsijet",
+      "ogeler": [],
+      "hata": null
+    },
+    "n11.com": {
+      "marka": "n11",
+      "ogeler": [
+        {
+          "qid": "Q19612080",
+          "etiket": "n11"
+        }
+      ],
+      "hata": null
+    },
+    "amazon.com.tr": {
+      "marka": "amazon",
+      "ogeler": [],
+      "hata": null
+    },
+    "bim.com.tr": {
+      "marka": "bim",
+      "ogeler": [
+        {
+          "qid": "Q1022075",
+          "etiket": "BİM"
+        }
+      ],
+      "hata": null
+    },
+    "migros.com.tr": {
+      "marka": "migros",
+      "ogeler": [
+        {
+          "qid": "Q1754510",
+          "etiket": "Migros Ticaret"
+        }
+      ],
+      "hata": null
+    },
+    "instagram.com": {
+      "marka": "instagram",
+      "ogeler": [
+        {
+          "qid": "Q209330",
+          "etiket": "Q209330"
+        },
+        {
+          "qid": "Q140386630",
+          "etiket": "JKL Dolphins Kampala"
+        },
+        {
+          "qid": "Q103849538",
+          "etiket": "Q103849538"
+        },
+        {
+          "qid": "Q41689793",
+          "etiket": "Q41689793"
+        }
+      ],
+      "hata": null
+    },
+    "tuvturk.com.tr": {
+      "marka": "tuvturk",
+      "ogeler": [
+        {
+          "qid": "Q2463555",
+          "etiket": "TÜVTÜRK"
+        }
+      ],
+      "hata": null
+    },
+    "file.com.tr": {
+      "marka": "file",
+      "ogeler": [
+        {
+          "qid": "Q112228237",
+          "etiket": "File Market"
+        },
+        {
+          "qid": "Q134475909",
+          "etiket": "FİLE"
+        }
+      ],
+      "hata": null
+    },
+    "hsbc.com.tr": {
+      "marka": "hsbc",
+      "ogeler": [
+        {
+          "qid": "Q1565906",
+          "etiket": "HSBC"
+        },
+        {
+          "qid": "Q12060584",
+          "etiket": "HSBC"
+        }
+      ],
+      "hata": null
+    },
+    "boyner.com.tr": {
+      "marka": "boyner",
+      "ogeler": [
+        {
+          "qid": "Q4952569",
+          "etiket": "Boyner Grup"
+        }
+      ],
+      "hata": null
+    },
+    "superonline.net": {
+      "marka": "superonline",
+      "ogeler": [
+        {
+          "qid": "Q6101205",
+          "etiket": "Turkcell Superonline"
+        }
+      ],
+      "hata": null
+    },
+    "okx.com": {
+      "marka": "okx",
+      "ogeler": [
+        {
+          "qid": "Q133815046",
+          "etiket": "OKCoin Europe"
+        }
+      ],
+      "hata": null
+    }
+  }
+}

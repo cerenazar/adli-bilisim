@@ -1,16 +1,26 @@
 {
-  "kurum": 51,
-  "sgb_alan_adi": 654,
-  "sgb_markali": 91,
-  "canli_sayfa": 130,
-  "sayfa_markali": 36,
-  "gercek_veride_gorulen_kurum": 32,
-  "herhangi_kaynakta_gorulen_kurum": 49,
+  "kurum": 57,
+  "sgb_alan_adi": 737,
+  "sgb_markali": 101,
+  "canli_sayfa": 140,
+  "sayfa_markali": 48,
+  "gercek_veride_gorulen_kurum": 39,
+  "herhangi_kaynakta_gorulen_kurum": 55,
   "hicbir_kaynakta_gorulmeyen": [
     "kgm",
     "toki"
   ],
   "tablo": [
+    {
+      "marka": "teb",
+      "ad": "Türk Ekonomi Bankası",
+      "sgb_alan": 27,
+      "sayfa": 1,
+      "oltanom": 0,
+      "imc25": 1,
+      "gercek_kaynak_sayisi": 3,
+      "herhangi_kaynak": 3
+    },
     {
       "marka": "trendyol",
       "ad": "Trendyol",
@@ -22,14 +32,14 @@
       "herhangi_kaynak": 4
     },
     {
-      "marka": "teb",
-      "ad": "Türk Ekonomi Bankası",
-      "sgb_alan": 26,
-      "sayfa": 0,
-      "oltanom": 0,
-      "imc25": 1,
+      "marka": "sahibinden",
+      "ad": "sahibinden.com",
+      "sgb_alan": 15,
+      "sayfa": 2,
+      "oltanom": 90,
+      "imc25": 0,
       "gercek_kaynak_sayisi": 2,
-      "herhangi_kaynak": 2
+      "herhangi_kaynak": 3
     },
     {
       "marka": "ptt",
@@ -37,16 +47,6 @@
       "sgb_alan": 11,
       "sayfa": 4,
       "oltanom": 149,
-      "imc25": 0,
-      "gercek_kaynak_sayisi": 2,
-      "herhangi_kaynak": 3
-    },
-    {
-      "marka": "sahibinden",
-      "ad": "sahibinden.com",
-      "sgb_alan": 12,
-      "sayfa": 1,
-      "oltanom": 90,
       "imc25": 0,
       "gercek_kaynak_sayisi": 2,
       "herhangi_kaynak": 3
@@ -92,6 +92,16 @@
       "herhangi_kaynak": 3
     },
     {
+      "marka": "file",
+      "ad": "FİLE Market",
+      "sgb_alan": 1,
+      "sayfa": 6,
+      "oltanom": 0,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 2,
+      "herhangi_kaynak": 2
+    },
+    {
       "marka": "instagram",
       "ad": "Instagram",
       "sgb_alan": 4,
@@ -104,12 +114,22 @@
     {
       "marka": "pazarama",
       "ad": "Pazarama",
-      "sgb_alan": 4,
+      "sgb_alan": 5,
       "sayfa": 1,
       "oltanom": 0,
       "imc25": 0,
       "gercek_kaynak_sayisi": 2,
       "herhangi_kaynak": 2
+    },
+    {
+      "marka": "garanti",
+      "ad": "Garanti BBVA",
+      "sgb_alan": 4,
+      "sayfa": 1,
+      "oltanom": 153,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 2,
+      "herhangi_kaynak": 3
     },
     {
       "marka": "isbank",
@@ -142,6 +162,16 @@
       "herhangi_kaynak": 2
     },
     {
+      "marka": "tuvturk",
+      "ad": "TÜVTÜRK",
+      "sgb_alan": 2,
+      "sayfa": 2,
+      "oltanom": 0,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 2,
+      "herhangi_kaynak": 2
+    },
+    {
       "marka": "vakifbank",
       "ad": "VakıfBank",
       "sgb_alan": 1,
@@ -150,6 +180,16 @@
       "imc25": 2,
       "gercek_kaynak_sayisi": 2,
       "herhangi_kaynak": 3
+    },
+    {
+      "marka": "hsbc",
+      "ad": "HSBC Türkiye",
+      "sgb_alan": 1,
+      "sayfa": 1,
+      "oltanom": 0,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 2,
+      "herhangi_kaynak": 2
     },
     {
       "marka": "snapchat",
@@ -192,16 +232,6 @@
       "herhangi_kaynak": 1
     },
     {
-      "marka": "garanti",
-      "ad": "Garanti BBVA",
-      "sgb_alan": 4,
-      "sayfa": 0,
-      "oltanom": 153,
-      "imc25": 0,
-      "gercek_kaynak_sayisi": 1,
-      "herhangi_kaynak": 2
-    },
-    {
       "marka": "tkgm",
       "ad": "Tapu ve Kadastro Genel Müdürlüğü",
       "sgb_alan": 0,
@@ -230,6 +260,16 @@
       "imc25": 1,
       "gercek_kaynak_sayisi": 1,
       "herhangi_kaynak": 2
+    },
+    {
+      "marka": "boyner",
+      "ad": "Boyner",
+      "sgb_alan": 0,
+      "sayfa": 0,
+      "oltanom": 0,
+      "imc25": 1,
+      "gercek_kaynak_sayisi": 1,
+      "herhangi_kaynak": 1
     },
     {
       "marka": "edevlet",
@@ -272,6 +312,16 @@
       "herhangi_kaynak": 2
     },
     {
+      "marka": "okx",
+      "ad": "OKX",
+      "sgb_alan": 0,
+      "sayfa": 0,
+      "oltanom": 0,
+      "imc25": 1,
+      "gercek_kaynak_sayisi": 1,
+      "herhangi_kaynak": 1
+    },
+    {
       "marka": "paribu",
       "ad": "Paribu",
       "sgb_alan": 0,
@@ -290,6 +340,16 @@
       "imc25": 0,
       "gercek_kaynak_sayisi": 1,
       "herhangi_kaynak": 2
+    },
+    {
+      "marka": "superonline",
+      "ad": "Turkcell Superonline",
+      "sgb_alan": 0,
+      "sayfa": 0,
+      "oltanom": 0,
+      "imc25": 1,
+      "gercek_kaynak_sayisi": 1,
+      "herhangi_kaynak": 1
     },
     {
       "marka": "turkcell",
@@ -327,6 +387,16 @@
       "sgb_alan": 0,
       "sayfa": 1,
       "oltanom": 171,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 1,
+      "herhangi_kaynak": 2
+    },
+    {
+      "marka": "ziraat",
+      "ad": "Ziraat Bankası",
+      "sgb_alan": 1,
+      "sayfa": 0,
+      "oltanom": 180,
       "imc25": 0,
       "gercek_kaynak_sayisi": 1,
       "herhangi_kaynak": 2
@@ -510,16 +580,6 @@
       "imc25": 0,
       "gercek_kaynak_sayisi": 0,
       "herhangi_kaynak": 1
-    },
-    {
-      "marka": "ziraat",
-      "ad": "Ziraat Bankası",
-      "sgb_alan": 0,
-      "sayfa": 0,
-      "oltanom": 180,
-      "imc25": 0,
-      "gercek_kaynak_sayisi": 0,
-      "herhangi_kaynak": 1
     }
   ],
   "tabanda_olmayan": {
@@ -529,19 +589,7 @@
         3
       ],
       [
-        "file_market",
-        2
-      ],
-      [
-        "hsbc",
-        1
-      ],
-      [
         "ahlatci_yatirim",
-        1
-      ],
-      [
-        "tuvturk",
         1
       ]
     ],
@@ -556,10 +604,6 @@
       ],
       [
         "mediamarkt,ykm",
-        1
-      ],
-      [
-        "boyner büyük mağazacılık as",
         1
       ],
       [
@@ -592,14 +636,6 @@
       ],
       [
         "xt",
-        1
-      ],
-      [
-        "okx",
-        1
-      ],
-      [
-        "superonline",
         1
       ]
     ],

@@ -387,3 +387,43 @@ markalar:
     resmi_alan_adlari: [instagram.com]
     logolar: [170ac595, 2d3810f1]
     anahtar_sozcukler: [instagram]
+
+  # --- 02.12.2026: verimizde taklit edildiği görülüp eklenenler. Resmî alan adı Wikidata P856'dan alındı,
+  #     brands/dogrula.py ön kontrolünden geçirildi; insan onayı brands/onay_listesi.md'de.
+  - id: tuvturk
+    ad: TÜVTÜRK
+    tema: diger
+    resmi_alan_adlari: [tuvturk.com.tr]     # Wikidata Q2463555; 1 canlı oltalama sayfasında taklit edildi
+    anahtar_sozcukler: [tüvtürk, tuvturk, tüv türk]
+    zayif_sozcukler: [araç muayene, muayene randevu]
+
+  - id: file
+    ad: FİLE Market
+    tema: eticaret
+    resmi_alan_adlari: [file.com.tr]        # Wikidata Q112228237; 2 canlı oltalama sayfasında taklit edildi
+    anahtar_sozcukler: [file market, filemarket, file online]
+    zayif_sozcukler: [file]                 # gündelik sözcük ("file çanta"): yalnızca başlıkta iddia
+
+  - id: hsbc
+    ad: HSBC Türkiye
+    tema: banka
+    resmi_alan_adlari: [hsbc.com.tr]        # Wikidata Q12060584; 1 canlı oltalama sayfasında taklit edildi
+    anahtar_sozcukler: [hsbc]
+
+  - id: boyner
+    ad: Boyner
+    tema: eticaret
+    resmi_alan_adlari: [boyner.com.tr]      # Wikidata Q4952569; IMC25 gerçek mesajında hedef
+    anahtar_sozcukler: [boyner]
+
+  - id: superonline
+    ad: Turkcell Superonline
+    tema: operator
+    resmi_alan_adlari: [superonline.net]    # Wikidata Q6101205; IMC25 gerçek mesajında hedef
+    anahtar_sozcukler: [superonline, turkcell superonline]
+
+  - id: okx
+    ad: OKX
+    tema: yatirim
+    resmi_alan_adlari: [okx.com]            # Wikidata Q55627184; IMC25 gerçek mesajında hedef
+    anahtar_sozcukler: [okx]

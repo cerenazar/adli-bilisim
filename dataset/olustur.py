@@ -41,6 +41,22 @@ WHERE y.canli_mi = 1 AND y.yakalama_id = (SELECT MAX(z.yakalama_id) FROM sayfa_y
 """
 
 
+# Taslak etiketlerde "diger:<ad>" = etiketleme anında tabanda olmayan kurum. Kurum sonradan tabana eklendiyse
+# etiket o kuruma bağlanır (ad farklı yazılmışsa burada eşlenir).
+DIGER_ESLEME = {"file_market": "file"}
+
+
+def etiket_markasi(page_brand: str | None, taban: set[str]) -> tuple[str | None, bool]:
+    """(marka, tabanda mı). "yok" -> (None, True); "diger:x" tabandaysa x'e bağlanır."""
+    if not page_brand or page_brand == "yok":
+        return None, True
+    if page_brand.startswith("diger:"):
+        ad = page_brand.split(":", 1)[1]
+        ad = DIGER_ESLEME.get(ad, ad)
+        return (ad, True) if ad in taban else (ad, False)
+    return page_brand, page_brand in taban
+
+
 def sayfa_etiketleri() -> dict[str, dict]:
     """yakalama_id -> etiket. İnsan onaylı etiket taslağın önüne geçer."""
     etiketler: dict[str, dict] = {}
@@ -116,13 +132,14 @@ class Sayfalar:
             self.host_dizini[_host(r["sgb_url"])] = r
             self.sgb_dizini[r["sgb_id"]] = r
         self.etiketler = etiketler
+        self.taban = set(marka_temalari())
 
     def marka(self, r: dict) -> tuple[str | None, str]:
         e = self.etiketler.get(r["yakalama_id"])
-        if e and e.get("page_brand") and e["page_brand"] != "yok" and not e["page_brand"].startswith("diger:"):
-            return e["page_brand"], e.get("etiketleyen", "etiket")
-        if e and e.get("page_brand") == "yok":
-            return None, e.get("etiketleyen", "etiket")
+        if e and "page_brand" in e:
+            marka, tabanda = etiket_markasi(e["page_brand"], self.taban)
+            if tabanda:
+                return marka, e.get("etiketleyen", "etiket")
         return self.analiz[r["yakalama_id"]].sayfa_markasi, "sayfa_modulu"
 
     def ayni_marka(self, marka: str) -> dict | None:

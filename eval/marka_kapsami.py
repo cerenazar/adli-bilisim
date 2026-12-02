@@ -20,7 +20,7 @@ import pandas as pd
 
 from analyzers import url
 from analyzers.metin import markalar
-from dataset.olustur import CANLI_SORGU, Sayfalar, sayfa_etiketleri
+from dataset.olustur import Sayfalar, etiket_markasi, sayfa_etiketleri
 from eval.metin_marka import IMC25, IMC25_ESLEME, OLTANOM, OLTANOM_ESLEME
 
 KOK = Path(__file__).resolve().parent.parent
@@ -42,9 +42,11 @@ def main() -> None:
         if r["yakalama_id"] not in sayfalar.analiz:
             continue
         e = etiketler.get(r["yakalama_id"])
-        if e and str(e.get("page_brand", "")).startswith("diger:"):
-            tabanda_olmayan_sayfa[e["page_brand"].split(":", 1)[1]] += 1
-            continue
+        if e and "page_brand" in e:
+            ad, tabanda = etiket_markasi(e["page_brand"], set(taban))
+            if not tabanda:
+                tabanda_olmayan_sayfa[ad] += 1
+                continue
         m, _ = sayfalar.marka(r)
         if m:
             sayfa[m] += 1

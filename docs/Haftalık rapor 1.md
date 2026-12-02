@@ -8,62 +8,71 @@ Tespiti · YZM365 Adli Bilişim · Ceren Azar (231118026)
 
 | Hedef | Başarı ölçütü (öneri formu) | Bu hafta yapılan | Durum |
 |---|---|---|---|
-| **H1** (1. hafta) | ≥15 kurum için resmî alan adı, logo, anahtar sözcük; zararlı bağlantılar listesinin API'den her gün taranması | 51 kurum; 66 resmî alan adı; anahtar sözcükler; **46 kurum için insan tarafından seçilmiş 83 logo** (kaynak + SHA-256); SGB API'si **2 saatte bir** otomatik taranıyor | Ölçüt karşılandı. Alan adlarının insan onayı ve 5 kurumun logosu sürüyor |
+| **H1** (1. hafta) | ≥15 kurum için resmî alan adı, logo, anahtar sözcük; zararlı bağlantılar listesinin API'den her gün taranması | **57 kurum**; 72 resmî alan adı (iki bağımsız otomatik kontrol); anahtar sözcükler; **46 kurum için insan tarafından seçilmiş 83 logo** (kaynak + SHA-256); SGB API'si **2 saatte bir** otomatik taranıyor; kurumların seçimi veriyle gerekçelendirildi | Ölçüt karşılandı. Alan adlarının insan onayı ve 11 kurumun logo seçimi sürüyor |
 | **H2** (1–3. hafta) | ≥150 etiketli üçlü; gerçek/sentetik ayrı; her sayfa için SHA-256 | Üçlü şeması, mesaj kayıt aracı (otomatik maskeleme), eşleştirici; 115 mesaj, 44 üçlü; her sayfada SHA-256 | Başladı (44/150, ~%29) |
 | **H3** (2–4. hafta) | Üç modül + çelişki skoru; makro-F1 tek kaynaklı modellerden yüksek | Metin, bağlantı ve sayfa modülleri hazır ve ölçüldü (erken başlandı) | Çelişki skoru ve referans modeller 2. haftada |
 | **H4** (4–5. hafta) | 30 sn altında PDF rapor; eşik analizi; hata incelemesi | — | Planlandığı gibi |
 
 ## 2. H1: Marka bilgi tabanı ve otomatik toplama altyapısı
 
-**Marka tabanı** (`brands/markalar.yaml`):
-- **51 kurum**: e-Devlet, PTT, HGS/KGM, SGK, 10 banka, 4 kargo firması, 3 operatör, TOKİ, MHRS, e-ticaret siteleri
-  ve diğerleri. Her kurum için resmî alan adları ve anahtar sözcükler var. Anahtar sözcükler Türkçe karakterli ve
-  ASCII yazımıyla birlikte tutuluyor.
-- Gündelik dilde başka anlamı olan sözcükler ("garanti", "ziraat", "aras") ayrı tutuluyor.
-- **Resmî alan adı doğrulaması:**
-  - 55 alan adı otomatik ön kontrolden geçti (DNS, HTTPS, sayfa başlığında marka adı; `brands/dogrula.py`);
-    43'ü başarılı.
-  - Gerçek reklam SMS'lerinde görülen **11 ikincil alan** (ör. parafcard.com.tr, cardfinans.com.tr) markanın ana
-    sitesine yönlendiği doğrulanarak eklendi.
-  - Son kararı insan veriyor: `brands/onay_listesi.md`.
-- **Logolar** (`brands/logo_topla.py`):
-  - İki kaynaktan aday toplandı: kurumun kendi ana sayfası (logo görselleri, favicon) ve **Wikidata**.
-  - Wikidata'da kurum, resmî sitesi (P856) alan adımızla birebir eşleşen öğe olarak bulundu; logosu (P154)
-    Wikimedia Commons'tan lisans bilgisiyle indirildi.
-  - **46 kurum için 181 aday dosya**; 27 kurumun Wikidata logosu var. Her dosyanın kaynağı, UTC indirme zamanı ve
-    SHA-256 özeti kayıtlı.
-  - Sitenin kendi logosu olmayan görseller (sponsor kulüp logoları, sosyal medya simgeleri) bir kuralla eleniyor;
-    174 aday gerekçesiyle elendi. Kural, ilk toplamada Paribu için kulüp logoları ve Migros için Instagram simgesi
-    gelmesi üzerine eklendi.
-  - İlk insan incelemesi otomatik seçimin kusursuz olamayacağını gösterdi: alt marka logoları (TEB Bonus, Türk
-    Telekom Selfy), kampanya görselleri. Asıl logo bu yüzden insan tarafından seçiliyor.
-  - Asıl logolar insan tarafından seçildi (`brands/logolar/secim.html`): **46 kurum için 83 logo**. Seçim,
-    dosya içeriğinin SHA-256 özetinin ilk 8 karakteriyle `markalar.yaml`'a yazıldı; logolar yeniden toplansa da
-    seçim bozulmaz. Git'e yalnızca seçilen logolar ve tüm adayların kaynak kayıtları girer.
-  - Bot koruması yüzünden 5 kurumun (HGS, Turkcell, Sahibinden, HepsiJet, Amazon) logosu otomatik alınamadı;
-    tarayıcıyla kaydedilip araçla kayda geçirilecek. Paribu'nun asıl logosu sayfaya gömülü olduğu için yalnızca
-    paylaşım görseli seçilebildi.
+Ayrıntı ve tüm kanıtlar: `docs/Marka tabanı.md`. Durum: 02.12.2026, 18:10 UTC.
 
-**Kurumların seçim gerekçesi** (`docs/Marka tabanı.md`, `eval/marka_kapsami.py`):
+**Marka tabanı** (`brands/markalar.yaml`):
+- **57 kurum**: 12 banka, 12 e-ticaret/market, 7 kamu kurumu (e-Devlet, SGK, GİB, UYAP, AFAD, EGM, TKGM),
+  6 kargo (PTT dahil), 4 operatör, 3 kripto borsası, HGS/KGM, MHRS/e-Nabız, TOKİ, YEDAŞ, THY, TÜVTÜRK ve Türk
+  kullanıcıları hedef alan 5 uluslararası platform (Netflix, Spotify, Snapchat, WhatsApp, Instagram).
+- Her kurum için resmî alan adları ve anahtar sözcükler var. Anahtar sözcükler Türkçe karakterli ve ASCII
+  yazımıyla birlikte tutuluyor. Gündelik dilde başka anlamı da olan sözcükler ("garanti", "ziraat", "file") ayrı
+  tutuluyor.
+- **Resmî alan adlarının (72) doğrulanması** üç adımda yapılıyor:
+  1. Otomatik ön kontrol: DNS, HTTPS, yönlendirme, sayfa başlığında kurum adı (`brands/dogrula.py`).
+     57'si geçti; 15'i bot koruması ya da boş başlık nedeniyle geçemedi.
+  2. Bağımsız ikinci kaynak: Wikidata'nın "resmî web sitesi" (P856) kaydı (`brands/wikidata_capraz.py`).
+     50'si doğru kurumla eşleşti; ilk adımda geçemeyen 15'in 9'u burada doğrulandı.
+  3. İnsan onayı: iki kaynak yan yana (`brands/onay_listesi.md`), sürüyor.
+- **Logolar** (`brands/logo_topla.py`):
+  - Kaynaklar: kurumun kendi ana sayfası, Wikidata (P154) ve Wikimedia Commons. Commons'tan gelenler lisans
+    bilgisiyle alındı.
+  - Her dosyanın kaynağı, UTC indirme zamanı ve SHA-256 özeti kayıtlı.
+  - Sitenin kendi logosu olmayan görseller (sponsor kulüp logoları, sosyal medya simgeleri) bir kuralla elendi.
+    Kural, ilk toplamada Paribu için kulüp logoları, Migros için Instagram simgesi gelmesi üzerine eklendi.
+  - İnsan incelemesi otomatik seçimin kusursuz olamayacağını gösterdi (alt marka logoları, kampanya görselleri).
+    Bu yüzden asıl logo insan tarafından seçildi: **46 kurum için 83 logo**.
+  - Seçim, dosya içeriğinin SHA-256 özetinin ilk 8 karakteriyle `markalar.yaml`'a yazıldı; logolar yeniden
+    toplansa da seçim bozulmaz.
+  - 11 kurumda seçim sürüyor: 7'sinin adayı var, 4'ü (HGS, Sahibinden, HepsiJet, Superonline) bot korumalı ve
+    tarayıcıyla kaydedilecek.
+
+**Kurumların seçim gerekçesi** (`eval/marka_kapsami.py`):
 - Tabandaki kurumların gerçekten taklit edildiği dört bağımsız kaynakla ölçüldü: SGB alan adları, yakalanan
   sayfalar, IMC25 gerçek mesajları, Oltanom.
-- 51 kurumun **49'u en az bir kaynakta, 32'si gerçek veride** görülüyor.
-- Görülmeyen 2 kurumdan KGM için resmî uyarı duyurusu ve Şikayetvar şikâyetleri var. TOKİ için somut örnek
-  doğrulanmadı.
-- Veride görülüp tabanda olmayan kurumlar (Koç araç kiralama, FİLE Market, TÜVTÜRK…) aday olarak listelendi.
+- 57 kurumun **55'i en az bir kaynakta, 39'u gerçek veride** görülüyor. En çok görülenler: TEB (27 alan adı),
+  Sahibinden (15), PTT (11 alan adı, 4 sayfa), MHRS (5 sayfa), FİLE Market (6 sayfa, tek kit), Binance
+  (IMC25'te 20 mesaj).
+- **Veriden tabana eklenenler:** TÜVTÜRK, FİLE Market, HSBC Türkiye (canlı oltalama sayfalarında), Boyner,
+  Superonline, OKX (IMC25). Resmî alan adları Wikidata'dan alınıp ön kontrolden geçirildi.
+- Verimizde görülmeyen 2 kurumun da taklit edildiği resmî kaynaklarla belgelendi:
+  - KGM'nin kendi uyarı duyurusu ve Şikayetvar şikâyetleri;
+  - TOKİ'nin Eylül 2026'da kendi sitesinde yayımladığı "adımızı ve logomuzu kullanan SMS'lere itibar etmeyin"
+    uyarısı.
+- Eklenmeyenler gerekçesiyle listelendi: "Koç Filosu" hangi kurumu taklit ettiği belirsiz; Ahlatcı Yatırım'ın
+  resmî alan adı doğrulanamadı.
 
 **Otomatik toplama** (`collector/sgb.py`, `crawler/`, `scripts/periyodik.sh`):
-- SGB zararlı bağlantılar API'si (anahtarsız) **2 saatte bir** taranıyor (macOS launchd). Günlük çalışma
-  kanıtı `eval/altyapi_ozeti.py` ile üretiliyor: 01.12'de 6, 02.12'de 6 çalışma. Öneri formunda
-  "her gün" yazıyordu; oltalama sayfaları saatler içinde kapanabildiği için sıklık artırıldı.
-- 28.11–02.12.2026 arasında **635 SGB kaydı**: 498 oltalama (PH), 137 bankacılık oltalaması (BP).
-- Yeni alan adlarının sayfaları izole konteynerde açılıyor: **1.031 yakalama denemesi, 635 alan adı,
-  126 alan adında canlı ve içerikli sayfa**.
+- SGB zararlı bağlantılar API'si (anahtarsız) **2 saatte bir** taranıyor (macOS launchd).
+  - Günlük çalışma kanıtı `eval/altyapi_ozeti.py` ile üretiliyor: 01.12'de 6, 02.12'de 7 çalışma.
+  - Öneri formunda "her gün" yazıyordu; oltalama sayfaları saatler içinde kapanabildiği için sıklık artırıldı.
+- 28.11–02.12.2026 arasında **737 SGB kaydı**: 588 oltalama (PH), 149 bankacılık oltalaması (BP).
+- Yeni alan adlarının sayfaları izole konteynerde açılıyor: **1.331 yakalama denemesi, 737 alan adı,
+  140 alan adında canlı ve içerikli sayfa**.
 - İçeriksiz sayfalar canlı sayılmıyor ve 6 saat sonra yeniden deneniyor:
-  - 152 park sayfası (Plesk paneli, "Index of /"), 68 boş sayfa, 49 bot denetimi (yakalama sayısı).
+  - 206 park sayfası (Plesk paneli, "Index of /"), 129 boş sayfa, 80 bot denetimi (yakalama sayısı).
   - Bu sayfalarda alan adı alınmış ama oltalama kiti henüz kurulmamış.
 - Alan adı yaşı **RDAP** ile sorgulanıyor (`analyzers/alan_yasi.py`). Ham yanıtlar SHA-256 özetiyle saklanıyor.
-  413 alan adında kayıt ile SGB listesine giriş arası **medyan 2 gün**; %74'ü 7 gün içinde listeye girmiş.
+  485 alan adında kayıt ile SGB listesine giriş arası **medyan 2 gün**; %72'si 7 gün içinde listeye girmiş.
+- Güvenilirlik: Mac uykudan uyanınca Tor devresinin koptuğu bir durumda sistem hiçbir sayfayı Tor'suz açmadı
+  (güvenlik kuralı çalıştı). Artık Tor otomatik yeniden başlatılıp yakalama yeniden deneniyor; düzeltme gerçek
+  çalışmada doğrulandı (150 deneme, 22 canlı sayfa).
 
 ## 3. Delil bütünlüğü (ders kazanımı 1)
 
@@ -71,7 +80,7 @@ Tespiti · YZM365 Adli Bilişim · Ceren Azar (231118026)
   yok; tek çıkış Tor konteyneri. Tor çalışmıyorsa hiçbir sayfa açılmıyor.
 - Her yakalamada ekran görüntüsü, tarayıcının oluşturduğu son HTML ve sunucunun ilk yanıtı kaydediliyor.
   **SHA-256 özeti ve UTC zamanı alındığı anda** konteyner içinde yazılıyor.
-- Ana makine özetleri **yeniden hesaplayıp** konteynerin bildirdiğiyle karşılaştırıyor: **1.031 yakalamanın
+- Ana makine özetleri **yeniden hesaplayıp** konteynerin bildirdiğiyle karşılaştırıyor: **1.331 yakalamanın
   hepsinde uyumlu**.
 - Forma veri girilmiyor, düğmeye basılmıyor, dosya indirilmiyor. Kit log dosyası olabilecek adresler
   (`.txt`, `.log`, `.zip`…) açılmıyor (7545 sayılı Kanun md. 16/4).
@@ -126,7 +135,7 @@ kalıyor. Bu yüzden gerçek A düzeyi üçlüler için X'ten ekran görüntüs�
 
 | Modül | Ne buluyor | Ölçüm |
 |---|---|---|
-| Metin | Mesajın iddia ettiği marka, tema, baskı işaretleri, gizleme (Kiril harf, aralıklı yazım) | Oltanom test: kesinlik 1,00, duyarlılık 0,934 · IMC25 gerçek Türkçe: kesinlik 1,00, duyarlılık 0,732 · 2.215 kişisel SMS'te sözcük karışıklığı kaynaklı yanlış marka iddiası: 0 |
+| Metin | Mesajın iddia ettiği marka, tema, baskı işaretleri, gizleme (Kiril harf, aralıklı yazım) | Oltanom test: kesinlik 1,00, duyarlılık 0,934 · IMC25 gerçek Türkçe: kesinlik 1,00, duyarlılık 0,729 · 2.215 kişisel SMS'te sözcük karışıklığı kaynaklı yanlış marka iddiası: 0 |
 | Bağlantı | Alan adının çağrıştırdığı marka ve taklit tekniği (birleşik ad, yazım hatası, homoglif/punycode, alt alan, gov.tr taklidi), alan adı yaşı, paylaşımlı barındırma | Oltanom test: kesinlik 0,994, duyarlılık 0,853, makro-F1 0,89 · gerçek reklam SMS bağlantılarında yanlış alarm %0,4 |
 | Sayfa | Sayfanın taklit ettiği marka, formun istediği veriler, Telegram botu, analiz engelleme | 134 taslak etiketle uyum: marka 20/21, giriş formu kesinlik 0,96 · *(geliştirme kümesi; insan onaylı etiketlerle yeniden ölçülecek)* |
 

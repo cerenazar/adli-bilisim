@@ -1,0 +1,63 @@
+{
+  "marka": "boyner",
+  "alan": "boyner.com.tr",
+  "dosyalar": [
+    {
+      "dosya": "01_img_logo.svg",
+      "tur": "img_logo",
+      "kaynak": "https://boyner-stook-frontend.mncdn.com/web-ui/logo.svg",
+      "indirme_utc": "2026-12-02T12:57:07Z",
+      "sha256": "f66ddd98db59c33ae75e5c96e7e596b1c78fdb8726627ad3e056eb857eaf4324",
+      "bayt": 2182,
+      "icerik_turu": "image/svg+xml"
+    },
+    {
+      "dosya": "02_favicon.ico",
+      "tur": "favicon",
+      "kaynak": "https://www.boyner.com.tr/favicon.ico",
+      "indirme_utc": "2026-12-02T12:57:07Z",
+      "sha256": "401d6ce3aad3de6e7ce0bf867ce696a89d67483fdcea8ac1c6acd13a1eba9cec",
+      "bayt": 1072,
+      "icerik_turu": "image/x-icon"
+    },
+    {
+      "dosya": "03_apple_touch_icon.png",
+      "tur": "apple_touch_icon",
+      "kaynak": "https://www.boyner.com.tr/icon.png",
+      "indirme_utc": "2026-12-02T12:57:08Z",
+      "sha256": "1ffae5bce2fbc179c5e0c2e3c36bf86d6e3d064cbaaae0ce65b19c2be0ca46fe",
+      "bayt": 15455,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "04_og_image.png",
+      "tur": "og_image",
+      "kaynak": "https://boyner-stook-frontend.mncdn.com//public/ui/meta_logo.png",
+      "indirme_utc": "2026-12-02T12:57:09Z",
+      "sha256": "f632389c444d462c1d406897051a9229a00b0dfa30cdeeb4fc9010c676189f36",
+      "bayt": 13129,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "05_wikidata_p154.jpg",
+      "tur": "wikidata_p154",
+      "kaynak": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Boyner_Logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "indirme_utc": "2026-12-02T12:57:10Z",
+      "sha256": "391b59eed933a4fe58471f979092476bc379a11c7914c6329dc3cc3d81cb06e5",
+      "bayt": 488166,
+      "icerik_turu": "image/jpeg"
+    }
+  ],
+  "hatalar": [],
+  "ana_sayfa": "https://www.boyner.com.tr/",
+  "elenen_adaylar": [],
+  "wikidata": [
+    {
+      "qid": "Q4952569",
+      "etiket": "Boyner Grup",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Boyner_Logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "commons_dosya": "Boyner Logo.jpg",
+      "lisans": "Public domain"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "marka": "turkcell",
+  "dosyalar": [
+    {
+      "dosya": "01_commons.gif",
+      "tur": "commons_arama",
+      "kaynak": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Turkcell_yeni_4f007f5f.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "commons_dosya": "File:Turkcell yeni 4f007f5f.gif",
+      "lisans": "CC BY-SA 4.0",
+      "indirme_utc": "2026-12-02T12:53:33Z",
+      "sha256": "f65e6f4bc9ef8d510d4768f4ac2ba0a97b21f0d47a91b75d270fac61de38280d",
+      "bayt": 13560,
+      "icerik_turu": "image/gif"
+    }
+  ],
+  "hatalar": []
+}

@@ -1,0 +1,54 @@
+{
+  "marka": "file",
+  "alan": "file.com.tr",
+  "dosyalar": [
+    {
+      "dosya": "01_img_logo.svg",
+      "tur": "img_logo",
+      "kaynak": "https://cdn2.file.com.tr/file/assets/img/logo.svg",
+      "indirme_utc": "2026-12-02T12:56:50Z",
+      "sha256": "64f921da142ce5286923a9f56c09b63a69bf9a9fc43bbb209f2865333a3b998f",
+      "bayt": 89283,
+      "icerik_turu": "image/svg+xml"
+    },
+    {
+      "dosya": "02_img_logo.svg",
+      "tur": "img_logo",
+      "kaynak": "https://cdn2.file.com.tr/file/assets/img/footer-logo.svg",
+      "indirme_utc": "2026-12-02T12:56:51Z",
+      "sha256": "d539f21abf4a850deb5f30b45b8a719cbbac2e27e81e73635a95ea31bcaa481f",
+      "bayt": 12659,
+      "icerik_turu": "image/svg+xml"
+    },
+    {
+      "dosya": "03_favicon.png",
+      "tur": "favicon",
+      "kaynak": "https://cdn2.file.com.tr/file/assets/img/favicon.png",
+      "indirme_utc": "2026-12-02T12:56:52Z",
+      "sha256": "9b476dae988171d84e39594a6c410f02313bb7163541e415bff5d9b5fc3e4501",
+      "bayt": 18242,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "04_wikidata_p154.png",
+      "tur": "wikidata_p154",
+      "kaynak": "https://upload.wikimedia.org/wikipedia/commons/5/5b/File_market_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "indirme_utc": "2026-12-02T12:56:53Z",
+      "sha256": "bbbc5d75f5a8d6323308297225f0b08451eac9e88e9f62afe0d3ccfc5a5221e3",
+      "bayt": 14888,
+      "icerik_turu": "image/png"
+    }
+  ],
+  "hatalar": [],
+  "ana_sayfa": "https://www.file.com.tr/",
+  "elenen_adaylar": [],
+  "wikidata": [
+    {
+      "qid": "Q112228237",
+      "etiket": "File Market",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/File_market_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "commons_dosya": "File market logo.png",
+      "lisans": "CC BY-SA 4.0"
+    }
+  ]
+}
