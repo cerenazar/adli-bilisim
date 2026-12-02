@@ -1,0 +1,97 @@
+{
+  "marka": "instagram",
+  "alan": "instagram.com",
+  "dosyalar": [
+    {
+      "dosya": "01_favicon.webp",
+      "tur": "favicon",
+      "kaynak": "https://static.cdninstagram.com/rsrc.php/yr/r/rzWiSjZRxk5.webp",
+      "indirme_utc": "2026-12-02T11:13:35Z",
+      "sha256": "5ea73220ab5bda046e21d3f0cba26eafadeb3cc2bbd07a91978774048c84b6ee",
+      "bayt": 900,
+      "icerik_turu": "image/webp"
+    },
+    {
+      "dosya": "02_apple_touch_icon.webp",
+      "tur": "apple_touch_icon",
+      "kaynak": "https://static.cdninstagram.com/rsrc.php/yj/r/f01UdNyJjJj.webp",
+      "indirme_utc": "2026-12-02T11:13:35Z",
+      "sha256": "b20759ab1e0ba3ed72b66deb2cb668fbaf71013fca677d3ab4bbbe254f300055",
+      "bayt": 1834,
+      "icerik_turu": "image/webp"
+    },
+    {
+      "dosya": "03_apple_touch_icon.webp",
+      "tur": "apple_touch_icon",
+      "kaynak": "https://static.cdninstagram.com/rsrc.php/yL/r/mMvhX4currF.webp",
+      "indirme_utc": "2026-12-02T11:13:36Z",
+      "sha256": "5fc67217d19e913319a38a06cec24b8e7c57a0548bcf102dee5d52b17065446f",
+      "bayt": 2730,
+      "icerik_turu": "image/webp"
+    },
+    {
+      "dosya": "04_apple_touch_icon.webp",
+      "tur": "apple_touch_icon",
+      "kaynak": "https://static.cdninstagram.com/rsrc.php/yY/r/5OCV_xUyQ5h.webp",
+      "indirme_utc": "2026-12-02T11:13:37Z",
+      "sha256": "61e7fc6aaf387324c83cdbc35950b483d6943fa096218ea5932c0f180bce3641",
+      "bayt": 4380,
+      "icerik_turu": "image/webp"
+    },
+    {
+      "dosya": "05_apple_touch_icon.webp",
+      "tur": "apple_touch_icon",
+      "kaynak": "https://static.cdninstagram.com/rsrc.php/y9/r/MptwNl-B2pS.webp",
+      "indirme_utc": "2026-12-02T11:13:38Z",
+      "sha256": "6f93f71464b6a9cfd44f7269e7c3bb2a0ab4ce058fc1ef194c2a5850f75c7135",
+      "bayt": 5098,
+      "icerik_turu": "image/webp"
+    },
+    {
+      "dosya": "06_apple_touch_icon.webp",
+      "tur": "apple_touch_icon",
+      "kaynak": "https://static.cdninstagram.com/rsrc.php/yw/r/icwX0xAk0pz.webp",
+      "indirme_utc": "2026-12-02T11:13:38Z",
+      "sha256": "96ead83ee7245a854bd57393f1bc410712799bd7da3420d5b465d7b3e80d89f6",
+      "bayt": 5038,
+      "icerik_turu": "image/webp"
+    },
+    {
+      "dosya": "07_wikidata_p154.svg",
+      "tur": "wikidata_p154",
+      "kaynak": "https://upload.wikimedia.org/wikipedia/commons/9/95/Instagram_logo_2022.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "indirme_utc": "2026-12-02T11:13:39Z",
+      "sha256": "170ac59540663cbc7183429384509e312de08e37d66943fc713a57c1a26e8151",
+      "bayt": 8948,
+      "icerik_turu": "image/svg+xml"
+    },
+    {
+      "dosya": "08_wikidata_p154.svg",
+      "tur": "wikidata_p154",
+      "kaynak": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Instagram_wordmark_%282026%29.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "indirme_utc": "2026-12-02T11:13:40Z",
+      "sha256": "2d3810f1f8505324518a04fa5a8ba90da008f0bedd8555edf1d49fb56d07b41f",
+      "bayt": 6863,
+      "icerik_turu": "image/svg+xml"
+    }
+  ],
+  "hatalar": [],
+  "ana_sayfa": "https://www.instagram.com/",
+  "elenen_adaylar": [],
+  "wikidata": [
+    {
+      "qid": "Q209330",
+      "etiket": "Q209330",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Instagram_logo_2022.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "commons_dosya": "Instagram logo 2022.svg",
+      "lisans": "Public domain"
+    },
+    {
+      "qid": "Q209330",
+      "etiket": "Q209330",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Instagram_wordmark_%282026%29.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "commons_dosya": "Instagram wordmark (2026).svg",
+      "lisans": "Public domain"
+    }
+  ]
+}

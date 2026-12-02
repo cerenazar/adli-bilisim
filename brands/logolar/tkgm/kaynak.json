@@ -1,0 +1,37 @@
+{
+  "marka": "tkgm",
+  "alan": "tkgm.gov.tr",
+  "dosyalar": [
+    {
+      "dosya": "01_img_logo.png",
+      "tur": "img_logo",
+      "kaynak": "https://cms-api.tkgm.gov.tr/media-library/0a133a4a129d445fa653dbf932a746a7.png",
+      "indirme_utc": "2026-12-02T11:09:44Z",
+      "sha256": "783c6bdc757e0135af8d041f8d264e21ba5ee111b95e8b44ab840dc03e85c693",
+      "bayt": 101131,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "02_favicon.ico",
+      "tur": "favicon",
+      "kaynak": "https://tkgm.gov.tr/favicon.ico?favicon.0b3bf435.ico",
+      "indirme_utc": "2026-12-02T11:09:45Z",
+      "sha256": "2b8ad2d33455a8f736fc3a8ebf8f0bdea8848ad4c0db48a2833bd0f9cd775932",
+      "bayt": 25931,
+      "icerik_turu": "image/x-icon"
+    },
+    {
+      "dosya": "03_favicon.png",
+      "tur": "favicon",
+      "kaynak": "https://tkgm.gov.tr/icon.png?icon.9fddd905.png",
+      "indirme_utc": "2026-12-02T11:09:45Z",
+      "sha256": "d0e1c2ad49d65d9afe480c8b189c3f4df0eed4ff4def6b778d76179e28fab4ab",
+      "bayt": 3119,
+      "icerik_turu": "image/png"
+    }
+  ],
+  "hatalar": [],
+  "ana_sayfa": "https://tkgm.gov.tr/",
+  "elenen_adaylar": [],
+  "wikidata": []
+}

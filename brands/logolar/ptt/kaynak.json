@@ -1,0 +1,81 @@
+{
+  "marka": "ptt",
+  "alan": "ptt.gov.tr",
+  "dosyalar": [
+    {
+      "dosya": "01_img_logo.png",
+      "tur": "img_logo",
+      "kaynak": "https://www.ptt.gov.tr/_next/image?url=%2F_next%2Fstatic%2Fmedia%2F186logo.893fef8c.png&w=480&q=75",
+      "indirme_utc": "2026-12-02T11:04:22Z",
+      "sha256": "34fa29f65142f570d941fe2b15e8bdb40883711aa2a947250d878cb0ca3453eb",
+      "bayt": 6809,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "02_img_logo.png",
+      "tur": "img_logo",
+      "kaynak": "https://www.ptt.gov.tr/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fpttbank.ab0ff763.png&w=256&q=75",
+      "indirme_utc": "2026-12-02T11:04:22Z",
+      "sha256": "3ff0351e1aefdd10d1579b767fe21cee5dcdf70ef23375029418c2470380312c",
+      "bayt": 3333,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "03_img_logo.png",
+      "tur": "img_logo",
+      "kaynak": "https://www.ptt.gov.tr/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fuetslogo.ba3f2766.png&w=3840&q=75",
+      "indirme_utc": "2026-12-02T11:04:23Z",
+      "sha256": "398e42735cb900b6b6c3c7d7ed03c89593d6e62a0a522638ea77aa545c50f6c6",
+      "bayt": 3465,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "04_img_logo.png",
+      "tur": "img_logo",
+      "kaynak": "https://www.ptt.gov.tr/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ffooter-bg-logo-left.7288d62a.png&w=768&q=75",
+      "indirme_utc": "2026-12-02T11:04:24Z",
+      "sha256": "5f978f0590a250365f400f44f70f404e3281839f86aa8457a2142db4126e1d8f",
+      "bayt": 2530,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "05_img_logo.png",
+      "tur": "img_logo",
+      "kaynak": "https://www.ptt.gov.tr/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ffooter-bg-logo-right.b80568c3.png&w=768&q=75",
+      "indirme_utc": "2026-12-02T11:04:25Z",
+      "sha256": "f342281f50e6d73a6e6c175f7330533062511d44b13b98f19d1484b23bb28723",
+      "bayt": 2486,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "06_img_logo.png",
+      "tur": "img_logo",
+      "kaynak": "https://www.ptt.gov.tr/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ffooter-logo.568f7be2.png&w=384&q=75",
+      "indirme_utc": "2026-12-02T11:04:25Z",
+      "sha256": "fbca84ee3091b1bb80b2f6c6de581a13f250d378fce183caa89afa09712e8600",
+      "bayt": 3625,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "07_wikidata_p154.jpg",
+      "tur": "wikidata_p154",
+      "kaynak": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Istanbul_00463.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "indirme_utc": "2026-12-02T11:04:26Z",
+      "sha256": "e9be25f24cae6d6e0716f66f5aff60faaf562bda24852a9c371165fbd160cd16",
+      "bayt": 1355455,
+      "icerik_turu": "image/jpeg"
+    }
+  ],
+  "hatalar": [],
+  "ana_sayfa": "https://www.ptt.gov.tr/",
+  "elenen_adaylar": [],
+  "wikidata": [
+    {
+      "qid": "Q3079259",
+      "etiket": "PTT",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Istanbul_00463.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "commons_dosya": "Istanbul 00463.jpg",
+      "lisans": "CC BY-SA 3.0"
+    }
+  ]
+}

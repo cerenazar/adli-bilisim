@@ -1,0 +1,37 @@
+{
+  "marka": "surat",
+  "alan": "suratkargo.com.tr",
+  "dosyalar": [
+    {
+      "dosya": "01_img_logo.png",
+      "tur": "img_logo",
+      "kaynak": "https://suratkargo.com.tr/assets/images/logo.png",
+      "indirme_utc": "2026-12-02T11:12:42Z",
+      "sha256": "387a70c36e8a16d4e6b66f34e1f47d2f1dd7a2187b15382b097611b17d7c2ca6",
+      "bayt": 8460,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "02_favicon.ico",
+      "tur": "favicon",
+      "kaynak": "https://suratkargo.com.tr/assets/images/favicon.ico",
+      "indirme_utc": "2026-12-02T11:12:43Z",
+      "sha256": "fcd4c2a575f2453a114a0ec1530dc4fd2f2f8868cf8a48467cae512b25cc64f7",
+      "bayt": 31678,
+      "icerik_turu": "image/x-icon"
+    },
+    {
+      "dosya": "03_favicon.png",
+      "tur": "favicon",
+      "kaynak": "https://suratkargo.com.tr/assets/images/favicon.png",
+      "indirme_utc": "2026-12-02T11:12:44Z",
+      "sha256": "fcd4c2a575f2453a114a0ec1530dc4fd2f2f8868cf8a48467cae512b25cc64f7",
+      "bayt": 31678,
+      "icerik_turu": "image/png"
+    }
+  ],
+  "hatalar": [],
+  "ana_sayfa": "https://suratkargo.com.tr/",
+  "elenen_adaylar": [],
+  "wikidata": []
+}

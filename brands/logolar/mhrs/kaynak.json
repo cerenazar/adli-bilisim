@@ -1,0 +1,64 @@
+{
+  "marka": "mhrs",
+  "alan": "mhrs.gov.tr",
+  "dosyalar": [
+    {
+      "dosya": "01_img_logo.svg",
+      "tur": "img_logo",
+      "kaynak": "https://mhrs.gov.tr/img/svg/mhrsLogo.svg",
+      "indirme_utc": "2026-12-02T11:09:12Z",
+      "sha256": "607257f5984a3f9307585e842fdde2cab4b90f3b291b7def3c97e31a00821e03",
+      "bayt": 7247,
+      "icerik_turu": "image/svg+xml"
+    },
+    {
+      "dosya": "02_img_logo.png",
+      "tur": "img_logo",
+      "kaynak": "https://mhrs.gov.tr/img/MHRS_Logo_1.png",
+      "indirme_utc": "2026-12-02T11:09:13Z",
+      "sha256": "9fbb02ade7dace0619ff09e40cf4f6e45645bef1f3da11a751eca18f058e99e2",
+      "bayt": 48575,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "03_favicon.png",
+      "tur": "favicon",
+      "kaynak": "https://mhrs.gov.tr/img/favicon-16x16.png",
+      "indirme_utc": "2026-12-02T11:09:13Z",
+      "sha256": "7f699d77c66edc0c961248b065d70d053befa8374e96c3e374dcb00ee4941287",
+      "bayt": 1133,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "04_favicon.png",
+      "tur": "favicon",
+      "kaynak": "https://mhrs.gov.tr/img/favicon-32x32.png",
+      "indirme_utc": "2026-12-02T11:09:14Z",
+      "sha256": "ce602313eae76934b901b5394f7654ed42affdebecff31ce9341f45f884333cd",
+      "bayt": 1609,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "05_apple_touch_icon.png",
+      "tur": "apple_touch_icon",
+      "kaynak": "https://mhrs.gov.tr/img/apple-touch-icon.png",
+      "indirme_utc": "2026-12-02T11:09:15Z",
+      "sha256": "913e43eeecf86849930092271c190fdea19a2dd2213e328df3a98044f1c99137",
+      "bayt": 10076,
+      "icerik_turu": "image/png"
+    }
+  ],
+  "hatalar": [],
+  "ana_sayfa": "https://mhrs.gov.tr/",
+  "elenen_adaylar": [
+    {
+      "adres": "https://mhrs.gov.tr/img/sbLogoKırmızı.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://mhrs.gov.tr/img/svg/neyim_var_logo.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    }
+  ],
+  "wikidata": []
+}

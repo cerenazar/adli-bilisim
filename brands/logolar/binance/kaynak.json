@@ -1,0 +1,28 @@
+{
+  "marka": "binance",
+  "alan": "binance.com",
+  "dosyalar": [
+    {
+      "dosya": "01_wikidata_p154.svg",
+      "tur": "wikidata_p154",
+      "kaynak": "https://upload.wikimedia.org/wikipedia/commons/1/12/Binance_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "indirme_utc": "2026-12-02T11:11:49Z",
+      "sha256": "53513e352a3559410d4202a1f0a80a7ac2e5390a34ea4b60dbc4d4a9c31380c8",
+      "bayt": 3899,
+      "icerik_turu": "image/svg+xml"
+    }
+  ],
+  "hatalar": [
+    "https://binance.com/: HTTP 202",
+    "https://www.binance.com/: HTTP 202"
+  ],
+  "wikidata": [
+    {
+      "qid": "Q51403327",
+      "etiket": "Binance",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Binance_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "commons_dosya": "Binance logo.svg",
+      "lisans": "Public domain"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "marka": "akbank",
+  "alan": "akbank.com",
+  "dosyalar": [
+    {
+      "dosya": "01_img_logo.svg",
+      "tur": "img_logo",
+      "kaynak": "https://www.akbank.com/SiteAssets/img/logo.svg",
+      "indirme_utc": "2026-12-02T11:06:00Z",
+      "sha256": "fa205222a37aef1229fec2011c59079d42a7b5fcc04c4fa844b9b03ede6f31b4",
+      "bayt": 1386,
+      "icerik_turu": "image/svg+xml"
+    },
+    {
+      "dosya": "02_img_logo.svg",
+      "tur": "img_logo",
+      "kaynak": "https://www.akbank.com/SiteAssets/img/footer-logo.svg",
+      "indirme_utc": "2026-12-02T11:06:01Z",
+      "sha256": "647d3e110616f4330fd50881577917ba6734abfabd82936b8d8994a523805244",
+      "bayt": 1276,
+      "icerik_turu": "image/svg+xml"
+    },
+    {
+      "dosya": "04_favicon.png",
+      "tur": "favicon",
+      "kaynak": "https://lh4.ggpht.com/_5G9WbtwAdz-K0qZ1x5evCf6H-9h4G6c1E65MHMajoaNMUFO_WGTBpi_FP-tq2xggA=w70",
+      "indirme_utc": "2026-12-02T11:06:02Z",
+      "sha256": "fa4b49495da4561d597621a4de8d539d5cb523d3c8bb32c71fcf3f1f3a4cd128",
+      "bayt": 5118,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "05_favicon.ico",
+      "tur": "favicon",
+      "kaynak": "https://www.akbank.com/SiteAssets/img/favicon.ico",
+      "indirme_utc": "2026-12-02T11:06:03Z",
+      "sha256": "eeb3183054a4a254a486a721c46478a2f01abbf2395d0cc1aabb94dcd9026c77",
+      "bayt": 2238,
+      "icerik_turu": "image/x-icon"
+    },
+    {
+      "dosya": "06_og_image.jpg",
+      "tur": "og_image",
+      "kaynak": "https://www.akbank.com/PublishingImages/akbfa.jpg",
+      "indirme_utc": "2026-12-02T11:06:03Z",
+      "sha256": "0ed2c3096f4afce18e66614cece957dd36851330b216cabfd1f9de38d8b550c0",
+      "bayt": 22266,
+      "icerik_turu": "image/jpeg"
+    },
+    {
+      "dosya": "07_wikidata_p154.svg",
+      "tur": "wikidata_p154",
+      "kaynak": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Akbank_logo_2025.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "indirme_utc": "2026-12-02T11:06:04Z",
+      "sha256": "e8db93b2994d1ff801eda86195b6c4c3a28c5b79524bef05b27e3ed977b43173",
+      "bayt": 1427,
+      "icerik_turu": "image/svg+xml"
+    }
+  ],
+  "hatalar": [
+    "https://a5.mzstatic.com/us/r30/Purple/v4/21/82/82/218282d2-4aa0-07fb-35e8-786fceef99ba/mzl.iwdvkqvq.75x75-65.jpg: URLError"
+  ],
+  "ana_sayfa": "https://www.akbank.com/",
+  "elenen_adaylar": [],
+  "wikidata": [
+    {
+      "qid": "Q416624",
+      "etiket": "Akbank",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Akbank_logo_2025.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "commons_dosya": "Akbank logo 2025.svg",
+      "lisans": "Public domain"
+    }
+  ]
+}

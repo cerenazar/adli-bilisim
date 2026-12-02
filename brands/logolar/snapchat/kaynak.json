@@ -1,0 +1,49 @@
+{
+  "marka": "snapchat",
+  "alan": "snapchat.com",
+  "dosyalar": [
+    {
+      "dosya": "01_svg_logo.svg",
+      "tur": "svg_logo",
+      "kaynak": "https://www.snapchat.com:443/ (satır içi SVG)",
+      "indirme_utc": "2026-12-02T11:10:22Z",
+      "sha256": "010a6acccd8b1733d765d1e6ed4e9d8d16215eec065607fc3094b113779bbc7f",
+      "bayt": 4385,
+      "icerik_turu": "image/svg+xml"
+    },
+    {
+      "dosya": "02_svg_logo.svg",
+      "tur": "svg_logo",
+      "kaynak": "https://www.snapchat.com:443/ (satır içi SVG)",
+      "indirme_utc": "2026-12-02T11:10:23Z",
+      "sha256": "aced57e38f492f210ed9748104142bec06346aedb38cb925e9d6059e382e14c6",
+      "bayt": 4388,
+      "icerik_turu": "image/svg+xml"
+    },
+    {
+      "dosya": "05_favicon.ico",
+      "tur": "favicon",
+      "kaynak": "https://www.snapchat.com:443/favicon.ico",
+      "indirme_utc": "2026-12-02T11:10:24Z",
+      "sha256": "182e92c0e861e4fd31622881d04963ff91b95b12724b359bf40f68432662cdd8",
+      "bayt": 15406,
+      "icerik_turu": "image/x-icon"
+    },
+    {
+      "dosya": "06_apple_touch_icon.png",
+      "tur": "apple_touch_icon",
+      "kaynak": "https://www.snapchat.com:443/apple-touch-icon.png",
+      "indirme_utc": "2026-12-02T11:10:25Z",
+      "sha256": "c03d506eb3bc348ae51422f4ba0e7a78b7bc8df6729a61e2f3828c49c6d43cfd",
+      "bayt": 2649,
+      "icerik_turu": "image/png"
+    }
+  ],
+  "hatalar": [
+    "https://www.snapchat.com:443/favicon.svg: HTTP 404 text/html",
+    "https://www.snapchat.com:443/favicon-192x192.png: HTTP 404 text/html"
+  ],
+  "ana_sayfa": "https://www.snapchat.com:443/",
+  "elenen_adaylar": [],
+  "wikidata": []
+}

@@ -1,0 +1,59 @@
+{
+  "marka": "enabiz",
+  "alan": "enabiz.gov.tr",
+  "dosyalar": [
+    {
+      "dosya": "01_favicon.ico",
+      "tur": "favicon",
+      "kaynak": "https://enabiz.gov.tr/assets/favicon/favicon.ico?v=AQotsNLCGhIm8-xnSmpOqHpTtEKXRn61R0yhCdcMYgE",
+      "indirme_utc": "2026-12-02T11:10:35Z",
+      "sha256": "010a2db0d2c21a1226f3ec674a6a4ea87a53b44297467eb5474ca109d70c6201",
+      "bayt": 15406,
+      "icerik_turu": "image/x-icon"
+    },
+    {
+      "dosya": "02_apple_touch_icon.png",
+      "tur": "apple_touch_icon",
+      "kaynak": "https://enabiz.gov.tr/assets/favicon/apple-touch-icon.png?v=6gIUukAylb04OAZLHVug0_b6CscG5LjlvctMgTS1P_0",
+      "indirme_utc": "2026-12-02T11:10:35Z",
+      "sha256": "ea0214ba403295bd3838064b1d5ba0d3f6fa0ac706e4b8e5bdcb4c8134b53ffd",
+      "bayt": 26081,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "03_favicon.png",
+      "tur": "favicon",
+      "kaynak": "https://enabiz.gov.tr/assets/favicon/favicon-32x32.png?v=c9INybIWW8OjCIhSNU2c9EpSouKtrDwmjLpRipkHK6o",
+      "indirme_utc": "2026-12-02T11:10:37Z",
+      "sha256": "73d20dc9b2165bc3a3088852354d9cf44a52a2e2adac3c268cba518a99072baa",
+      "bayt": 1906,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "04_favicon.png",
+      "tur": "favicon",
+      "kaynak": "https://enabiz.gov.tr/assets/favicon/favicon-16x16.png?v=yX3I6hjj0an5pdAInO_u7wmF80Ro798vQge0cC8O18k",
+      "indirme_utc": "2026-12-02T11:10:37Z",
+      "sha256": "c97dc8ea18e3d1a9f9a5d0089cefeeef0985f34468efdf2f4207b4702f0ed7c9",
+      "bayt": 753,
+      "icerik_turu": "image/png"
+    }
+  ],
+  "hatalar": [],
+  "ana_sayfa": "https://enabiz.gov.tr/Account/Login?_st=1",
+  "elenen_adaylar": [
+    {
+      "adres": "https://enabiz.gov.tr/assets/images/pages/iosAppLogo.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://enabiz.gov.tr/assets/images/pages/androidAppLogo.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://enabiz.gov.tr/assets/images/pages/huaweiAppLogo.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    }
+  ],
+  "wikidata": []
+}

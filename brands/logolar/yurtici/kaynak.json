@@ -1,0 +1,33 @@
+{
+  "marka": "yurtici",
+  "alan": "yurticikargo.com",
+  "dosyalar": [
+    {
+      "dosya": "01_img_logo.svg",
+      "tur": "img_logo",
+      "kaynak": "https://www.yurticikargo.com/web_files/yurtici-kargo/assets/img/logo.svg",
+      "indirme_utc": "2026-12-02T11:06:37Z",
+      "sha256": "d78975bd2f35dad17d8ca54023da270a03d2062168feda214283181dbf972410",
+      "bayt": 11238,
+      "icerik_turu": "image/svg+xml"
+    },
+    {
+      "dosya": "02_favicon.ico",
+      "tur": "favicon",
+      "kaynak": "https://www.yurticikargo.com/favicon.ico",
+      "indirme_utc": "2026-12-02T11:06:37Z",
+      "sha256": "02cfffe8369f5f05b9c1dde1f6c2a9e5ffd8acf69c75f2682c6a3bd632b71146",
+      "bayt": 3200,
+      "icerik_turu": "image/x-icon"
+    }
+  ],
+  "hatalar": [],
+  "ana_sayfa": "https://www.yurticikargo.com/",
+  "elenen_adaylar": [
+    {
+      "adres": "https://www.yurticikargo.com/web_files/yurtici-kargo/Uploads/Yeni-Bannerlar/Revize/V3/İkonlar/yk-plus-logo.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    }
+  ],
+  "wikidata": []
+}

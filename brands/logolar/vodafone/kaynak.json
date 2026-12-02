@@ -1,0 +1,197 @@
+{
+  "marka": "vodafone",
+  "alan": "vodafone.com.tr",
+  "dosyalar": [
+    {
+      "dosya": "01_apple_touch_icon.png",
+      "tur": "apple_touch_icon",
+      "kaynak": "https://cms.vodafone.com.tr/assets/favicon/apple-touch-icon.png",
+      "indirme_utc": "2026-12-02T11:08:48Z",
+      "sha256": "14f5f50ea404541bc18692de932e3688f7f98d0ee2bca4cc00f9fee47b885864",
+      "bayt": 7516,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "02_favicon.png",
+      "tur": "favicon",
+      "kaynak": "https://cms.vodafone.com.tr/assets/favicon/favicon-32x32.png",
+      "indirme_utc": "2026-12-02T11:08:49Z",
+      "sha256": "4a87baf4f5af09f86116410465681b18c4bcf7c82002771129adf37e134c9799",
+      "bayt": 1238,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "03_favicon.png",
+      "tur": "favicon",
+      "kaynak": "https://cms.vodafone.com.tr/assets/favicon/favicon-16x16.png",
+      "indirme_utc": "2026-12-02T11:08:49Z",
+      "sha256": "67368ed67de7342bb0dad88dd1f45a624463ecf2078098699b4bea0a7b3df7b5",
+      "bayt": 781,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "04_favicon.svg",
+      "tur": "favicon",
+      "kaynak": "https://cms.vodafone.com.tr/assets/favicon/safari-pinned-tab.svg",
+      "indirme_utc": "2026-12-02T11:08:50Z",
+      "sha256": "1fdd255278b4fd05441f0a87951f17ea750359abc68be53c6b5bc7919960453c",
+      "bayt": 2479,
+      "icerik_turu": "image/svg+xml"
+    },
+    {
+      "dosya": "05_og_image.png",
+      "tur": "og_image",
+      "kaynak": "https://cms.vodafone.com.tr/static/img/content/26-11/16/3.png",
+      "indirme_utc": "2026-12-02T11:08:51Z",
+      "sha256": "2eed1a7a619828ae2a7b9f9a8613d6638047f2a7aa29fc126e18b46156cf79bb",
+      "bayt": 2371018,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "06_wikidata_p154.svg",
+      "tur": "wikidata_p154",
+      "kaynak": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Vodafone_logo_2017.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "indirme_utc": "2026-12-02T11:08:52Z",
+      "sha256": "3dacc0dafd18d81dd27a513477c21592bae7503d91b40da8a48ba0bea502834c",
+      "bayt": 3658,
+      "icerik_turu": "image/svg+xml"
+    }
+  ],
+  "hatalar": [],
+  "ana_sayfa": "https://www.vodafone.com.tr/",
+  "elenen_adaylar": [
+    {
+      "adres": "https://cms.vodafone.com.tr/static/c2d/img/content/25-11/24/h-m-logo_adobergb-1763990158.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://cms.vodafone.com.tr/static/c2d/img/content/25-11/24/flo_logo_pantone165c-1763990154.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://cms.vodafone.com.tr/static/c2d/img/content/25-11/24/koctas_logo2-1763989957.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://cms.vodafone.com.tr/static/c2d/img/content/25-11/24/h-m-logo_adobergb-1763990158.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://cms.vodafone.com.tr/static/c2d/img/content/25-11/24/flo_logo_pantone165c-1763990154.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://cms.vodafone.com.tr/static/c2d/img/content/25-11/24/koctas_logo2-1763989957.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://cms.vodafone.com.tr/static/c2d/img/content/25-11/24/h-m-logo_adobergb-1763990158.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://cms.vodafone.com.tr/static/c2d/img/content/25-11/24/flo_logo_pantone165c-1763990154.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://cms.vodafone.com.tr/static/c2d/img/content/25-11/24/koctas_logo2-1763989957.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://cms.vodafone.com.tr/static/c2d/img/content/25-11/24/h-m-logo_adobergb-1763990158.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://cms.vodafone.com.tr/static/c2d/img/content/25-11/24/flo_logo_pantone165c-1763990154.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://cms.vodafone.com.tr/static/c2d/img/content/25-11/24/koctas_logo2-1763989957.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://cms.vodafone.com.tr/static/c2d/img/content/26-05/20/budget_logo.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://cms.vodafone.com.tr/static/c2d/img/content/25-11/24/zes_beyaz_logo.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://cms.vodafone.com.tr/static/c2d/img/content/25-11/24/zes_beyaz_logo.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://cms.vodafone.com.tr/static/c2d/img/content/26-05/20/budget_logo.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://cms.vodafone.com.tr/static/c2d/img/content/25-11/24/zes_beyaz_logo.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://cms.vodafone.com.tr/static/c2d/img/content/26-05/20/budget_logo.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://cms.vodafone.com.tr/static/c2d/img/content/26-05/20/obilet-logo-kirmizi1.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://cms.vodafone.com.tr/static/c2d/img/content/25-11/24/h-m-logo_adobergb-1763990158.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://cms.vodafone.com.tr/static/c2d/img/content/25-11/24/hop-logo-vektor-1763990173.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://cms.vodafone.com.tr/static/c2d/img/content/25-11/24/h-m-logo_adobergb-1763990158.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://cms.vodafone.com.tr/static/c2d/img/content/25-11/24/hop-logo-vektor-1763990173.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://cms.vodafone.com.tr/static/c2d/img/content/25-11/24/hop-logo-vektor-1763990173.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://cms.vodafone.com.tr/static/c2d/img/content/25-11/24/h-m-logo_adobergb-1763990158.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://cms.vodafone.com.tr/static/c2d/img/content/25-11/24/h-m-logo_adobergb-1763990158.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://cms.vodafone.com.tr/static/c2d/img/content/25-11/24/hop-logo-vektor-1763990173.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://cms.vodafone.com.tr/static/c2d/img/content/25-11/24/h-m-logo_adobergb-1763990158.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://cms.vodafone.com.tr/static/c2d/img/content/25-11/24/h-m-logo_adobergb-1763990158.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://cms.vodafone.com.tr/static/c2d/img/content/25-11/24/h-m-logo_adobergb-1763990158.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://cms.vodafone.com.tr/static/c2d/img/content/25-11/24/h-m-logo_adobergb-1763990158.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    }
+  ],
+  "wikidata": [
+    {
+      "qid": "Q1784943",
+      "etiket": "Vodafone Türkiye",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Vodafone_logo_2017.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "commons_dosya": "Vodafone logo 2017.svg",
+      "lisans": "Public domain"
+    }
+  ]
+}

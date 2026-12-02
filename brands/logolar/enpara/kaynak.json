@@ -1,0 +1,54 @@
+{
+  "marka": "enpara",
+  "alan": "enpara.com",
+  "dosyalar": [
+    {
+      "dosya": "01_img_logo.svg",
+      "tur": "img_logo",
+      "kaynak": "https://www.enpara.com/images/default-source/general/enpara-bank-2026-logo.svg?sfvrsn=5415b26b_1&v=2",
+      "indirme_utc": "2026-12-02T11:11:40Z",
+      "sha256": "d83caeb961779933c3aef3686354f33f74802a11e9e614810f76d5a191135790",
+      "bayt": 6134,
+      "icerik_turu": "image/svg+xml"
+    },
+    {
+      "dosya": "02_favicon.ico",
+      "tur": "favicon",
+      "kaynak": "https://www.enpara.com/favicon.ico",
+      "indirme_utc": "2026-12-02T11:11:40Z",
+      "sha256": "65b34b787367e8c29c0b996e4d3e29235b57ed8da319d5d953f567a2ed78b34a",
+      "bayt": 4618,
+      "icerik_turu": "image/x-icon"
+    },
+    {
+      "dosya": "03_og_image.png",
+      "tur": "og_image",
+      "kaynak": "https://www.enpara.com/images/default-source/kraken/general/eplogo.png?sfvrsn=828f4159_3",
+      "indirme_utc": "2026-12-02T11:11:41Z",
+      "sha256": "900aa08ffe01b5005b55c4af9f930721535f2de5cfb928415b917831c52473b1",
+      "bayt": 46166,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "04_wikidata_p154.svg",
+      "tur": "wikidata_p154",
+      "kaynak": "https://upload.wikimedia.org/wikipedia/commons/2/24/Enpara.com_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "indirme_utc": "2026-12-02T11:11:42Z",
+      "sha256": "80d97c55ecd4ee66a4fedd12025898f9ab15ab28cc1eb6ae4506f3e33975e233",
+      "bayt": 5356,
+      "icerik_turu": "image/svg+xml"
+    }
+  ],
+  "hatalar": [],
+  "ana_sayfa": "https://www.enpara.com/",
+  "elenen_adaylar": [],
+  "wikidata": [
+    {
+      "qid": "Q31189787",
+      "etiket": "Enpara",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Enpara.com_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "commons_dosya": "Enpara.com Logo.svg",
+      "lisans": "Public domain"
+    }
+  ]
+}

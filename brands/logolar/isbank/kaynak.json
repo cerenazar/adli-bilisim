@@ -1,0 +1,72 @@
+{
+  "marka": "isbank",
+  "alan": "isbank.com.tr",
+  "dosyalar": [
+    {
+      "dosya": "01_img_logo.png",
+      "tur": "img_logo",
+      "kaynak": "https://gorsel.isbank.com.tr/sttk/StaticFiles/Isbank/images/logo/isbankDlogo.png",
+      "indirme_utc": "2026-12-02T11:05:48Z",
+      "sha256": "860ab08000e402ae3b8b556e2d5afa5252da1fa1d3d2ad7c2b85d20f865256ac",
+      "bayt": 4091,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "02_img_logo.png",
+      "tur": "img_logo",
+      "kaynak": "https://gorsel.isbank.com.tr/sttk/StaticFiles/Isbank/images/logo/isbank_logo_M.png",
+      "indirme_utc": "2026-12-02T11:05:48Z",
+      "sha256": "99b4b6ce5c2223d632e5df116bcf33739d1d4174b301196762675291cfeb2cab",
+      "bayt": 1358,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "03_apple_touch_icon.jpg",
+      "tur": "apple_touch_icon",
+      "kaynak": "https://gorsel.isbank.com.tr/sttk/StaticFiles/Isbank/images/icons/isbank-apple-touch-icon-57x57.jpg",
+      "indirme_utc": "2026-12-02T11:05:49Z",
+      "sha256": "0bde0d54e48e75f78ad318a31dad54fc362b0b3d853f43dbc5edae2a09900d22",
+      "bayt": 1283,
+      "icerik_turu": "image/jpeg"
+    },
+    {
+      "dosya": "04_favicon.ico",
+      "tur": "favicon",
+      "kaynak": "https://www.isbank.com.tr/StaticFiles/Isbank/images/icons/favicon.ico",
+      "indirme_utc": "2026-12-02T11:05:50Z",
+      "sha256": "591b430a4140f80ffd37c0b0051dc2a6d29fa476142c116fe7007559d3b7a060",
+      "bayt": 894,
+      "icerik_turu": "image/x-icon"
+    },
+    {
+      "dosya": "05_og_image.jpg",
+      "tur": "og_image",
+      "kaynak": "https://www.isbank.com.tr/StaticFiles/Isbank/images/icons/isbank-og-image.jpg",
+      "indirme_utc": "2026-12-02T11:05:51Z",
+      "sha256": "0fa95c857dd0486d11e68ec30cd3f4a537ce69d2b2ceba376887a5c93954bada",
+      "bayt": 7425,
+      "icerik_turu": "image/jpeg"
+    },
+    {
+      "dosya": "06_wikidata_p154.svg",
+      "tur": "wikidata_p154",
+      "kaynak": "https://upload.wikimedia.org/wikipedia/commons/2/24/T%C3%BCrkiye_%C4%B0%C5%9F_Bankas%C4%B1_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "indirme_utc": "2026-12-02T11:05:52Z",
+      "sha256": "6cd653d9de3b29a808db2bc85f1fa9cd3502ff028ce4abe842a4882c59b5d22e",
+      "bayt": 9302,
+      "icerik_turu": "image/svg+xml"
+    }
+  ],
+  "hatalar": [],
+  "ana_sayfa": "https://www.isbank.com.tr/",
+  "elenen_adaylar": [],
+  "wikidata": [
+    {
+      "qid": "Q909613",
+      "etiket": "Türkiye İş Bankası",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/T%C3%BCrkiye_%C4%B0%C5%9F_Bankas%C4%B1_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "commons_dosya": "Türkiye İş Bankası logo.svg",
+      "lisans": "Public domain"
+    }
+  ]
+}

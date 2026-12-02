@@ -1,0 +1,27 @@
+{
+  "marka": "gib",
+  "alan": "gib.gov.tr",
+  "dosyalar": [
+    {
+      "dosya": "01_wikidata_p154.svg",
+      "tur": "wikidata_p154",
+      "kaynak": "https://upload.wikimedia.org/wikipedia/commons/5/50/Gelir_%C4%B0daresi_Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "indirme_utc": "2026-12-02T11:10:41Z",
+      "sha256": "c85d8a3464f3e722856263ff2ab80d8e0611317db1cae072e12df5143c2b03c2",
+      "bayt": 6213,
+      "icerik_turu": "image/svg+xml"
+    }
+  ],
+  "hatalar": [],
+  "ana_sayfa": "https://gib.gov.tr/",
+  "elenen_adaylar": [],
+  "wikidata": [
+    {
+      "qid": "Q6029385",
+      "etiket": "Gelir İdaresi Başkanlığı",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Gelir_%C4%B0daresi_Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "commons_dosya": "Gelir İdaresi Başkanlığı logo.svg",
+      "lisans": "Public domain"
+    }
+  ]
+}

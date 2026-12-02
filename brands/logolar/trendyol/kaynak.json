@@ -1,0 +1,72 @@
+{
+  "marka": "trendyol",
+  "alan": "trendyol.com",
+  "dosyalar": [
+    {
+      "dosya": "01_favicon.ico",
+      "tur": "favicon",
+      "kaynak": "https://www.trendyol.com/s/favicon.ico",
+      "indirme_utc": "2026-12-02T11:09:20Z",
+      "sha256": "0c3debcc8578acddfb512513e2081a3c86434241adb08b000950cca5e6b58cdc",
+      "bayt": 1150,
+      "icerik_turu": "image/x-icon"
+    },
+    {
+      "dosya": "02_apple_touch_icon.png",
+      "tur": "apple_touch_icon",
+      "kaynak": "https://cdn.dsmcdn.com/sfweb/images/apple-icon-120.png",
+      "indirme_utc": "2026-12-02T11:09:21Z",
+      "sha256": "0f7deeb32e48a2d9eea61575e6f57fbba2d033d03cdb9862706441fa587ccd84",
+      "bayt": 5329,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "03_apple_touch_icon.png",
+      "tur": "apple_touch_icon",
+      "kaynak": "https://cdn.dsmcdn.com/sfweb/images/apple-icon-152.png",
+      "indirme_utc": "2026-12-02T11:09:21Z",
+      "sha256": "089023140b6eb227990434e311bf4c5449ebe5616e781699064d449bd6c8dbd7",
+      "bayt": 7356,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "04_apple_touch_icon.png",
+      "tur": "apple_touch_icon",
+      "kaynak": "https://cdn.dsmcdn.com/sfweb/images/apple-icon-167.png",
+      "indirme_utc": "2026-12-02T11:09:22Z",
+      "sha256": "96244981093b5530ac6136770babd4782e3a037f73b7c522119a32e426f052d1",
+      "bayt": 6596,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "05_apple_touch_icon.png",
+      "tur": "apple_touch_icon",
+      "kaynak": "https://cdn.dsmcdn.com/sfweb/images/apple-icon-180.png",
+      "indirme_utc": "2026-12-02T11:09:23Z",
+      "sha256": "8e24512ed024bde446cb82f6a8c7bafc2b2b291eda94a65ef89fd13b986d166e",
+      "bayt": 7389,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "06_wikidata_p154.svg",
+      "tur": "wikidata_p154",
+      "kaynak": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Trendyol_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "indirme_utc": "2026-12-02T11:09:23Z",
+      "sha256": "aa0560dfc100e74b8ed4bd4d872483388540b4f37fd83511e551b278f787d1d5",
+      "bayt": 2194,
+      "icerik_turu": "image/svg+xml"
+    }
+  ],
+  "hatalar": [],
+  "ana_sayfa": "https://www.trendyol.com/",
+  "elenen_adaylar": [],
+  "wikidata": [
+    {
+      "qid": "Q20473304",
+      "etiket": "Trendyol",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Trendyol_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "commons_dosya": "Trendyol logo.svg",
+      "lisans": "Public domain"
+    }
+  ]
+}

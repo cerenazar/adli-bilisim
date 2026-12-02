@@ -1,0 +1,748 @@
+{
+  "kontrol_utc": "2026-12-02T12:39:00Z",
+  "sonuclar": [
+    {
+      "alan_adi": "turkiye.gov.tr",
+      "ip": [
+        "94.55.118.33"
+      ],
+      "http_durum": 200,
+      "son_url": "https://turkiye.gov.tr/",
+      "baslik": "e-Devlet Kapısı Devletin Kısayolu | www.türkiye.gov.tr",
+      "marka": "edevlet",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "ptt.gov.tr",
+      "ip": [
+        "185.220.152.26"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.ptt.gov.tr/",
+      "baslik": "T.C. Posta ve Telgraf Teşkilatı",
+      "marka": "ptt",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "pttavm.com",
+      "ip": [
+        "104.18.2.184",
+        "104.18.3.184"
+      ],
+      "http_durum": 403,
+      "son_url": "https://www.pttavm.com/",
+      "baslik": "Just a moment...",
+      "marka": "ptt",
+      "baslikta_marka_var": false
+    },
+    {
+      "alan_adi": "hgs.ptt.gov.tr",
+      "ip": [
+        "185.220.152.26"
+      ],
+      "http_durum": 200,
+      "son_url": "https://hgs.ptt.gov.tr/",
+      "baslik": "HGS Müşteri Hizmetleri Resmi İnternet Sitesi",
+      "marka": "hgs",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "kgm.gov.tr",
+      "ip": [
+        "212.175.108.10"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Root/default.aspx",
+      "baslik": "Karayolları Genel Müdürlüğü - Ana Sayfa",
+      "marka": "kgm",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "sgk.gov.tr",
+      "ip": [
+        "195.245.227.125"
+      ],
+      "http_durum": 200,
+      "son_url": "https://sgk.gov.tr/",
+      "baslik": "Sosyal Güvenlik Kurumu",
+      "marka": "sgk",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "ziraatbank.com.tr",
+      "ip": [
+        "194.24.224.10"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.ziraatbank.com.tr/tr",
+      "baslik": "Ziraat Bankası",
+      "marka": "ziraat",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "garantibbva.com.tr",
+      "ip": [
+        "217.68.217.60"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.garantibbva.com.tr/",
+      "baslik": "Kendim İçin | Garanti BBVA",
+      "marka": "garanti",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "garanti.com.tr",
+      "ip": [
+        "217.68.217.20"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.garantibbva.com.tr/",
+      "baslik": "Kendim İçin | Garanti BBVA",
+      "marka": "garanti",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "garantibbvaticarikartlar.com",
+      "ip": [
+        "217.68.215.58"
+      ],
+      "http_durum": 200,
+      "son_url": "https://garantibbvaticarikartlar.com/",
+      "baslik": "Ticari Kartlar ile Ödeme Kolaylığı | Garanti BBVA Ticari Kartlar",
+      "marka": "garanti",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "garantiticarikartlar.com",
+      "ip": [
+        "217.68.215.58"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.garantibbvaticarikartlar.com/",
+      "baslik": "Ticari Kartlar ile Ödeme Kolaylığı | Garanti BBVA Ticari Kartlar",
+      "marka": "garanti",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "isbank.com.tr",
+      "ip": [
+        "213.161.144.97"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.isbank.com.tr/",
+      "baslik": "Benim Bankam | Türkiye İş Bankası",
+      "marka": "isbank",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "akbank.com",
+      "ip": [
+        "217.169.195.90"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.akbank.com/",
+      "baslik": "Mobilin Bankası Akbank | Bireysel Bankacılık, Kredi ve Kartlar",
+      "marka": "akbank",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "axess.com.tr",
+      "ip": [
+        "217.169.195.187"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.axess.com.tr/",
+      "baslik": "Axess",
+      "marka": "akbank",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "yapikredi.com.tr",
+      "ip": [
+        "193.254.228.224"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.yapikredi.com.tr/",
+      "baslik": "Yapı Kredi | Sınırsız Bankacılık ve Finans Hizmetleri",
+      "marka": "yapikredi",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "vakifbank.com.tr",
+      "ip": [
+        "195.142.202.197"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.vakifbank.com.tr/tr",
+      "baslik": "VakıfBank Daima seninle | VakıfBank",
+      "marka": "vakifbank",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "halkbank.com.tr",
+      "ip": [
+        "91.209.205.150"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.halkbank.com.tr/",
+      "baslik": "Türkiye Halk Bankası A.Ş.",
+      "marka": "halkbank",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "halkbank.com",
+      "ip": [
+        "193.108.213.150"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.halkbank.com.tr/",
+      "baslik": "Türkiye Halk Bankası A.Ş.",
+      "marka": "halkbank",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "paraf.com.tr",
+      "ip": [
+        "193.108.213.71"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.paraf.com.tr/",
+      "baslik": "Ana Sayfa",
+      "marka": "halkbank",
+      "baslikta_marka_var": false
+    },
+    {
+      "alan_adi": "parafcard.com.tr",
+      "ip": [
+        "193.108.213.184"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.paraf.com.tr/",
+      "baslik": "Ana Sayfa",
+      "marka": "halkbank",
+      "baslikta_marka_var": false
+    },
+    {
+      "alan_adi": "teb.com.tr",
+      "ip": [
+        "213.148.65.207"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.teb.com.tr/",
+      "baslik": "Türk Ekonomi Bankası",
+      "marka": "teb",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "cepteteb.com.tr",
+      "ip": [
+        "213.148.65.241"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.cepteteb.com.tr/",
+      "baslik": "Siz Neredeyseniz CEPTETEB Orada | CEPTETEB",
+      "marka": "teb",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "yurticikargo.com",
+      "ip": [
+        "85.111.64.89"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.yurticikargo.com/",
+      "baslik": null,
+      "marka": "yurtici",
+      "baslikta_marka_var": false
+    },
+    {
+      "alan_adi": "araskargo.com.tr",
+      "ip": [
+        "51.103.46.56"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.araskargo.com.tr/",
+      "baslik": "Aras Kargo | Önem Taşır!",
+      "marka": "aras",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "mngkargo.com.tr",
+      "ip": [
+        "159.60.157.223"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.dhlecommerce.com.tr/",
+      "baslik": "DHL eCommerce",
+      "marka": "mng",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "dhlecommerce.com.tr",
+      "ip": [
+        "159.60.157.223"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.dhlecommerce.com.tr/",
+      "baslik": "DHL eCommerce",
+      "marka": "mng",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "turkcell.com.tr",
+      "ip": [
+        "176.235.24.51"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.turkcell.com.tr/",
+      "baslik": null,
+      "marka": "turkcell",
+      "baslikta_marka_var": false
+    },
+    {
+      "alan_adi": "turktelekom.com.tr",
+      "ip": [
+        "212.175.73.3",
+        "85.111.49.176"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.turktelekom.com.tr/",
+      "baslik": "Türk Telekom – Değerli Hissettirir",
+      "marka": "turktelekom",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "vodafone.com.tr",
+      "ip": [
+        "217.31.254.230"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.vodafone.com.tr/",
+      "baslik": "Birlikte Mümkün | Vodafone Türkiye",
+      "marka": "vodafone",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "toki.gov.tr",
+      "ip": [
+        "176.236.10.155"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.toki.gov.tr/",
+      "baslik": "TOKİ | Toplu Konut İdaresi Başkanlığı",
+      "not": "kök başarısız (404), www. ile denendi",
+      "marka": "toki",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "pazarama.com",
+      "ip": [
+        "104.18.20.199",
+        "104.18.21.199"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.pazarama.com/",
+      "baslik": "Pazarama.com - Online Alışveriş Sitesi",
+      "marka": "pazarama",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "mhrs.gov.tr",
+      "ip": [
+        "212.175.171.12"
+      ],
+      "http_durum": 200,
+      "son_url": "https://mhrs.gov.tr/",
+      "baslik": "Merkezi Hekim Randevu Sistemi (MHRS)",
+      "marka": "mhrs",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "saglik.gov.tr",
+      "ip": [
+        "212.175.172.172"
+      ],
+      "http_durum": 200,
+      "son_url": "https://saglik.gov.tr/",
+      "baslik": "T.C. Sağlık Bakanlığı",
+      "marka": "mhrs",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "trendyol.com",
+      "ip": [
+        "104.16.150.136",
+        "104.16.151.136"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.trendyol.com/",
+      "baslik": "Türkiye’nin Online Alışveriş Sitesi Trendyol",
+      "marka": "trendyol",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "hepsiburada.com",
+      "ip": [
+        "85.111.45.200"
+      ],
+      "http_durum": 403,
+      "son_url": "https://www.hepsiburada.com/",
+      "baslik": "Hepsiburada | Güvenlik",
+      "marka": "hepsiburada",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "a101.com.tr",
+      "ip": [
+        "104.18.0.70",
+        "104.18.1.70"
+      ],
+      "http_durum": 403,
+      "son_url": "https://a101.com.tr/",
+      "baslik": "Just a moment...",
+      "marka": "a101",
+      "baslikta_marka_var": false
+    },
+    {
+      "alan_adi": "sahibinden.com",
+      "ip": [
+        "85.153.138.111"
+      ],
+      "http_durum": 403,
+      "son_url": "https://www.sahibinden.com/cs/checkLoading?returnUrl=https%3A%2F%2Fwww.sahibinden.com",
+      "baslik": "Just a moment...",
+      "marka": "sahibinden",
+      "baslikta_marka_var": false
+    },
+    {
+      "alan_adi": "tkgm.gov.tr",
+      "ip": [
+        "212.175.137.41"
+      ],
+      "http_durum": 200,
+      "son_url": "https://tkgm.gov.tr/",
+      "baslik": "Anasayfa | Tapu ve Kadastro Genel Müdürlüğü (TKGM) | TKGM",
+      "marka": "tkgm",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "tarimkredi.org.tr",
+      "ip": [
+        "212.175.190.31"
+      ],
+      "http_durum": 200,
+      "son_url": "https://tarimkredi.org.tr/",
+      "baslik": "Tarım Kredi",
+      "marka": "tarimkredi",
+      "baslikta_marka_var": false
+    },
+    {
+      "alan_adi": "yesilirmakedas.com",
+      "ip": [
+        "213.74.192.190"
+      ],
+      "http_durum": 200,
+      "son_url": "https://yesilirmakedas.com/",
+      "baslik": "YEDAŞ | Ana Sayfa",
+      "marka": "yesilirmak",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "netflix.com",
+      "ip": [
+        "207.45.72.1",
+        "207.45.73.1"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.netflix.com/tr/",
+      "baslik": "Netflix Türkiye - TV Programlarını Çevrimiçi İzleyin, Filmleri Çevrimiçi İzleyin",
+      "marka": "netflix",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "spotify.com",
+      "ip": [
+        "35.186.224.24"
+      ],
+      "http_durum": 200,
+      "son_url": "https://open.spotify.com/intl-tr/",
+      "baslik": "Spotify – Web Player",
+      "marka": "spotify",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "snapchat.com",
+      "ip": [
+        "34.149.46.130"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.snapchat.com:443/",
+      "baslik": "Snapchat - Say It In A Snap",
+      "marka": "snapchat",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "whatsapp.com",
+      "ip": [
+        "185.60.218.53"
+      ],
+      "http_durum": 400,
+      "son_url": "https://www.whatsapp.com/",
+      "baslik": "Error",
+      "marka": "whatsapp",
+      "baslikta_marka_var": false
+    },
+    {
+      "alan_adi": "enabiz.gov.tr",
+      "ip": [
+        "212.175.172.9"
+      ],
+      "http_durum": 200,
+      "son_url": "https://enabiz.gov.tr/Account/Login?_st=1",
+      "baslik": "e-Nabız",
+      "marka": "enabiz",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "gib.gov.tr",
+      "ip": [
+        "212.133.164.183",
+        "212.133.164.6"
+      ],
+      "http_durum": 200,
+      "son_url": "https://gib.gov.tr/",
+      "baslik": "Gelir İdaresi Başkanlığı",
+      "marka": "gib",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "uyap.gov.tr",
+      "ip": [
+        "212.175.130.123"
+      ],
+      "http_durum": 200,
+      "son_url": "https://uyap.gov.tr/",
+      "baslik": "UYAP Bilişim Sistemi",
+      "marka": "uyap",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "afad.gov.tr",
+      "ip": [
+        "2.58.140.36"
+      ],
+      "http_durum": 200,
+      "son_url": "https://afad.gov.tr/",
+      "baslik": "T.C. İçişleri Bakanlığı Afet ve Acil Durum Yönetimi Başkanlığı",
+      "marka": "afad",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "egm.gov.tr",
+      "ip": [
+        "2.58.141.248"
+      ],
+      "http_durum": 200,
+      "son_url": "https://egm.gov.tr/",
+      "baslik": "T.C. İçişleri Bakanlığı Emniyet Genel Müdürlüğü",
+      "marka": "egm",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "denizbank.com",
+      "ip": [
+        "195.85.255.162"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.denizbank.com/",
+      "baslik": "DenizBank",
+      "marka": "denizbank",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "qnb.com.tr",
+      "ip": [
+        "62.108.66.36"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.qnb.com.tr/",
+      "baslik": "QNB Bankacılık ve Finans Hizmetleri",
+      "marka": "qnb",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "qnbcard.com.tr",
+      "ip": [
+        "62.108.66.42"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.qnbcard.com.tr/",
+      "baslik": "QNB Kredi Kartı | Avantajlı Kredi Kartları için Hemen Başvurun!",
+      "marka": "qnb",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "finansbank.com.tr",
+      "ip": [
+        "62.108.66.36"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.qnb.com.tr/",
+      "baslik": "QNB Bankacılık ve Finans Hizmetleri",
+      "marka": "qnb",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "cardfinans.com.tr",
+      "ip": [
+        "62.108.66.42"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.qnbcard.com.tr/",
+      "baslik": "QNB Kredi Kartı | Avantajlı Kredi Kartları için Hemen Başvurun!",
+      "marka": "qnb",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "enpara.com",
+      "ip": [
+        "62.108.91.30"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.enpara.com/",
+      "baslik": "Bankanın güzeli | Enpara",
+      "marka": "enpara",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "binance.com",
+      "ip": [
+        "13.196.130.125",
+        "57.180.161.254",
+        "57.182.189.81"
+      ],
+      "http_durum": 202,
+      "son_url": "https://www.binance.com/",
+      "baslik": null,
+      "marka": "binance",
+      "baslikta_marka_var": false
+    },
+    {
+      "alan_adi": "binance.tr",
+      "ip": [
+        "3.169.107.25",
+        "3.169.107.51",
+        "3.169.107.63",
+        "3.169.107.89"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.binance.tr/",
+      "baslik": "Kripto Para Borsası | Bitcoin Borsası - Binance TR",
+      "marka": "binance",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "paribu.com",
+      "ip": [
+        "104.18.4.98",
+        "104.18.5.98"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.paribu.com/",
+      "baslik": "Paribu: Kripto Para, DeFi, Hisse & Getiri | Yarının Dünyası",
+      "marka": "paribu",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "turkishairlines.com",
+      "ip": [
+        "195.175.183.98",
+        "195.175.183.99"
+      ],
+      "hata": "TimeoutError: The read operation timed out",
+      "marka": "thy",
+      "baslikta_marka_var": false
+    },
+    {
+      "alan_adi": "suratkargo.com.tr",
+      "ip": [
+        "104.18.24.222",
+        "104.18.25.222"
+      ],
+      "http_durum": 200,
+      "son_url": "https://suratkargo.com.tr/",
+      "baslik": "Anasayfa",
+      "marka": "surat",
+      "baslikta_marka_var": false
+    },
+    {
+      "alan_adi": "hepsijet.com",
+      "ip": [
+        "92.45.19.71"
+      ],
+      "http_durum": 403,
+      "son_url": "https://www.hepsijet.com/",
+      "baslik": "Hepsiburada | Güvenlik",
+      "marka": "hepsijet",
+      "baslikta_marka_var": false
+    },
+    {
+      "alan_adi": "n11.com",
+      "ip": [
+        "34.49.226.209"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.n11.com:443/",
+      "baslik": "n11 - Aradığın Her Şey n11'de Seni Bekliyor!",
+      "marka": "n11",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "amazon.com.tr",
+      "ip": [
+        "3.253.179.206",
+        "3.254.238.56",
+        "3.254.239.182"
+      ],
+      "http_durum": 202,
+      "son_url": "https://www.amazon.com.tr/",
+      "baslik": null,
+      "marka": "amazon",
+      "baslikta_marka_var": false
+    },
+    {
+      "alan_adi": "bim.com.tr",
+      "ip": [
+        "104.18.14.91",
+        "104.18.15.91"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.bim.com.tr/",
+      "baslik": "Anasayfa - Bim A.Ş",
+      "marka": "bim",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "migros.com.tr",
+      "ip": [
+        "99.83.255.107"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.migros.com.tr:443/",
+      "baslik": "Migros Sanal Market | Online Market Alışverişi",
+      "marka": "migros",
+      "baslikta_marka_var": true
+    },
+    {
+      "alan_adi": "instagram.com",
+      "ip": [
+        "185.60.218.174"
+      ],
+      "http_durum": 200,
+      "son_url": "https://www.instagram.com/",
+      "baslik": "Instagram",
+      "marka": "instagram",
+      "baslikta_marka_var": true
+    }
+  ]
+}

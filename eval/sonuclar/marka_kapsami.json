@@ -1,0 +1,608 @@
+{
+  "kurum": 51,
+  "sgb_alan_adi": 654,
+  "sgb_markali": 91,
+  "canli_sayfa": 130,
+  "sayfa_markali": 36,
+  "gercek_veride_gorulen_kurum": 32,
+  "herhangi_kaynakta_gorulen_kurum": 49,
+  "hicbir_kaynakta_gorulmeyen": [
+    "kgm",
+    "toki"
+  ],
+  "tablo": [
+    {
+      "marka": "trendyol",
+      "ad": "Trendyol",
+      "sgb_alan": 5,
+      "sayfa": 2,
+      "oltanom": 157,
+      "imc25": 1,
+      "gercek_kaynak_sayisi": 3,
+      "herhangi_kaynak": 4
+    },
+    {
+      "marka": "teb",
+      "ad": "Türk Ekonomi Bankası",
+      "sgb_alan": 26,
+      "sayfa": 0,
+      "oltanom": 0,
+      "imc25": 1,
+      "gercek_kaynak_sayisi": 2,
+      "herhangi_kaynak": 2
+    },
+    {
+      "marka": "ptt",
+      "ad": "PTT",
+      "sgb_alan": 11,
+      "sayfa": 4,
+      "oltanom": 149,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 2,
+      "herhangi_kaynak": 3
+    },
+    {
+      "marka": "sahibinden",
+      "ad": "sahibinden.com",
+      "sgb_alan": 12,
+      "sayfa": 1,
+      "oltanom": 90,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 2,
+      "herhangi_kaynak": 3
+    },
+    {
+      "marka": "mhrs",
+      "ad": "MHRS / Sağlık Bakanlığı",
+      "sgb_alan": 6,
+      "sayfa": 5,
+      "oltanom": 80,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 2,
+      "herhangi_kaynak": 3
+    },
+    {
+      "marka": "a101",
+      "ad": "A101",
+      "sgb_alan": 7,
+      "sayfa": 3,
+      "oltanom": 50,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 2,
+      "herhangi_kaynak": 3
+    },
+    {
+      "marka": "denizbank",
+      "ad": "DenizBank",
+      "sgb_alan": 1,
+      "sayfa": 0,
+      "oltanom": 148,
+      "imc25": 9,
+      "gercek_kaynak_sayisi": 2,
+      "herhangi_kaynak": 3
+    },
+    {
+      "marka": "halkbank",
+      "ad": "Halkbank",
+      "sgb_alan": 0,
+      "sayfa": 1,
+      "oltanom": 155,
+      "imc25": 7,
+      "gercek_kaynak_sayisi": 2,
+      "herhangi_kaynak": 3
+    },
+    {
+      "marka": "instagram",
+      "ad": "Instagram",
+      "sgb_alan": 4,
+      "sayfa": 3,
+      "oltanom": 128,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 2,
+      "herhangi_kaynak": 3
+    },
+    {
+      "marka": "pazarama",
+      "ad": "Pazarama",
+      "sgb_alan": 4,
+      "sayfa": 1,
+      "oltanom": 0,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 2,
+      "herhangi_kaynak": 2
+    },
+    {
+      "marka": "isbank",
+      "ad": "Türkiye İş Bankası",
+      "sgb_alan": 0,
+      "sayfa": 3,
+      "oltanom": 164,
+      "imc25": 1,
+      "gercek_kaynak_sayisi": 2,
+      "herhangi_kaynak": 3
+    },
+    {
+      "marka": "netflix",
+      "ad": "Netflix",
+      "sgb_alan": 2,
+      "sayfa": 2,
+      "oltanom": 150,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 2,
+      "herhangi_kaynak": 3
+    },
+    {
+      "marka": "tarimkredi",
+      "ad": "Tarım Kredi Kooperatifleri",
+      "sgb_alan": 1,
+      "sayfa": 3,
+      "oltanom": 0,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 2,
+      "herhangi_kaynak": 2
+    },
+    {
+      "marka": "vakifbank",
+      "ad": "VakıfBank",
+      "sgb_alan": 1,
+      "sayfa": 0,
+      "oltanom": 141,
+      "imc25": 2,
+      "gercek_kaynak_sayisi": 2,
+      "herhangi_kaynak": 3
+    },
+    {
+      "marka": "snapchat",
+      "ad": "Snapchat",
+      "sgb_alan": 1,
+      "sayfa": 1,
+      "oltanom": 0,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 2,
+      "herhangi_kaynak": 2
+    },
+    {
+      "marka": "spotify",
+      "ad": "Spotify",
+      "sgb_alan": 1,
+      "sayfa": 1,
+      "oltanom": 0,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 2,
+      "herhangi_kaynak": 2
+    },
+    {
+      "marka": "yesilirmak",
+      "ad": "Yeşilırmak Elektrik (Çalık Enerji)",
+      "sgb_alan": 1,
+      "sayfa": 1,
+      "oltanom": 0,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 2,
+      "herhangi_kaynak": 2
+    },
+    {
+      "marka": "binance",
+      "ad": "Binance",
+      "sgb_alan": 0,
+      "sayfa": 0,
+      "oltanom": 0,
+      "imc25": 20,
+      "gercek_kaynak_sayisi": 1,
+      "herhangi_kaynak": 1
+    },
+    {
+      "marka": "garanti",
+      "ad": "Garanti BBVA",
+      "sgb_alan": 4,
+      "sayfa": 0,
+      "oltanom": 153,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 1,
+      "herhangi_kaynak": 2
+    },
+    {
+      "marka": "tkgm",
+      "ad": "Tapu ve Kadastro Genel Müdürlüğü",
+      "sgb_alan": 0,
+      "sayfa": 3,
+      "oltanom": 0,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 1,
+      "herhangi_kaynak": 1
+    },
+    {
+      "marka": "vodafone",
+      "ad": "Vodafone Türkiye",
+      "sgb_alan": 0,
+      "sayfa": 0,
+      "oltanom": 208,
+      "imc25": 3,
+      "gercek_kaynak_sayisi": 1,
+      "herhangi_kaynak": 2
+    },
+    {
+      "marka": "akbank",
+      "ad": "Akbank",
+      "sgb_alan": 0,
+      "sayfa": 0,
+      "oltanom": 153,
+      "imc25": 1,
+      "gercek_kaynak_sayisi": 1,
+      "herhangi_kaynak": 2
+    },
+    {
+      "marka": "edevlet",
+      "ad": "e-Devlet Kapısı",
+      "sgb_alan": 0,
+      "sayfa": 0,
+      "oltanom": 297,
+      "imc25": 1,
+      "gercek_kaynak_sayisi": 1,
+      "herhangi_kaynak": 2
+    },
+    {
+      "marka": "enabiz",
+      "ad": "e-Nabız (Sağlık Bakanlığı)",
+      "sgb_alan": 1,
+      "sayfa": 0,
+      "oltanom": 104,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 1,
+      "herhangi_kaynak": 2
+    },
+    {
+      "marka": "hepsiburada",
+      "ad": "Hepsiburada",
+      "sgb_alan": 1,
+      "sayfa": 0,
+      "oltanom": 150,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 1,
+      "herhangi_kaynak": 2
+    },
+    {
+      "marka": "hgs",
+      "ad": "HGS (Hızlı Geçiş Sistemi)",
+      "sgb_alan": 0,
+      "sayfa": 0,
+      "oltanom": 90,
+      "imc25": 1,
+      "gercek_kaynak_sayisi": 1,
+      "herhangi_kaynak": 2
+    },
+    {
+      "marka": "paribu",
+      "ad": "Paribu",
+      "sgb_alan": 0,
+      "sayfa": 0,
+      "oltanom": 0,
+      "imc25": 1,
+      "gercek_kaynak_sayisi": 1,
+      "herhangi_kaynak": 1
+    },
+    {
+      "marka": "qnb",
+      "ad": "QNB Türkiye",
+      "sgb_alan": 1,
+      "sayfa": 0,
+      "oltanom": 155,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 1,
+      "herhangi_kaynak": 2
+    },
+    {
+      "marka": "turkcell",
+      "ad": "Turkcell",
+      "sgb_alan": 1,
+      "sayfa": 0,
+      "oltanom": 195,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 1,
+      "herhangi_kaynak": 2
+    },
+    {
+      "marka": "whatsapp",
+      "ad": "WhatsApp",
+      "sgb_alan": 0,
+      "sayfa": 1,
+      "oltanom": 139,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 1,
+      "herhangi_kaynak": 2
+    },
+    {
+      "marka": "yapikredi",
+      "ad": "Yapı Kredi",
+      "sgb_alan": 0,
+      "sayfa": 0,
+      "oltanom": 166,
+      "imc25": 1,
+      "gercek_kaynak_sayisi": 1,
+      "herhangi_kaynak": 2
+    },
+    {
+      "marka": "yurtici",
+      "ad": "Yurtiçi Kargo",
+      "sgb_alan": 0,
+      "sayfa": 1,
+      "oltanom": 171,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 1,
+      "herhangi_kaynak": 2
+    },
+    {
+      "marka": "afad",
+      "ad": "AFAD",
+      "sgb_alan": 0,
+      "sayfa": 0,
+      "oltanom": 90,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 0,
+      "herhangi_kaynak": 1
+    },
+    {
+      "marka": "amazon",
+      "ad": "Amazon Türkiye",
+      "sgb_alan": 0,
+      "sayfa": 0,
+      "oltanom": 153,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 0,
+      "herhangi_kaynak": 1
+    },
+    {
+      "marka": "aras",
+      "ad": "Aras Kargo",
+      "sgb_alan": 0,
+      "sayfa": 0,
+      "oltanom": 157,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 0,
+      "herhangi_kaynak": 1
+    },
+    {
+      "marka": "bim",
+      "ad": "BİM",
+      "sgb_alan": 0,
+      "sayfa": 0,
+      "oltanom": 51,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 0,
+      "herhangi_kaynak": 1
+    },
+    {
+      "marka": "egm",
+      "ad": "Emniyet Genel Müdürlüğü",
+      "sgb_alan": 0,
+      "sayfa": 0,
+      "oltanom": 90,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 0,
+      "herhangi_kaynak": 1
+    },
+    {
+      "marka": "enpara",
+      "ad": "Enpara.com",
+      "sgb_alan": 0,
+      "sayfa": 0,
+      "oltanom": 159,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 0,
+      "herhangi_kaynak": 1
+    },
+    {
+      "marka": "gib",
+      "ad": "Gelir İdaresi Başkanlığı",
+      "sgb_alan": 0,
+      "sayfa": 0,
+      "oltanom": 200,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 0,
+      "herhangi_kaynak": 1
+    },
+    {
+      "marka": "hepsijet",
+      "ad": "HepsiJET",
+      "sgb_alan": 0,
+      "sayfa": 0,
+      "oltanom": 153,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 0,
+      "herhangi_kaynak": 1
+    },
+    {
+      "marka": "kgm",
+      "ad": "Karayolları Genel Müdürlüğü",
+      "sgb_alan": 0,
+      "sayfa": 0,
+      "oltanom": 0,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 0,
+      "herhangi_kaynak": 0
+    },
+    {
+      "marka": "migros",
+      "ad": "Migros",
+      "sgb_alan": 0,
+      "sayfa": 0,
+      "oltanom": 48,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 0,
+      "herhangi_kaynak": 1
+    },
+    {
+      "marka": "mng",
+      "ad": "MNG Kargo / DHL eCommerce",
+      "sgb_alan": 0,
+      "sayfa": 0,
+      "oltanom": 196,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 0,
+      "herhangi_kaynak": 1
+    },
+    {
+      "marka": "n11",
+      "ad": "n11",
+      "sgb_alan": 0,
+      "sayfa": 0,
+      "oltanom": 160,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 0,
+      "herhangi_kaynak": 1
+    },
+    {
+      "marka": "sgk",
+      "ad": "Sosyal Güvenlik Kurumu",
+      "sgb_alan": 0,
+      "sayfa": 0,
+      "oltanom": 165,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 0,
+      "herhangi_kaynak": 1
+    },
+    {
+      "marka": "surat",
+      "ad": "Sürat Kargo",
+      "sgb_alan": 0,
+      "sayfa": 0,
+      "oltanom": 173,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 0,
+      "herhangi_kaynak": 1
+    },
+    {
+      "marka": "thy",
+      "ad": "Türk Hava Yolları",
+      "sgb_alan": 0,
+      "sayfa": 0,
+      "oltanom": 200,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 0,
+      "herhangi_kaynak": 1
+    },
+    {
+      "marka": "toki",
+      "ad": "TOKİ",
+      "sgb_alan": 0,
+      "sayfa": 0,
+      "oltanom": 0,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 0,
+      "herhangi_kaynak": 0
+    },
+    {
+      "marka": "turktelekom",
+      "ad": "Türk Telekom",
+      "sgb_alan": 0,
+      "sayfa": 0,
+      "oltanom": 210,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 0,
+      "herhangi_kaynak": 1
+    },
+    {
+      "marka": "uyap",
+      "ad": "UYAP (Adalet Bakanlığı)",
+      "sgb_alan": 0,
+      "sayfa": 0,
+      "oltanom": 90,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 0,
+      "herhangi_kaynak": 1
+    },
+    {
+      "marka": "ziraat",
+      "ad": "Ziraat Bankası",
+      "sgb_alan": 0,
+      "sayfa": 0,
+      "oltanom": 180,
+      "imc25": 0,
+      "gercek_kaynak_sayisi": 0,
+      "herhangi_kaynak": 1
+    }
+  ],
+  "tabanda_olmayan": {
+    "sayfa_taslak_etiketleri": [
+      [
+        "koc_rent",
+        3
+      ],
+      [
+        "file_market",
+        2
+      ],
+      [
+        "hsbc",
+        1
+      ],
+      [
+        "ahlatci_yatirim",
+        1
+      ],
+      [
+        "tuvturk",
+        1
+      ]
+    ],
+    "imc25_named_entity": [
+      [
+        "milli yol partisi",
+        2
+      ],
+      [
+        "ukrainian army",
+        2
+      ],
+      [
+        "mediamarkt,ykm",
+        1
+      ],
+      [
+        "boyner büyük mağazacılık as",
+        1
+      ],
+      [
+        "usdtusa.com",
+        1
+      ],
+      [
+        "udstusa.com",
+        1
+      ],
+      [
+        "www.dizisinemacast.com",
+        1
+      ],
+      [
+        "twitter",
+        1
+      ],
+      [
+        "lost property office",
+        1
+      ],
+      [
+        "a lost and found bureau",
+        1
+      ],
+      [
+        "oxfam",
+        1
+      ],
+      [
+        "xt",
+        1
+      ],
+      [
+        "okx",
+        1
+      ],
+      [
+        "superonline",
+        1
+      ]
+    ],
+    "oltanom_claimed_sender": []
+  }
+}

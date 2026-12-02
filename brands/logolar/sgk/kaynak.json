@@ -1,0 +1,94 @@
+{
+  "marka": "sgk",
+  "alan": "sgk.gov.tr",
+  "dosyalar": [
+    {
+      "dosya": "01_img_logo.png",
+      "tur": "img_logo",
+      "kaynak": "https://sgk.gov.tr/cdn/v3/img/ataturk-logo.png",
+      "indirme_utc": "2026-12-02T11:05:01Z",
+      "sha256": "48531422d65044ec06a1d3fb52fd4e76fdc5388a57b091125ed38b922547d6fc",
+      "bayt": 24735,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "02_img_logo.svg",
+      "tur": "img_logo",
+      "kaynak": "https://sgk.gov.tr/cdn/v3/img/sgk-logo.svg",
+      "indirme_utc": "2026-12-02T11:05:02Z",
+      "sha256": "031b63434384569c24bbc85a87ff9f3910f1f0f8ec94f33ccb55a52e4bc3c9e3",
+      "bayt": 15617,
+      "icerik_turu": "image/svg+xml"
+    },
+    {
+      "dosya": "03_img_logo.png",
+      "tur": "img_logo",
+      "kaynak": "https://sgk.gov.tr/cdn/v3/img/sgk-white-logo.png",
+      "indirme_utc": "2026-12-02T11:05:03Z",
+      "sha256": "ed69e27983478a3ea35013753a3d6f382cc66d0aca11df426b4ee7190946c14b",
+      "bayt": 76915,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "04_img_logo.svg",
+      "tur": "img_logo",
+      "kaynak": "https://sgk.gov.tr/cdn/v3/img/sgk-white-logo.svg",
+      "indirme_utc": "2026-12-02T11:05:04Z",
+      "sha256": "e74a6c49c7b850623bb8e2cb27f4bb9ea884dcdfb3a62185802586c1daea5c02",
+      "bayt": 25647,
+      "icerik_turu": "image/svg+xml"
+    },
+    {
+      "dosya": "05_img_logo.svg",
+      "tur": "img_logo",
+      "kaynak": "https://sgk.gov.tr/cdn/v3/img/web-site-logo-alo170.svg",
+      "indirme_utc": "2026-12-02T11:05:05Z",
+      "sha256": "f1ac3235d551bca3dd8a55c7a5ad5adaeb8e5be547048654f64ee44610f569bb",
+      "bayt": 10872,
+      "icerik_turu": "image/svg+xml"
+    },
+    {
+      "dosya": "06_img_logo.svg",
+      "tur": "img_logo",
+      "kaynak": "https://sgk.gov.tr/cdn/v3/img/web-site-logo-kidep.svg",
+      "indirme_utc": "2026-12-02T11:05:05Z",
+      "sha256": "6610381ff6e029c31998b567ad9e07ee9a1766269dee2f57a66feed20d7e6bfd",
+      "bayt": 35862,
+      "icerik_turu": "image/svg+xml"
+    },
+    {
+      "dosya": "07_wikidata_p154.svg",
+      "tur": "wikidata_p154",
+      "kaynak": "https://upload.wikimedia.org/wikipedia/commons/0/00/T.C._Sosyal_G%C3%BCvenlik_Kurumu_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "indirme_utc": "2026-12-02T11:05:06Z",
+      "sha256": "8e657c1a84c1b83f8a07ffa1a73de27031ef8f5c9434f6d09694bd53a1e22792",
+      "bayt": 16179,
+      "icerik_turu": "image/svg+xml"
+    }
+  ],
+  "hatalar": [],
+  "ana_sayfa": "https://sgk.gov.tr/",
+  "elenen_adaylar": [
+    {
+      "adres": "https://sgk.gov.tr/cdn/v3/img/csgb-beyaz-logo.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://sgk.gov.tr/cdn/v3/img/nextlogo-beyazrevize.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://sgk.gov.tr/cdn/v3/img/nextlogo-beyazrevize.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    }
+  ],
+  "wikidata": [
+    {
+      "qid": "Q6077658",
+      "etiket": "Türkiye Cumhuriyeti Sosyal Güvenlik Kurumu",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/T.C._Sosyal_G%C3%BCvenlik_Kurumu_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "commons_dosya": "T.C. Sosyal Güvenlik Kurumu logo.svg",
+      "lisans": "Public domain"
+    }
+  ]
+}

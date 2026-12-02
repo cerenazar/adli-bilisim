@@ -1,0 +1,79 @@
+{
+  "marka": "kgm",
+  "alan": "kgm.gov.tr",
+  "dosyalar": [
+    {
+      "dosya": "01_img_logo.png",
+      "tur": "img_logo",
+      "kaynak": "https://www.kgm.gov.tr/SiteAssets/images/kgm_logo.png",
+      "indirme_utc": "2026-12-02T11:04:54Z",
+      "sha256": "76011ee35a46f2b8bcec6d3e8ed9b3cf9777da4fa54c9de97cafe0161773cf47",
+      "bayt": 13733,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "02_favicon.png",
+      "tur": "favicon",
+      "kaynak": "https://www.kgm.gov.tr/SiteAssets/images/favicon.png",
+      "indirme_utc": "2026-12-02T11:04:54Z",
+      "sha256": "0cf503859c37182be4a7b831e928cd6efaae173befea10574275656e1646f36e",
+      "bayt": 17169,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "03_apple_touch_icon.png",
+      "tur": "apple_touch_icon",
+      "kaynak": "https://www.kgm.gov.tr/SiteAssets/images/apple-touch-icon.png",
+      "indirme_utc": "2026-12-02T11:04:55Z",
+      "sha256": "96bae5a8ceb3587be9f044483fecda2c2d22ef7e514f0dffe0f0db48c4a6e924",
+      "bayt": 16727,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "04_apple_touch_icon.png",
+      "tur": "apple_touch_icon",
+      "kaynak": "https://www.kgm.gov.tr/SiteAssets/images/apple-touch-icon-72x72.png",
+      "indirme_utc": "2026-12-02T11:04:56Z",
+      "sha256": "2f2e148375025abdb6ccea579d300f3bda5ee1944474fb20997e74d91f26b34f",
+      "bayt": 20244,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "05_apple_touch_icon.png",
+      "tur": "apple_touch_icon",
+      "kaynak": "https://www.kgm.gov.tr/SiteAssets/images/apple-touch-icon-114x114.png",
+      "indirme_utc": "2026-12-02T11:04:57Z",
+      "sha256": "862caf531606f0a5e0ec6eb1d8b666c482f0d2fde01e4801b8b472105ae6167a",
+      "bayt": 23597,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "06_apple_touch_icon.png",
+      "tur": "apple_touch_icon",
+      "kaynak": "https://www.kgm.gov.tr/SiteAssets/images/apple-touch-icon-144x144.png",
+      "indirme_utc": "2026-12-02T11:04:57Z",
+      "sha256": "26bb5c16d3e655fb6fa7473a495f11e07c5f687859eeb0136e384a77de173b6d",
+      "bayt": 26181,
+      "icerik_turu": "image/png"
+    }
+  ],
+  "hatalar": [
+    "https://kgm.gov.tr/: TimeoutError: The read operation timed out"
+  ],
+  "ana_sayfa": "https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Root/default.aspx",
+  "elenen_adaylar": [
+    {
+      "adres": "https://www.kgm.gov.tr/SiteAssets/images/uab_logo_yeni_0602.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.kgm.gov.tr/Lists/DisBaglantilar/Attachments/10/mgm-logo.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.kgm.gov.tr/Lists/DisBaglantilar/Attachments/34/egm_trafikbaskanligi_logo.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    }
+  ],
+  "wikidata": []
+}

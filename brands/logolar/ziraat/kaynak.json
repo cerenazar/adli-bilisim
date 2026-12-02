@@ -1,0 +1,84 @@
+{
+  "marka": "ziraat",
+  "alan": "ziraatbank.com.tr",
+  "dosyalar": [
+    {
+      "dosya": "01_img_logo.gif",
+      "tur": "img_logo",
+      "kaynak": "https://www.ziraatbank.com.tr/SiteAssets/images/logo.gif",
+      "indirme_utc": "2026-12-02T11:05:12Z",
+      "sha256": "6e80a78a4c0b8b30c3bea898bd0ae0f9fb55f90ccee53364baf7ea0eae6ac6f6",
+      "bayt": 2202502,
+      "icerik_turu": "image/gif"
+    },
+    {
+      "dosya": "02_img_logo.gif",
+      "tur": "img_logo",
+      "kaynak": "https://www.ziraatbank.com.tr/SiteAssets/images/logo.gif?v6",
+      "indirme_utc": "2026-12-02T11:05:15Z",
+      "sha256": "6e80a78a4c0b8b30c3bea898bd0ae0f9fb55f90ccee53364baf7ea0eae6ac6f6",
+      "bayt": 2202502,
+      "icerik_turu": "image/gif"
+    },
+    {
+      "dosya": "03_favicon.ico",
+      "tur": "favicon",
+      "kaynak": "https://www.ziraatbank.com.tr/SiteAssets/images/favicon.ico",
+      "indirme_utc": "2026-12-02T11:05:25Z",
+      "sha256": "5ce3d318c9fe70d7168012f428488d53833adb649406b01318d80f9a5c0b62f8",
+      "bayt": 10806,
+      "icerik_turu": "image/x-icon"
+    },
+    {
+      "dosya": "04_og_image.jpg",
+      "tur": "og_image",
+      "kaynak": "https://www.ziraatbank.com.tr/SiteAssets/images/fb-logo.jpg",
+      "indirme_utc": "2026-12-02T11:05:26Z",
+      "sha256": "3f1941fceaea15c0a294c92a7ef0f02d0453d0220ec38a0b2fd19d9850db2d8d",
+      "bayt": 14143,
+      "icerik_turu": "image/jpeg"
+    },
+    {
+      "dosya": "05_wikidata_p154.svg",
+      "tur": "wikidata_p154",
+      "kaynak": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Ziraat_Bankas%C4%B1_2025_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "indirme_utc": "2026-12-02T11:05:26Z",
+      "sha256": "fdbaf9e4becea91884ae6856f68261760f1661b1965fbe3172b11f83b7fb557c",
+      "bayt": 27733,
+      "icerik_turu": "image/svg+xml"
+    }
+  ],
+  "hatalar": [],
+  "ana_sayfa": "https://www.ziraatbank.com.tr/tr",
+  "elenen_adaylar": [
+    {
+      "adres": "https://www.ziraatbank.com.tr/SiteAssets/images/ziraat-ticaret-yolu.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.ziraatbank.com.tr/SiteAssets/images/bankkart-logo.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.ziraatbank.com.tr/SiteAssets/images/super-sube-logosu.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.ziraatbank.com.tr/SiteAssets/images/z-donusum-logo-header.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.ziraatbank.com.tr/SiteAssets/images/bankkart-logo.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    }
+  ],
+  "wikidata": [
+    {
+      "qid": "Q696003",
+      "etiket": "Türkiye Cumhuriyeti Ziraat Bankası",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Ziraat_Bankas%C4%B1_2025_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "commons_dosya": "Ziraat Bankası 2025 Logo.svg",
+      "lisans": "Public domain"
+    }
+  ]
+}

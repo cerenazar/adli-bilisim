@@ -1,0 +1,138 @@
+{
+  "marka": "migros",
+  "alan": "migros.com.tr",
+  "dosyalar": [
+    {
+      "dosya": "01_img_logo.svg",
+      "tur": "img_logo",
+      "kaynak": "https://assets.migrosone.com/sanalmarket-pweb-app/assets/logos/mobile-app/app-store.svg",
+      "indirme_utc": "2026-12-02T11:13:25Z",
+      "sha256": "6376eddb3b4194d0cb1b033ee03cb64a42020ac21d894ed8908e234c45735011",
+      "bayt": 6892,
+      "icerik_turu": "image/svg+xml"
+    },
+    {
+      "dosya": "02_img_logo.svg",
+      "tur": "img_logo",
+      "kaynak": "https://assets.migrosone.com/sanalmarket-pweb-app/assets/logos/mobile-app/google-play.svg",
+      "indirme_utc": "2026-12-02T11:13:26Z",
+      "sha256": "c35ab52edbf42ab8b4ba9f9a835463a3f6386d6597ee013994803db032172eb4",
+      "bayt": 22175,
+      "icerik_turu": "image/svg+xml"
+    },
+    {
+      "dosya": "03_img_logo.svg",
+      "tur": "img_logo",
+      "kaynak": "https://assets.migrosone.com/sanalmarket-pweb-app/assets/logos/mobile-app/app-gallery.svg",
+      "indirme_utc": "2026-12-02T11:13:27Z",
+      "sha256": "6778b8e095de1cc140e693f56e83ca106fbc6f2b98bf9602ccdf102c2e869660",
+      "bayt": 8187,
+      "icerik_turu": "image/svg+xml"
+    },
+    {
+      "dosya": "04_img_logo.webp",
+      "tur": "img_logo",
+      "kaynak": "https://assets.migrosone.com/sanalmarket-pweb-app/assets/logos/migros/migros-tv-logo.webp",
+      "indirme_utc": "2026-12-02T11:13:27Z",
+      "sha256": "3d882d59c138290fe5f9b9e4226e96f27ca05fdcd443009a7dee4d691f9eb1ef",
+      "bayt": 1292,
+      "icerik_turu": "image/webp"
+    },
+    {
+      "dosya": "05_img_logo.svg",
+      "tur": "img_logo",
+      "kaynak": "https://assets.migrosone.com/sanalmarket-pweb-app/assets/logos/migros/migros.svg",
+      "indirme_utc": "2026-12-02T11:13:28Z",
+      "sha256": "52b16500ca1681507993f290aea28c1c86468524a442873c5269388919b112f6",
+      "bayt": 2780,
+      "icerik_turu": "image/svg+xml"
+    },
+    {
+      "dosya": "06_favicon.ico",
+      "tur": "favicon",
+      "kaynak": "https://www.migros.com.tr:443/favicon.ico",
+      "indirme_utc": "2026-12-02T11:13:29Z",
+      "sha256": "47f4f096cfbcf630c8e4d0cdc19a6919e0c89f07777daef6e1d2d264518a2566",
+      "bayt": 903,
+      "icerik_turu": "image/x-icon"
+    },
+    {
+      "dosya": "07_wikidata_p154.svg",
+      "tur": "wikidata_p154",
+      "kaynak": "https://upload.wikimedia.org/wikipedia/commons/0/07/MiGROS_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "indirme_utc": "2026-12-02T11:13:30Z",
+      "sha256": "d59841930e81cafbb6c41a92d9c57c62af3935b0efb7ef42bd2f288253920cce",
+      "bayt": 4004,
+      "icerik_turu": "image/svg+xml"
+    }
+  ],
+  "hatalar": [],
+  "ana_sayfa": "https://www.migros.com.tr:443/",
+  "elenen_adaylar": [
+    {
+      "adres": "https://www.migros.com.tr:443/assets/home-page/money-logo.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://assets.migrosone.com/sanalmarket-pweb-app/assets/logos/social/instagram.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://assets.migrosone.com/sanalmarket-pweb-app/assets/logos/social/facebook.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://assets.migrosone.com/sanalmarket-pweb-app/assets/logos/social/x.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://assets.migrosone.com/sanalmarket-pweb-app/assets/logos/social/youtube.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://assets.migrosone.com/sanalmarket-pweb-app/assets/logos/social/linkedin.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://assets.migrosone.com/sanalmarket-pweb-app/assets/logos/money/money-logo_small.webp",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://assets.migrosone.com/sanalmarket-pweb-app/assets/logos/saglikli-yasam/saglikli-yasam.webp",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://assets.migrosone.com/sanalmarket-pweb-app/assets/logos/migros/kadin-akademisi.webp",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://assets.migrosone.com/sanalmarket-pweb-app/assets/logos/anadolu-grubu/anadolu-grubu-logo.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://assets.migrosone.com/sanalmarket-pweb-app/assets/logos/blindlook/blindlook-logo.webp",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://assets.migrosone.com/sanalmarket-pweb-app/assets/logos/gidani-koru/gidani-koru.jpg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://assets.migrosone.com/sanalmarket-pweb-app/assets/logos/guven-damgasi/guven-damgasi@3x.webp",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://assets.migrosone.com/sanalmarket-pweb-app/assets/logos/etbis/etbis.jpg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    }
+  ],
+  "wikidata": [
+    {
+      "qid": "Q1754510",
+      "etiket": "Migros Ticaret",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/MiGROS_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "commons_dosya": "MiGROS Logo.svg",
+      "lisans": "Public domain"
+    }
+  ]
+}

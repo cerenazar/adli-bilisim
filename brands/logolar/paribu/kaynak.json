@@ -1,0 +1,117 @@
+{
+  "marka": "paribu",
+  "alan": "paribu.com",
+  "dosyalar": [
+    {
+      "dosya": "01_favicon.ico",
+      "tur": "favicon",
+      "kaynak": "https://www.paribu.com/favicon.ico",
+      "indirme_utc": "2026-12-02T11:11:52Z",
+      "sha256": "6001aa76f08c53f8fa4df65541c21c9d979173dead8a8de3dc9148d2028c368a",
+      "bayt": 15086,
+      "icerik_turu": "image/x-icon"
+    },
+    {
+      "dosya": "02_og_image.png",
+      "tur": "og_image",
+      "kaynak": "https://cdn.paribu.com/image/paribu-og-2026.png",
+      "indirme_utc": "2026-12-02T11:11:53Z",
+      "sha256": "4dd40222d25e351ca69c47374359b72bd96197d1c5d3a0a241183599e2b36e9f",
+      "bayt": 5185,
+      "icerik_turu": "image/png"
+    }
+  ],
+  "hatalar": [],
+  "ana_sayfa": "https://www.paribu.com/",
+  "elenen_adaylar": [
+    {
+      "adres": "https://www.paribu.com/assets/images/home/logo-gal@3x.webp?v=7b25a07269",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.paribu.com/assets/images/home/logo-fet@3x.webp?v=2cff0c4313",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.paribu.com/assets/images/home/logo-sahara@3x.webp?v=f7f24502d2",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.paribu.com/assets/images/home/logo-gal@3x.webp?v=7b25a07269",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.paribu.com/assets/images/home/logo-fb@3x.webp?v=f692e250b6",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://terminal-assets.paribu.one/sources/a676ec67-72fa-4edf-b632-1fb89e9ff548-2648f6c0db802b76b035228af6e0819b.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://terminal-assets.paribu.one/sources/9108deab-0c29-4a95-83a9-16cf6b9e4453.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://terminal-assets.paribu.one/sources/a676ec67-72fa-4edf-b632-1fb89e9ff548-2648f6c0db802b76b035228af6e0819b.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://terminal-assets.paribu.one/sources/9c338980-bae1-4212-8694-895760fdc035.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://terminal-assets.paribu.one/sources/b4690591-f994-4ff4-9ade-30a3a4da4846.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://terminal-assets.paribu.one/sources/a676ec67-72fa-4edf-b632-1fb89e9ff548-2648f6c0db802b76b035228af6e0819b.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://terminal-assets.paribu.one/sources/9108deab-0c29-4a95-83a9-16cf6b9e4453.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://terminal-assets.paribu.one/sources/a676ec67-72fa-4edf-b632-1fb89e9ff548-2648f6c0db802b76b035228af6e0819b.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://terminal-assets.paribu.one/sources/9c338980-bae1-4212-8694-895760fdc035.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://terminal-assets.paribu.one/sources/b4690591-f994-4ff4-9ade-30a3a4da4846.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://terminal-assets.paribu.one/sources/b4690591-f994-4ff4-9ade-30a3a4da4846.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://terminal-assets.paribu.one/sources/a676ec67-72fa-4edf-b632-1fb89e9ff548-2648f6c0db802b76b035228af6e0819b.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://terminal-assets.paribu.one/sources/9108deab-0c29-4a95-83a9-16cf6b9e4453.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://terminal-assets.paribu.one/sources/a676ec67-72fa-4edf-b632-1fb89e9ff548-2648f6c0db802b76b035228af6e0819b.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://terminal-assets.paribu.one/sources/9c338980-bae1-4212-8694-895760fdc035.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://terminal-assets.paribu.one/sources/b4690591-f994-4ff4-9ade-30a3a4da4846.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://terminal-assets.paribu.one/sources/b4690591-f994-4ff4-9ade-30a3a4da4846.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    }
+  ],
+  "wikidata": []
+}

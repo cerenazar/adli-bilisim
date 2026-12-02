@@ -1,0 +1,28 @@
+{
+  "marka": "hepsiburada",
+  "alan": "hepsiburada.com",
+  "dosyalar": [
+    {
+      "dosya": "01_wikidata_p154.svg",
+      "tur": "wikidata_p154",
+      "kaynak": "https://upload.wikimedia.org/wikipedia/commons/2/20/Hepsiburada_logo_official.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "indirme_utc": "2026-12-02T11:09:30Z",
+      "sha256": "babb81ce18a9dfb56c54f7797cae8e224e39580cc84e902db732f948e97ba935",
+      "bayt": 6496,
+      "icerik_turu": "image/svg+xml"
+    }
+  ],
+  "hatalar": [
+    "https://hepsiburada.com/: HTTP 403",
+    "https://www.hepsiburada.com/: HTTP 403"
+  ],
+  "wikidata": [
+    {
+      "qid": "Q6042123",
+      "etiket": "hepsiburada.com",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Hepsiburada_logo_official.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "commons_dosya": "Hepsiburada logo official.svg",
+      "lisans": "Public domain"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "marka": "mng",
+  "alan": "mngkargo.com.tr",
+  "dosyalar": [
+    {
+      "dosya": "01_img_logo.svg",
+      "tur": "img_logo",
+      "kaynak": "https://www.dhlecommerce.com.tr/assets/sprite/dhl_logo_red.svg",
+      "indirme_utc": "2026-12-02T11:06:50Z",
+      "sha256": "e0962759a18bd2fe35bc9ce1f896c2f0056bd49d23111fc5e89d7709a5a289fd",
+      "bayt": 5189,
+      "icerik_turu": "image/svg+xml"
+    },
+    {
+      "dosya": "02_favicon.ico",
+      "tur": "favicon",
+      "kaynak": "https://www.dhlecommerce.com.tr/favicon.ico",
+      "indirme_utc": "2026-12-02T11:06:51Z",
+      "sha256": "c071b7d5f554e8c6bf5322448fed6c10e07824b26f8214e520aefc9f15eeb79d",
+      "bayt": 673,
+      "icerik_turu": "image/x-icon"
+    }
+  ],
+  "hatalar": [],
+  "ana_sayfa": "https://www.dhlecommerce.com.tr/",
+  "elenen_adaylar": [],
+  "wikidata": []
+}

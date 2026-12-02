@@ -1,0 +1,67 @@
+{
+  "marka": "yapikredi",
+  "alan": "yapikredi.com.tr",
+  "dosyalar": [
+    {
+      "dosya": "01_img_logo.svg",
+      "tur": "img_logo",
+      "kaynak": "https://assets.yapikredi.com.tr/WebSite/_assets/img/Yapikredi_logo.svg?v6",
+      "indirme_utc": "2026-12-02T11:06:08Z",
+      "sha256": "2210b6e02f973fe3ca025793ddb4a343592f2a8600ab0ed368e4c28f7e85f14d",
+      "bayt": 4782,
+      "icerik_turu": "image/svg+xml"
+    },
+    {
+      "dosya": "02_img_logo.png",
+      "tur": "img_logo",
+      "kaynak": "https://www.yapikredi.com.tr/_assets/img/transparent.png",
+      "indirme_utc": "2026-12-02T11:06:09Z",
+      "sha256": "3eb10792d1f0c7e07e7248273540f1952d9a5a2996f4b5df70ab026cd9f05517",
+      "bayt": 95,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "03_apple_touch_icon.png",
+      "tur": "apple_touch_icon",
+      "kaynak": "https://assets.yapikredi.com.tr/WebSite/_assets/img/apple-touch-icon.png?v=3",
+      "indirme_utc": "2026-12-02T11:06:09Z",
+      "sha256": "246060e47df0dbd7c9d1a5c598f76002f22263d4e000301cf452d5c0e39a5370",
+      "bayt": 6441,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "04_favicon.png",
+      "tur": "favicon",
+      "kaynak": "https://www.yapikredi.com.tr/favicon.png",
+      "indirme_utc": "2026-12-02T11:06:10Z",
+      "sha256": "b953103ead480c3609b7d236af0cb782c2d9538bafa702a3e336c8f18ec67785",
+      "bayt": 6794,
+      "icerik_turu": "image/png"
+    }
+  ],
+  "hatalar": [],
+  "ana_sayfa": "https://www.yapikredi.com.tr/",
+  "elenen_adaylar": [
+    {
+      "adres": "https://www.yapikredi.com.tr/_assets_responsive/img/ykb_download_logo.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://assets.yapikredi.com.tr/WebSite/_assets_responsive/img/blog-logo.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://assets.yapikredi.com.tr/WebSite/_assets_responsive/img/frwrd-logo.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://assets.yapikredi.com.tr/WebSite/_assets_responsive/img/blog-logo.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://assets.yapikredi.com.tr/WebSite/_assets_responsive/img/frwrd-logo.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    }
+  ],
+  "wikidata": []
+}

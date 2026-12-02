@@ -1,0 +1,46 @@
+{
+  "marka": "tarimkredi",
+  "alan": "tarimkredi.org.tr",
+  "dosyalar": [
+    {
+      "dosya": "01_img_logo.png",
+      "tur": "img_logo",
+      "kaynak": "https://tarimkredi.org.tr/assets/front/images/logo.png?v=1",
+      "indirme_utc": "2026-12-02T11:09:48Z",
+      "sha256": "87ff8cc6f0278873ae36ffe9bc0674a16b9ada488909c2457c12bcd72abe3f6d",
+      "bayt": 11667,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "02_img_logo.png",
+      "tur": "img_logo",
+      "kaynak": "https://tarimkredi.org.tr/assets/front/images/footer-logo.png",
+      "indirme_utc": "2026-12-02T11:09:49Z",
+      "sha256": "c5d19744ccbb00170e20cce35857961b072b79ea598684e6ef0cc2ea4852d0f1",
+      "bayt": 20659,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "03_favicon.png",
+      "tur": "favicon",
+      "kaynak": "https://tarimkredi.org.tr/assets/front/images/merkez-symbol.png",
+      "indirme_utc": "2026-12-02T11:09:50Z",
+      "sha256": "9e2114524d5dfd5316adfd2481e89b891634669afe228e7c54582e89ec151b12",
+      "bayt": 25782,
+      "icerik_turu": "image/png"
+    }
+  ],
+  "hatalar": [],
+  "ana_sayfa": "https://tarimkredi.org.tr/",
+  "elenen_adaylar": [
+    {
+      "adres": "https://tarimkredi.org.tr/assets/front/images/merkez.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://tarimkredi.org.tr/assets/front/images/holding.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    }
+  ],
+  "wikidata": []
+}

@@ -1,0 +1,36 @@
+{
+  "marka": "bim",
+  "alan": "bim.com.tr",
+  "dosyalar": [
+    {
+      "dosya": "01_img_logo.png",
+      "tur": "img_logo",
+      "kaynak": "https://cdn2.bim.com.tr/templates/images/bim-logo-single.png",
+      "indirme_utc": "2026-12-02T11:13:20Z",
+      "sha256": "741082d8570b6db4989e48e9fc7edd6957ac9370410bfdd389160348c16a2827",
+      "bayt": 47799,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "03_favicon.ico",
+      "tur": "favicon",
+      "kaynak": "https://cdn1.bim.com.tr/uploads/logo.ico",
+      "indirme_utc": "2026-12-02T11:13:21Z",
+      "sha256": "e97044212b29ccc7d800b50c3ffadcbba094d9fce3106354dbe6e64eb623ac04",
+      "bayt": 10358,
+      "icerik_turu": "image/x-icon"
+    }
+  ],
+  "hatalar": [
+    "wikidata: HTTPError: HTTP Error 429: Too Many Requests",
+    "https://cdn2.bim.com.tr/templates/images/favicon.png: HTTP 404 image/png"
+  ],
+  "ana_sayfa": "https://www.bim.com.tr/",
+  "elenen_adaylar": [
+    {
+      "adres": "https://cdn2.bim.com.tr/templates/images/header-logo_w-3x.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    }
+  ],
+  "wikidata": []
+}

@@ -1,0 +1,86 @@
+{
+  "marka": "halkbank",
+  "alan": "halkbank.com.tr",
+  "dosyalar": [
+    {
+      "dosya": "01_img_logo.svg",
+      "tur": "img_logo",
+      "kaynak": "https://www.halkbank.com.tr/content/dam/corporate-website/tr/logo/logo-halkbank-navy.svg",
+      "indirme_utc": "2026-12-02T11:06:21Z",
+      "sha256": "6487c1e3106e5cb32f043ca42c2bb50fb33f5dd0cf1458f4058a0700153c2ed1",
+      "bayt": 19912,
+      "icerik_turu": "image/svg+xml"
+    },
+    {
+      "dosya": "02_img_logo.svg",
+      "tur": "img_logo",
+      "kaynak": "https://www.halkbank.com.tr/content/dam/corporate-website/tr/logo/logo-halkbank-white.svg",
+      "indirme_utc": "2026-12-02T11:06:22Z",
+      "sha256": "98f7490583026bb5fc22ded04e81303ccd40d9bbabc2b7046befb7132a1e3f41",
+      "bayt": 19910,
+      "icerik_turu": "image/svg+xml"
+    },
+    {
+      "dosya": "03_favicon.png",
+      "tur": "favicon",
+      "kaynak": "https://www.halkbank.com.tr/etc.clientlibs/corporate-website/clientlibs/clientlib-site/resources/images/48x48.png",
+      "indirme_utc": "2026-12-02T11:06:22Z",
+      "sha256": "e476cfdb76358f945de9342080eb4c0a487acb42ec467b8b5473c8d251a6abd9",
+      "bayt": 936,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "04_apple_touch_icon.png",
+      "tur": "apple_touch_icon",
+      "kaynak": "https://www.halkbank.com.tr/etc.clientlibs/corporate-website/clientlibs/clientlib-site/resources/images/touch-icons/halkbank-v1.png",
+      "indirme_utc": "2026-12-02T11:06:23Z",
+      "sha256": "d2c5ac0248b49528844edd97fa90ad65b491a8487f8b06d7f1659486533f88cc",
+      "bayt": 1004,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "05_apple_touch_icon.png",
+      "tur": "apple_touch_icon",
+      "kaynak": "https://www.halkbank.com.tr/etc.clientlibs/corporate-website/clientlibs/clientlib-site/resources/images/touch-icons/halkbank-57x57.png",
+      "indirme_utc": "2026-12-02T11:06:24Z",
+      "sha256": "d2c5ac0248b49528844edd97fa90ad65b491a8487f8b06d7f1659486533f88cc",
+      "bayt": 1004,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "06_apple_touch_icon.png",
+      "tur": "apple_touch_icon",
+      "kaynak": "https://www.halkbank.com.tr/etc.clientlibs/corporate-website/clientlibs/clientlib-site/resources/images/touch-icons/halkbank-72x72.png",
+      "indirme_utc": "2026-12-02T11:06:25Z",
+      "sha256": "9354f29a6be2c03649b2c603819b28c43344c61544d32e82076b0752cb324022",
+      "bayt": 1068,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "07_wikidata_p154.svg",
+      "tur": "wikidata_p154",
+      "kaynak": "https://upload.wikimedia.org/wikipedia/commons/3/39/Halkbank_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "indirme_utc": "2026-12-02T11:06:25Z",
+      "sha256": "44cd5927d3f66cf10affda8e57ae0aca2a309e3cafd651aed56f8c2ba9659599",
+      "bayt": 8911,
+      "icerik_turu": "image/svg+xml"
+    }
+  ],
+  "hatalar": [],
+  "ana_sayfa": "https://www.halkbank.com.tr/",
+  "elenen_adaylar": [
+    {
+      "adres": "https://www.halkbank.com.tr/content/dam/corporate-website/tr/gorseller/menu-gorselleri/elogo.webp",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    }
+  ],
+  "wikidata": [
+    {
+      "qid": "Q5642504",
+      "etiket": "Türkiye Halk Bankası",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Halkbank_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "commons_dosya": "Halkbank logo.svg",
+      "lisans": "Public domain"
+    }
+  ]
+}

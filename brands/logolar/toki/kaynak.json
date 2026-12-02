@@ -1,0 +1,35 @@
+{
+  "marka": "toki",
+  "alan": "toki.gov.tr",
+  "dosyalar": [
+    {
+      "dosya": "01_favicon.png",
+      "tur": "favicon",
+      "kaynak": "https://www.toki.gov.tr/ContentV3/images/favicon.png",
+      "indirme_utc": "2026-12-02T11:08:55Z",
+      "sha256": "ab0f791561fb84b1ce2b876bb35d6e88ea5026cba091c564f695fb4b7927522d",
+      "bayt": 6005,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "02_og_image.jpg",
+      "tur": "og_image",
+      "kaynak": "https://www.toki.gov.tr/content/images/toki-og-image.jpg",
+      "indirme_utc": "2026-12-02T11:08:56Z",
+      "sha256": "75b6b38060d162c028cea3e6767f05f6ef610b8fd02cba72ecaa45847d5342ac",
+      "bayt": 428845,
+      "icerik_turu": "image/jpeg"
+    }
+  ],
+  "hatalar": [
+    "https://toki.gov.tr/: HTTP 404"
+  ],
+  "ana_sayfa": "https://www.toki.gov.tr/",
+  "elenen_adaylar": [
+    {
+      "adres": "https://www.toki.gov.tr/ContentV3/images/cop31logo.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    }
+  ],
+  "wikidata": []
+}

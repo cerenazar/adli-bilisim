@@ -1,0 +1,28 @@
+{
+  "marka": "a101",
+  "alan": "a101.com.tr",
+  "dosyalar": [
+    {
+      "dosya": "01_wikidata_p154.svg",
+      "tur": "wikidata_p154",
+      "kaynak": "https://upload.wikimedia.org/wikipedia/commons/d/df/A101_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "indirme_utc": "2026-12-02T11:09:37Z",
+      "sha256": "cfaae700598bd0a566ca0a3b2de946a96025e5bf84e6f82078c2d9cfab90dd3c",
+      "bayt": 918,
+      "icerik_turu": "image/svg+xml"
+    }
+  ],
+  "hatalar": [
+    "https://a101.com.tr/: HTTP 403",
+    "https://www.a101.com.tr/: HTTP 403"
+  ],
+  "wikidata": [
+    {
+      "qid": "Q6034496",
+      "etiket": "A101",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/A101_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "commons_dosya": "A101 logo.svg",
+      "lisans": "Public domain"
+    }
+  ]
+}

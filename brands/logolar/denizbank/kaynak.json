@@ -1,0 +1,54 @@
+{
+  "marka": "denizbank",
+  "alan": "denizbank.com",
+  "dosyalar": [
+    {
+      "dosya": "01_img_logo.svg",
+      "tur": "img_logo",
+      "kaynak": "https://www.denizbank.com/_assets/img/DenizbankLOGO-en-v6.svg",
+      "indirme_utc": "2026-12-02T11:11:23Z",
+      "sha256": "05ed55f7efb1348a3cc929565b8419f07874507e030808e739439666e692f6d7",
+      "bayt": 3560,
+      "icerik_turu": "image/svg+xml"
+    },
+    {
+      "dosya": "02_img_logo.png",
+      "tur": "img_logo",
+      "kaynak": "https://www.denizbank.com/_assets/img/transparent.png",
+      "indirme_utc": "2026-12-02T11:11:24Z",
+      "sha256": "3eb10792d1f0c7e07e7248273540f1952d9a5a2996f4b5df70ab026cd9f05517",
+      "bayt": 95,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "03_og_image.png",
+      "tur": "og_image",
+      "kaynak": "https://www.denizbank.com/_assets/img/fb-logov2.png",
+      "indirme_utc": "2026-12-02T11:11:24Z",
+      "sha256": "ae3e33f264011cec6c055867a9e4e519e778b0a6f3cf64094e9a14f2d043f22d",
+      "bayt": 2492,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "04_wikidata_p154.svg",
+      "tur": "wikidata_p154",
+      "kaynak": "https://upload.wikimedia.org/wikipedia/commons/9/9d/DenizBank_logo_2026.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "indirme_utc": "2026-12-02T11:11:25Z",
+      "sha256": "05ed55f7efb1348a3cc929565b8419f07874507e030808e739439666e692f6d7",
+      "bayt": 3560,
+      "icerik_turu": "image/svg+xml"
+    }
+  ],
+  "hatalar": [],
+  "ana_sayfa": "https://www.denizbank.com/",
+  "elenen_adaylar": [],
+  "wikidata": [
+    {
+      "qid": "Q1115064",
+      "etiket": "Denizbank",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/DenizBank_logo_2026.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "commons_dosya": "DenizBank logo 2026.svg",
+      "lisans": "Public domain"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "marka": "aras",
+  "alan": "araskargo.com.tr",
+  "dosyalar": [
+    {
+      "dosya": "01_img_logo.svg",
+      "tur": "img_logo",
+      "kaynak": "https://www.araskargo.com.tr/aras-nav-logo.svg",
+      "indirme_utc": "2026-12-02T11:06:41Z",
+      "sha256": "46cfc19ce02d325672a04bedb1a7f317f7b8d2f31c57151eb5a8880fc136f7fc",
+      "bayt": 2903,
+      "icerik_turu": "image/svg+xml"
+    },
+    {
+      "dosya": "02_img_logo.png",
+      "tur": "img_logo",
+      "kaynak": "https://www.araskargo.com.tr/_next/image?url=https%3A%2F%2Fafd-ep-araskargo-web-prod-g3bybqf8gtcpgkf5.a01.azurefd.net%2Fmedia%2Fuploads%2FBusiness_Models_Sections_Esnaf_Kurye_Olun_872e11415f.png&w=3840&q=75",
+      "indirme_utc": "2026-12-02T11:06:42Z",
+      "sha256": "d820e0be0e0ccbb496d2bf36c535b1ade149f8d26f7956e53e905da0720fae19",
+      "bayt": 1773938,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "03_favicon.ico",
+      "tur": "favicon",
+      "kaynak": "https://www.araskargo.com.tr/icons/favicon.ico",
+      "indirme_utc": "2026-12-02T11:06:44Z",
+      "sha256": "54862c179e6dd457be50f5d3ca41026a9214c3c10b227ffdc2868a62917907fc",
+      "bayt": 67646,
+      "icerik_turu": "image/x-icon"
+    },
+    {
+      "dosya": "04_favicon.png",
+      "tur": "favicon",
+      "kaynak": "https://www.araskargo.com.tr/icons/favicon-16x16.png",
+      "indirme_utc": "2026-12-02T11:06:45Z",
+      "sha256": "8ab65a6a44ddf9147be5e46640dc28dfe8a48f5d46464c2e929a5c7a24641407",
+      "bayt": 478,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "05_favicon.png",
+      "tur": "favicon",
+      "kaynak": "https://www.araskargo.com.tr/icons/favicon-32x32.png",
+      "indirme_utc": "2026-12-02T11:06:46Z",
+      "sha256": "78838a63018fb0af8e2efd590ef063891b512238853061c23e1a544a8a4feb2e",
+      "bayt": 913,
+      "icerik_turu": "image/png"
+    }
+  ],
+  "hatalar": [],
+  "ana_sayfa": "https://www.araskargo.com.tr/",
+  "elenen_adaylar": [
+    {
+      "adres": "https://www.araskargo.com.tr/aras-logo.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://afd-ep-araskargo-web-prod-g3bybqf8gtcpgkf5.a01.azurefd.net/media/uploads/Partner_Logo_0600fdf288.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    }
+  ],
+  "wikidata": []
+}

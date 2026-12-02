@@ -1,0 +1,88 @@
+{
+  "marka": "afad",
+  "alan": "afad.gov.tr",
+  "dosyalar": [
+    {
+      "dosya": "01_img_logo.png",
+      "tur": "img_logo",
+      "kaynak": "https://afad.gov.tr/kurumlar/afad.gov.tr/IcSite/afad-logo/afad.png",
+      "indirme_utc": "2026-12-02T11:10:59Z",
+      "sha256": "47dd42de0318af67b0674d3a87912babf1aae6b308c1b07c06426f7b408fa829",
+      "bayt": 3847,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "02_img_logo.png",
+      "tur": "img_logo",
+      "kaynak": "https://afad.gov.tr/kurumlar/afad.gov.tr/Tasarim/afad_logo_footer.png?mode=resize&width=200",
+      "indirme_utc": "2026-12-02T11:11:00Z",
+      "sha256": "58576941f661009931decf9b2aeb1ed1bea615ea940dd8a84103993f35ca1a10",
+      "bayt": 2665,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "03_img_logo.png",
+      "tur": "img_logo",
+      "kaynak": "https://afad.gov.tr/kurumlar/afad.gov.tr/Tasarim/afad_logo_footer.png",
+      "indirme_utc": "2026-12-02T11:11:01Z",
+      "sha256": "7c18d77e930e79d43006a0f0cffc8134ec2534379dc2083387463a1dfe0100db",
+      "bayt": 3546,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "04_favicon.png",
+      "tur": "favicon",
+      "kaynak": "https://afad.gov.tr/kurumlar/afad.gov.tr/Tasarim/afad_fav.png",
+      "indirme_utc": "2026-12-02T11:11:02Z",
+      "sha256": "daab1054deeda0d94bf86d874c5a93dbb07b09a54e635009df2c471d095c0cfc",
+      "bayt": 2957,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "05_wikidata_p154.svg",
+      "tur": "wikidata_p154",
+      "kaynak": "https://upload.wikimedia.org/wikipedia/commons/e/e5/AFAD_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "indirme_utc": "2026-12-02T11:11:03Z",
+      "sha256": "8e6105596fbc10640610e468bec82e53da4dc34fca2a1abd6f2e45c0188443c1",
+      "bayt": 3614,
+      "icerik_turu": "image/svg+xml"
+    }
+  ],
+  "hatalar": [],
+  "ana_sayfa": "https://afad.gov.tr/",
+  "elenen_adaylar": [
+    {
+      "adres": "https://afad.gov.tr/kurumlar/egm.gov.tr/anasayfaTasarim/logo/Cimer.png?mode=resize&width=200",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://afad.gov.tr/kurumlar/egm.gov.tr/anasayfaTasarim/logo/sahil_guvenlik.png?mode=resize&width=200",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://afad.gov.tr/kurumlar/afad.gov.tr/Projelerimiz/goc_logo.png?mode=resize&width=200",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://afad.gov.tr/kurumlar/egm.gov.tr/anasayfaTasarim/logo/Cimer.png?mode=resize&width=200",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://afad.gov.tr/kurumlar/egm.gov.tr/anasayfaTasarim/logo/sahil_guvenlik.png?mode=resize&width=200",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://afad.gov.tr/kurumlar/afad.gov.tr/Projelerimiz/goc_logo.png?mode=resize&width=200",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    }
+  ],
+  "wikidata": [
+    {
+      "qid": "Q5281346",
+      "etiket": "Afet ve Acil Durum Yönetimi Başkanlığı",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/AFAD_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "commons_dosya": "AFAD logo.svg",
+      "lisans": "Public domain"
+    }
+  ]
+}

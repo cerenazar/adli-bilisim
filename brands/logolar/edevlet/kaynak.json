@@ -1,0 +1,99 @@
+{
+  "marka": "edevlet",
+  "alan": "turkiye.gov.tr",
+  "dosyalar": [
+    {
+      "dosya": "01_img_logo.png",
+      "tur": "img_logo",
+      "kaynak": "https://cdn.e-devlet.gov.tr/themes/izmir/images/home_page/mygovlogo.png",
+      "indirme_utc": "2026-12-02T11:04:13Z",
+      "sha256": "187798d31b9b18812ab77b34443709349cb5e8047da864603ce2520d107be3cc",
+      "bayt": 6074,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "02_favicon.png",
+      "tur": "favicon",
+      "kaynak": "https://cdn.e-devlet.gov.tr/themes/izmir/images/favicons/favicon-196x196.1.8.0.png",
+      "indirme_utc": "2026-12-02T11:04:14Z",
+      "sha256": "abf1c5408dbcbeac9b77c802968e361fe3f5c4deddd0db7059eeb480dabd3b64",
+      "bayt": 32337,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "03_og_image.jpg",
+      "tur": "og_image",
+      "kaynak": "https://cdn.e-devlet.gov.tr/themes/ankara/images/fb-share-v01.jpg",
+      "indirme_utc": "2026-12-02T11:04:15Z",
+      "sha256": "b7b572029275d3ad67610d18e51ab5f19dddb6a26396d12a6dd33826821e0a84",
+      "bayt": 60294,
+      "icerik_turu": "image/jpeg"
+    },
+    {
+      "dosya": "04_wikidata_p154.svg",
+      "tur": "wikidata_p154",
+      "kaynak": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Turkiye.gov.tr_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "indirme_utc": "2026-12-02T11:04:15Z",
+      "sha256": "9934eed789eebdc90724a159350f15c1c824357a5fed8c3369f570613b571435",
+      "bayt": 28179,
+      "icerik_turu": "image/svg+xml"
+    }
+  ],
+  "hatalar": [],
+  "ana_sayfa": "https://turkiye.gov.tr/",
+  "elenen_adaylar": [
+    {
+      "adres": "https://turkiye.gov.tr/ankara/images/logos/64px/konsept003",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://turkiye.gov.tr/ankara/images/logos/64px/konsept001",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://turkiye.gov.tr/ankara/images/logos/64px/konsept004",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://turkiye.gov.tr/ankara/images/logos/64px/hizmetikon001",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://turkiye.gov.tr/ankara/images/logos/64px/konsept002",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://turkiye.gov.tr/ankara/images/logos/64px/konsept005",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://turkiye.gov.tr/ankara/images/logos/64px/konsept006",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://cdn.e-devlet.gov.tr/themes/ankara/images/logos/64webp/konsept007.1.8.0.webp",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://cdn.e-devlet.gov.tr/themes/izmir/images/icons/twitter-logo-black.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://cdn.e-devlet.gov.tr/themes/izmir/images/icons/twitter-logo-white.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://cdn.e-devlet.gov.tr/themes/izmir/images/footer/SGB-logo.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    }
+  ],
+  "wikidata": [
+    {
+      "qid": "Q25478688",
+      "etiket": "e-Devlet",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Turkiye.gov.tr_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "commons_dosya": "Turkiye.gov.tr logo.svg",
+      "lisans": "Public domain"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "marka": "spotify",
+  "alan": "spotify.com",
+  "dosyalar": [
+    {
+      "dosya": "01_favicon.png",
+      "tur": "favicon",
+      "kaynak": "https://open.spotifycdn.com/cdn/images/favicon32.b64ecc03.png",
+      "indirme_utc": "2026-12-02T11:10:14Z",
+      "sha256": "b64ecc030dcc47688f94d6c4b14d747f2b8dbcdc7012e5c69574f8354eac7257",
+      "bayt": 1129,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "02_favicon.png",
+      "tur": "favicon",
+      "kaynak": "https://open.spotifycdn.com/cdn/images/favicon16.1c487bff.png",
+      "indirme_utc": "2026-12-02T11:10:14Z",
+      "sha256": "1c487bff77b3d19fd37544c1e65ee9ffba08bd3030a1ac0586d9c51d5186937e",
+      "bayt": 491,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "03_favicon.ico",
+      "tur": "favicon",
+      "kaynak": "https://open.spotifycdn.com/cdn/images/favicon.0f31d2ea.ico",
+      "indirme_utc": "2026-12-02T11:10:15Z",
+      "sha256": "0f31d2eacc14d9e4ff0462210d15547cbe67935d32713b8605629f0f6cf5f378",
+      "bayt": 15086,
+      "icerik_turu": "image/vnd.microsoft.icon"
+    },
+    {
+      "dosya": "04_wikidata_p154.svg",
+      "tur": "wikidata_p154",
+      "kaynak": "https://upload.wikimedia.org/wikipedia/commons/b/bd/2024_Spotify_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "indirme_utc": "2026-12-02T11:10:16Z",
+      "sha256": "c1f0d98ac659cac186cf3c304ffafb275a3de8bf439d41465a9b0776c5838f28",
+      "bayt": 10057,
+      "icerik_turu": "image/svg+xml"
+    },
+    {
+      "dosya": "05_wikidata_p154.svg",
+      "tur": "wikidata_p154",
+      "kaynak": "https://upload.wikimedia.org/wikipedia/commons/b/bd/2024_Spotify_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "indirme_utc": "2026-12-02T11:10:17Z",
+      "sha256": "c1f0d98ac659cac186cf3c304ffafb275a3de8bf439d41465a9b0776c5838f28",
+      "bayt": 10057,
+      "icerik_turu": "image/svg+xml"
+    },
+    {
+      "dosya": "06_wikidata_p154.svg",
+      "tur": "wikidata_p154",
+      "kaynak": "https://upload.wikimedia.org/wikipedia/commons/2/26/Spotify_logo_with_text.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "indirme_utc": "2026-12-02T11:10:18Z",
+      "sha256": "c0e57c534e7fce5e66fb419c269b97d436385a2c69b9f508edf480ef60dedf91",
+      "bayt": 4500,
+      "icerik_turu": "image/svg+xml"
+    }
+  ],
+  "hatalar": [],
+  "ana_sayfa": "https://open.spotify.com/intl-tr/",
+  "elenen_adaylar": [],
+  "wikidata": [
+    {
+      "qid": "Q689141",
+      "etiket": "Spotify",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/2024_Spotify_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "commons_dosya": "2024 Spotify Logo.svg",
+      "lisans": "Public domain"
+    },
+    {
+      "qid": "Q60269744",
+      "etiket": "Spotify",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/2024_Spotify_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "commons_dosya": "2024 Spotify Logo.svg",
+      "lisans": "Public domain"
+    },
+    {
+      "qid": "Q87067874",
+      "etiket": "Spotify",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Spotify_logo_with_text.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "commons_dosya": "Spotify logo with text.svg",
+      "lisans": "Public domain"
+    }
+  ]
+}

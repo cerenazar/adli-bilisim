@@ -1,0 +1,28 @@
+{
+  "marka": "thy",
+  "alan": "turkishairlines.com",
+  "dosyalar": [
+    {
+      "dosya": "01_wikidata_p154.svg",
+      "tur": "wikidata_p154",
+      "kaynak": "https://upload.wikimedia.org/wikipedia/commons/0/00/Turkish_Airlines_logo_2019_compact.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "indirme_utc": "2026-12-02T11:12:39Z",
+      "sha256": "703a4d8758a1557a3f0ce8d692c1ed1388bbe9f6c95d07ccfcce8e1e56528594",
+      "bayt": 7616,
+      "icerik_turu": "image/svg+xml"
+    }
+  ],
+  "hatalar": [
+    "https://turkishairlines.com/: TimeoutError: The read operation timed out",
+    "https://www.turkishairlines.com/: TimeoutError: The read operation timed out"
+  ],
+  "wikidata": [
+    {
+      "qid": "Q4548",
+      "etiket": "Türk Hava Yolları",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Turkish_Airlines_logo_2019_compact.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "commons_dosya": "Turkish Airlines logo 2019 compact.svg",
+      "lisans": "Public domain"
+    }
+  ]
+}

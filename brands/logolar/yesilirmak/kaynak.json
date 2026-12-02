@@ -1,0 +1,64 @@
+{
+  "marka": "yesilirmak",
+  "alan": "yesilirmakedas.com",
+  "dosyalar": [
+    {
+      "dosya": "01_img_logo.png",
+      "tur": "img_logo",
+      "kaynak": "https://yesilirmakedas.com/_next/image?url=%2Fwp-content%2Fuploads%2F2022%2F09%2FYEDAS-Logo-PNG.png&w=384&q=100",
+      "indirme_utc": "2026-12-02T11:09:55Z",
+      "sha256": "0eea9e903406053f3b6cfd3507e9443af7dd73d22a995686499701e686f382d1",
+      "bayt": 11966,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "02_img_logo.jpg",
+      "tur": "img_logo",
+      "kaynak": "https://yesilirmakedas.com/_next/image?url=%2Fuploads%2FYEDAS_Logo_e5133b4f1e.jpg&w=3840&q=100",
+      "indirme_utc": "2026-12-02T11:09:55Z",
+      "sha256": "384527f458a091a51570aac04cb4886a5f823abdbeb7cd8ffeef80161d6ec625",
+      "bayt": 129165,
+      "icerik_turu": "image/jpeg"
+    },
+    {
+      "dosya": "03_favicon.ico",
+      "tur": "favicon",
+      "kaynak": "https://yesilirmakedas.com/favicon.ico?favicon.f3038e74.ico",
+      "indirme_utc": "2026-12-02T11:09:57Z",
+      "sha256": "bd40a84b1cbf0fb731a2f808a2790d0d722e57ff9316563b2ac66f58554645fc",
+      "bayt": 1150,
+      "icerik_turu": "image/x-icon"
+    },
+    {
+      "dosya": "04_favicon.png",
+      "tur": "favicon",
+      "kaynak": "https://yesilirmakedas.com/icon.png?icon.80ba0ff1.png",
+      "indirme_utc": "2026-12-02T11:09:58Z",
+      "sha256": "6c0f84df88b83a79441c3cece11725e3a4dff9b4c10190c629d4fdb921166f2d",
+      "bayt": 1930,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "05_apple_touch_icon.png",
+      "tur": "apple_touch_icon",
+      "kaynak": "https://yesilirmakedas.com/apple-icon.png?apple-icon.1577cee8.png",
+      "indirme_utc": "2026-12-02T11:09:58Z",
+      "sha256": "ac0b355820ede3c3ee1b77c2e48b81aafb213cefad358949e3e66f80d350873d",
+      "bayt": 29431,
+      "icerik_turu": "image/png"
+    }
+  ],
+  "hatalar": [],
+  "ana_sayfa": "https://yesilirmakedas.com/",
+  "elenen_adaylar": [
+    {
+      "adres": "https://yesilirmakedas.com/_next/image?url=%2Fuploads%2FImage_1_1_49a7b0935a.jpg&w=256&q=100",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://yesilirmakedas.com/_next/image?url=%2Fuploads%2FBronze_c32be86398.png&w=256&q=100",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    }
+  ],
+  "wikidata": []
+}

@@ -1,0 +1,45 @@
+{
+  "marka": "n11",
+  "alan": "n11.com",
+  "dosyalar": [
+    {
+      "dosya": "01_favicon.png",
+      "tur": "favicon",
+      "kaynak": "https://n11scdn.akamaized.net/a1/org/26/06/22/73/99/49/28/50/75/55/52/02/97528970046409653644.png",
+      "indirme_utc": "2026-12-02T11:12:53Z",
+      "sha256": "b2df11bf41bc49cef894b956b2f7eca8d3331d6e35833165592fbd6e290f95d6",
+      "bayt": 29757,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "02_favicon.png",
+      "tur": "favicon",
+      "kaynak": "https://n11scdn.akamaized.net/a1/org/26/06/22/46/33/24/20/13/92/26/12/52/988359710264570852.png",
+      "indirme_utc": "2026-12-02T11:12:54Z",
+      "sha256": "2b595dfec1c36377bd234ee6ddb797f8a0b429dc4dbd569d5e0d524b30826027",
+      "bayt": 30493,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "03_wikidata_p154.svg",
+      "tur": "wikidata_p154",
+      "kaynak": "https://upload.wikimedia.org/wikipedia/commons/b/be/N11_Logo_2025.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "indirme_utc": "2026-12-02T11:12:54Z",
+      "sha256": "cba2df34be36dcb941589870e40724b6d2a9dd8d2c07136ed1e6555732b0bfe7",
+      "bayt": 1738,
+      "icerik_turu": "image/svg+xml"
+    }
+  ],
+  "hatalar": [],
+  "ana_sayfa": "https://www.n11.com:443/",
+  "elenen_adaylar": [],
+  "wikidata": [
+    {
+      "qid": "Q19612080",
+      "etiket": "n11",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/N11_Logo_2025.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "commons_dosya": "N11 Logo 2025.svg",
+      "lisans": "Public domain"
+    }
+  ]
+}

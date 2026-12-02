@@ -1,0 +1,200 @@
+{
+  "marka": "turktelekom",
+  "alan": "turktelekom.com.tr",
+  "dosyalar": [
+    {
+      "dosya": "02_img_logo.svg",
+      "tur": "img_logo",
+      "kaynak": "https://asset.turktelekom.com.tr/SiteAssets/images/logo.svg",
+      "indirme_utc": "2026-12-02T11:08:00Z",
+      "sha256": "e4b5607cbc7502cb925fa9add37092074da3d3133871551219d4885b9ba4e0f3",
+      "bayt": 20019,
+      "icerik_turu": "image/svg+xml"
+    },
+    {
+      "dosya": "04_img_logo.svg",
+      "tur": "img_logo",
+      "kaynak": "https://asset.turktelekom.com.tr/SiteAssets/images/logos/selfy-logo.svg",
+      "indirme_utc": "2026-12-02T11:08:40Z",
+      "sha256": "37e82742cf04c3b715e2379be9bbc05f4468327cc0b8be3613a91d0972b8e086",
+      "bayt": 6250,
+      "icerik_turu": "image/svg+xml"
+    },
+    {
+      "dosya": "06_img_logo.svg",
+      "tur": "img_logo",
+      "kaynak": "https://asset.turktelekom.com.tr/SiteAssets/images/logos/gameon-logo.svg",
+      "indirme_utc": "2026-12-02T11:08:42Z",
+      "sha256": "cdacf1f7f31aad2e8d1d424417d17764de521b09071be705c2142aa4dc064e26",
+      "bayt": 58683,
+      "icerik_turu": "image/svg+xml"
+    },
+    {
+      "dosya": "07_wikidata_p154.svg",
+      "tur": "wikidata_p154",
+      "kaynak": "https://upload.wikimedia.org/wikipedia/commons/9/9f/T%C3%BCrk_Telekom_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "indirme_utc": "2026-12-02T11:08:43Z",
+      "sha256": "c90ea8e582889752966ccd29ea950f1ab96dc9469f942aa036bfafd13fb96890",
+      "bayt": 7229,
+      "icerik_turu": "image/svg+xml"
+    }
+  ],
+  "hatalar": [
+    "https://turktelekom.com.tr/: URLError: <urlopen error timed out>",
+    "https://asset.turktelekom.com.tr/SiteAssets/images/logo-mobile.svg: URLError",
+    "https://asset.turktelekom.com.tr/SiteAssets/images/logos/new-prime-logo.png: URLError",
+    "https://asset.turktelekom.com.tr/SiteAssets/images/logos/bi-dunya-firsat-logo.webp: HTTP 200 application/octet-stream"
+  ],
+  "ana_sayfa": "https://www.turktelekom.com.tr/",
+  "elenen_adaylar": [
+    {
+      "adres": "https://asset.turktelekom.com.tr/SiteAssets/images/Icons/top-up-tl2.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.turktelekom.com.tr/PublishingImages/images/footer-logos/e-magaza-logo.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://asset.turktelekom.com.tr/SiteAssets/images/logos/bi-dunya-firsat-logo.webp",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://bireysel.turktelekom.com.tr/tt-mobil/tarife-ve-paketler/PublishingImages/hit-tntm-logo.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://asset.turktelekom.com.tr/SiteAssets/images/logos/prime-logo260X62-2.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://asset.turktelekom.com.tr/SiteAssets/images/logos/selfy-logo-160X116.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.turktelekom.com.tr/PublishingImages/dijital-uygulama/slider-cards/jetders-card.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.turktelekom.com.tr/PublishingImages/dijital-uygulama/slider-cards/2x/edergi-card-2x.webp",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.turktelekom.com.tr/PublishingImages/dijital-uygulama/slider-cards/2x/muud-card-2x.webp",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.turktelekom.com.tr/PublishingImages/dijital-uygulama/slider-cards/2x/TivibuGo-card-2x.webp",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.turktelekom.com.tr/PublishingImages/dijital-uygulama/slider-cards/2x/mcafee-card-2x.webp",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.turktelekom.com.tr/PublishingImages/dijital-uygulama/slider-cards/2x/pokus-card-2x.webp",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.turktelekom.com.tr/PublishingImages/dijital-uygulama/slider-cards/2x/yaay-card-2x.webp",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.turktelekom.com.tr/PublishingImages/dijital-uygulama/slider-cards/2x/playstore-card-2x.webp",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.turktelekom.com.tr/PublishingImages/images/footer-logos/e-magaza-logo.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.turktelekom.com.tr/PublishingImages/images/footer-logos/jetders-logo.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.turktelekom.com.tr/PublishingImages/images/footer-logos/selfy.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.turktelekom.com.tr/PublishingImages/images/footer-logos/revised-logos/prime-ps.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.turktelekom.com.tr/PublishingImages/images/footer-logos/revised-logos/gameon-revised.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.turktelekom.com.tr/PublishingImages/images/footer-logos/muud.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.turktelekom.com.tr/PublishingImages/images/footer-logos/tivibu.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.turktelekom.com.tr/PublishingImages/images/footer-logos/playstore.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.turktelekom.com.tr/PublishingImages/images/footer-logos/tt-degerkatanlar.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.turktelekom.com.tr/PublishingImages/images/footer-logos/revised-logos/ttventures.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.turktelekom.com.tr/PublishingImages/images/footer-logos/tt-odeme.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.turktelekom.com.tr/PublishingImages/images/footer-logos/revised-logos/trdeger.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.turktelekom.com.tr/PublishingImages/images/footer-logos/giftaddigital.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.turktelekom.com.tr/PublishingImages/images/footer-logos/ttake.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.turktelekom.com.tr/PublishingImages/images/footer-logos/pokus.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.turktelekom.com.tr/PublishingImages/images/footer-logos/appyap.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.turktelekom.com.tr/PublishingImages/images/footer-logos/tt-medyamerkezi.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.turktelekom.com.tr/PublishingImages/images/footer-logos/tt-yatirimciiliskileri.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.turktelekom.com.tr/PublishingImages/images/footer-logos/tt-satisdagitim.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.turktelekom.com.tr/PublishingImages/elektirikli-arac-sarj-logo.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.turktelekom.com.tr/PublishingImages/images/footer-logos/tt-varlik.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    }
+  ],
+  "wikidata": [
+    {
+      "qid": "Q263700",
+      "etiket": "Türk Telekom",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/T%C3%BCrk_Telekom_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "commons_dosya": "Türk Telekom logo.svg",
+      "lisans": "Public domain"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "marka": "egm",
+  "alan": "egm.gov.tr",
+  "dosyalar": [
+    {
+      "dosya": "04_wikidata_p154.svg",
+      "tur": "wikidata_p154",
+      "kaynak": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Logo_of_General_Directorate_of_Security_%28Turkey%29.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "indirme_utc": "2026-12-02T11:11:08Z",
+      "sha256": "1f1272759eb09c90cf56ad1df69090efd5625a4014d55597b53e8e5333213c10",
+      "bayt": 64515,
+      "icerik_turu": "image/svg+xml"
+    }
+  ],
+  "hatalar": [
+    "https://egm.gov.tr/kurumlar/egm.gov.tr/Tasarım/egm_logo2.png: UnicodeEncodeError",
+    "https://egm.gov.tr/kurumlar/egm.gov.tr/Tasarım/YeniLogo/EGM.png: UnicodeEncodeError",
+    "https://egm.gov.tr/kurumlar/egm.gov.tr/Tasarım/favicon-egm-32.png: UnicodeEncodeError"
+  ],
+  "ana_sayfa": "https://egm.gov.tr/",
+  "elenen_adaylar": [
+    {
+      "adres": "https://egm.gov.tr/kurumlar/egm.gov.tr/anasayfaTasarim/logo/Cimer.png?mode=resize&width=200",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://egm.gov.tr/kurumlar/egm.gov.tr/anasayfaTasarim/logo/JANDARMA.png?mode=resize&width=200",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://egm.gov.tr/kurumlar/egm.gov.tr/anasayfaTasarim/logo/sahil_guvenlik.png?mode=resize&width=200",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://egm.gov.tr/kurumlar/egm.gov.tr/BilgiTeknolojileri/goc_logo.png?mode=resize&width=200",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://egm.gov.tr/kurumlar/egm.gov.tr/anasayfaTasarim/logo/afad_logo.png?mode=resize&width=200",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://egm.gov.tr/kurumlar/egm.gov.tr/anasayfaTasarim/logo/Polsan.png?mode=resize&width=200",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://egm.gov.tr/kurumlar/egm.gov.tr/anasayfaTasarim/logo/sehitlerimiz.png?mode=resize&width=200",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://egm.gov.tr/kurumlar/egm.gov.tr/anasayfaTasarim/logo/Teror_arananlar.png?mode=resize&width=200",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://egm.gov.tr/kurumlar/egm.gov.tr/anasayfaTasarim/logo/Cimer.png?mode=resize&width=200",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://egm.gov.tr/kurumlar/egm.gov.tr/anasayfaTasarim/logo/JANDARMA.png?mode=resize&width=200",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://egm.gov.tr/kurumlar/egm.gov.tr/anasayfaTasarim/logo/sahil_guvenlik.png?mode=resize&width=200",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://egm.gov.tr/kurumlar/egm.gov.tr/BilgiTeknolojileri/goc_logo.png?mode=resize&width=200",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://egm.gov.tr/kurumlar/egm.gov.tr/anasayfaTasarim/logo/afad_logo.png?mode=resize&width=200",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://egm.gov.tr/kurumlar/egm.gov.tr/anasayfaTasarim/logo/Polsan.png?mode=resize&width=200",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://egm.gov.tr/kurumlar/egm.gov.tr/anasayfaTasarim/logo/sehitlerimiz.png?mode=resize&width=200",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://egm.gov.tr/kurumlar/egm.gov.tr/anasayfaTasarim/logo/Teror_arananlar.png?mode=resize&width=200",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    }
+  ],
+  "wikidata": [
+    {
+      "qid": "Q943607",
+      "etiket": "Emniyet Genel Müdürlüğü",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Logo_of_General_Directorate_of_Security_%28Turkey%29.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "commons_dosya": "Logo of General Directorate of Security (Turkey).svg",
+      "lisans": "Copyrighted free use"
+    }
+  ]
+}

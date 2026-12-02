@@ -1,0 +1,54 @@
+{
+  "marka": "vakifbank",
+  "alan": "vakifbank.com.tr",
+  "dosyalar": [
+    {
+      "dosya": "01_img_logo.svg",
+      "tur": "img_logo",
+      "kaynak": "https://www.vakifbank.com.tr/Templates/Default/assets/img/logo.svg",
+      "indirme_utc": "2026-12-02T11:06:14Z",
+      "sha256": "4d1fc8979cd3d0b06e6a88052e1dfe763689c98d7a55e8ae35f26dd38ffb0e51",
+      "bayt": 4191,
+      "icerik_turu": "image/svg+xml"
+    },
+    {
+      "dosya": "02_favicon.ico",
+      "tur": "favicon",
+      "kaynak": "https://www.vakifbank.com.tr/Templates/Default/assets/img/favicon.ico",
+      "indirme_utc": "2026-12-02T11:06:15Z",
+      "sha256": "22b4e5c5489c64b15b67e78d962dbec29af1a3022d9162a65fa9b43fafa7f27c",
+      "bayt": 1150,
+      "icerik_turu": "image/x-icon"
+    },
+    {
+      "dosya": "03_wikidata_p154.svg",
+      "tur": "wikidata_p154",
+      "kaynak": "https://upload.wikimedia.org/wikipedia/commons/0/04/Vak%C4%B1fbank_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "indirme_utc": "2026-12-02T11:06:16Z",
+      "sha256": "c3cc53bca9b6596d701d0ac40d4e2c1af38ec979f974572b23bdc24b23cd0e06",
+      "bayt": 5284,
+      "icerik_turu": "image/svg+xml"
+    }
+  ],
+  "hatalar": [],
+  "ana_sayfa": "https://www.vakifbank.com.tr/tr",
+  "elenen_adaylar": [
+    {
+      "adres": "https://vbassets.vakifbank.com.tr/surdurulebilir-bankacilik-logo.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.vakifbank.com.tr/Templates/Default/assets/img/footer-logo.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    }
+  ],
+  "wikidata": [
+    {
+      "qid": "Q1148521",
+      "etiket": "Türkiye Vakıflar Bankası",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Vak%C4%B1fbank_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "commons_dosya": "Vakıfbank logo.svg",
+      "lisans": "Public domain"
+    }
+  ]
+}

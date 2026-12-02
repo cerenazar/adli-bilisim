@@ -1,0 +1,69 @@
+{
+  "marka": "uyap",
+  "alan": "uyap.gov.tr",
+  "dosyalar": [
+    {
+      "dosya": "01_img_logo.png",
+      "tur": "img_logo",
+      "kaynak": "https://uyap.gov.tr/Assets/uyaptema/images/bannerlogo.png",
+      "indirme_utc": "2026-12-02T11:10:51Z",
+      "sha256": "d11cb8f0ff3f8c6129f8ad4df3f81f1e31010eeea8c0b986b63f5ef457481f95",
+      "bayt": 4435,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "02_apple_touch_icon.png",
+      "tur": "apple_touch_icon",
+      "kaynak": "https://uyap.gov.tr/Assets/tema1/ico/apple-icon-57x57.png",
+      "indirme_utc": "2026-12-02T11:10:52Z",
+      "sha256": "826dc7d05f2e61ec9e3c0a6ca597da6eb0e56935a06f6e7b0ae9b9f03b2dfaeb",
+      "bayt": 4178,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "03_apple_touch_icon.png",
+      "tur": "apple_touch_icon",
+      "kaynak": "https://uyap.gov.tr/Assets/tema1/ico/apple-icon-60x60.png",
+      "indirme_utc": "2026-12-02T11:10:53Z",
+      "sha256": "541d53e8eadcb1047d30b3d7e1dae95831a88bfff19d08172027964405e6030f",
+      "bayt": 4421,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "04_apple_touch_icon.png",
+      "tur": "apple_touch_icon",
+      "kaynak": "https://uyap.gov.tr/Assets/tema1/ico/apple-icon-72x72.png",
+      "indirme_utc": "2026-12-02T11:10:53Z",
+      "sha256": "63420919a39df009803443cf8e4e1f7c0c89a5b948865c68165e487a091ef178",
+      "bayt": 6613,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "05_apple_touch_icon.png",
+      "tur": "apple_touch_icon",
+      "kaynak": "https://uyap.gov.tr/Assets/tema1/ico/apple-icon-76x76.png",
+      "indirme_utc": "2026-12-02T11:10:54Z",
+      "sha256": "a5c0e0d05388df729bfae68990c389948ff78a8a28e0b3645fdc2331dde37886",
+      "bayt": 7226,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "06_apple_touch_icon.png",
+      "tur": "apple_touch_icon",
+      "kaynak": "https://uyap.gov.tr/Assets/tema1/ico/apple-icon-114x114.png",
+      "indirme_utc": "2026-12-02T11:10:55Z",
+      "sha256": "02474fae3f9ec88a81a566a303b7bbd12fbb76e21f82976516b5f5b3e7d55c3a",
+      "bayt": 13594,
+      "icerik_turu": "image/png"
+    }
+  ],
+  "hatalar": [],
+  "ana_sayfa": "https://uyap.gov.tr/",
+  "elenen_adaylar": [
+    {
+      "adres": "https://uyap.gov.tr/Assets/uyaptema/images/bigmlogo.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    }
+  ],
+  "wikidata": []
+}

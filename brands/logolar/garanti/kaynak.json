@@ -1,0 +1,90 @@
+{
+  "marka": "garanti",
+  "alan": "garantibbva.com.tr",
+  "dosyalar": [
+    {
+      "dosya": "01_img_logo.svg",
+      "tur": "img_logo",
+      "kaynak": "https://www.garantibbva.com.tr/content/experience-fragments/public-website/tr/site/header/master1/_jcr_content/root/header/headerdesktop/image.coreimg.svg/1782192398335/logo.svg",
+      "indirme_utc": "2026-12-02T11:05:30Z",
+      "sha256": "7804d50a6b9e8bf9baad7e2dfe821d34921b78863c3c8e7274a6fe67060fbbfe",
+      "bayt": 22046,
+      "icerik_turu": "image/svg+xml"
+    },
+    {
+      "dosya": "02_img_logo.svg",
+      "tur": "img_logo",
+      "kaynak": "https://www.garantibbva.com.tr/content/experience-fragments/public-website/tr/site/header/master1/_jcr_content/root/header/headermobile/image.coreimg.svg/1782192422474/logo.svg",
+      "indirme_utc": "2026-12-02T11:05:31Z",
+      "sha256": "7804d50a6b9e8bf9baad7e2dfe821d34921b78863c3c8e7274a6fe67060fbbfe",
+      "bayt": 22046,
+      "icerik_turu": "image/svg+xml"
+    },
+    {
+      "dosya": "03_img_logo.svg",
+      "tur": "img_logo",
+      "kaynak": "https://www.garantibbva.com.tr/content/dam/public-website/logo/logo.svg",
+      "indirme_utc": "2026-12-02T11:05:32Z",
+      "sha256": "7804d50a6b9e8bf9baad7e2dfe821d34921b78863c3c8e7274a6fe67060fbbfe",
+      "bayt": 22046,
+      "icerik_turu": "image/svg+xml"
+    },
+    {
+      "dosya": "04_img_logo.svg",
+      "tur": "img_logo",
+      "kaynak": "https://www.garantibbva.com.tr/tr/kendim-icin/_jcr_content/root/container/godigital/godigitalcard_1565576195.coreimg.svg/1788356547915/desktop-logo.svg",
+      "indirme_utc": "2026-12-02T11:05:33Z",
+      "sha256": "4cbaa00754b64b00594162d7cfbfb4834cc2d7bf023ad6629c1b934ac9a06dba",
+      "bayt": 282163,
+      "icerik_turu": "image/svg+xml"
+    },
+    {
+      "dosya": "05_img_logo.svg",
+      "tur": "img_logo",
+      "kaynak": "https://www.garantibbva.com.tr/content/experience-fragments/public-website/tr/site/footer/master/_jcr_content/root/footercontainer/image.coreimg.svg/1788356451702/logo-footer.svg",
+      "indirme_utc": "2026-12-02T11:05:34Z",
+      "sha256": "c20f66bec609b3c8183e4c6065482f52abd1d6948760ce98066fb689153c7e39",
+      "bayt": 120952,
+      "icerik_turu": "image/svg+xml"
+    },
+    {
+      "dosya": "06_favicon.ico",
+      "tur": "favicon",
+      "kaynak": "https://www.garantibbva.com.tr/favicon.ico",
+      "indirme_utc": "2026-12-02T11:05:35Z",
+      "sha256": "cf43073c8470487997712e46ce1c5b5cfa3fc0b2937ccadad2df5d0077bfb807",
+      "bayt": 34494,
+      "icerik_turu": "image/vnd.microsoft.icon"
+    },
+    {
+      "dosya": "07_wikidata_p154.svg",
+      "tur": "wikidata_p154",
+      "kaynak": "https://upload.wikimedia.org/wikipedia/commons/1/12/Garanti_Bankas%C4%B1_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "indirme_utc": "2026-12-02T11:05:35Z",
+      "sha256": "6397dece276f60b575b2544a11bad9dae96b4e3a76b3b505ecaca918854ff512",
+      "bayt": 21848,
+      "icerik_turu": "image/svg+xml"
+    }
+  ],
+  "hatalar": [],
+  "ana_sayfa": "https://www.garantibbva.com.tr/",
+  "elenen_adaylar": [
+    {
+      "adres": "https://www.garantibbva.com.tr/content/dam/public-website/micro-illustrasyon/desktop_logo.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.garantibbva.com.tr/content/dam/public-website/micro-illustrasyon/desktop_logo.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    }
+  ],
+  "wikidata": [
+    {
+      "qid": "Q322962",
+      "etiket": "Garanti BBVA",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Garanti_Bankas%C4%B1_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "commons_dosya": "Garanti Bankası Logo.svg",
+      "lisans": "Public domain"
+    }
+  ]
+}

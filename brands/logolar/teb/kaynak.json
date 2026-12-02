@@ -1,0 +1,77 @@
+{
+  "marka": "teb",
+  "alan": "teb.com.tr",
+  "dosyalar": [
+    {
+      "dosya": "01_img_logo.jpg",
+      "tur": "img_logo",
+      "kaynak": "https://www.teb.com.tr/UPLOAD/BANNER/mikrosite/teb_tedarikci_portali/teb_tedarikci_portal_logo.jpg",
+      "indirme_utc": "2026-12-02T11:06:29Z",
+      "sha256": "fe01ad22cb346931569002026dfd97f6da77051c821d82435569ad2a936618fe",
+      "bayt": 2958,
+      "icerik_turu": "image/jpeg"
+    },
+    {
+      "dosya": "02_img_logo.jpg",
+      "tur": "img_logo",
+      "kaynak": "https://www.teb.com.tr/UPLOAD/BANNER/footer_slider/teb-bonus-logo.jpg",
+      "indirme_utc": "2026-12-02T11:06:30Z",
+      "sha256": "e8dc2e7af67f322a27261886e3d04e8ae27fd5b4c35b3dbc891e196923f97757",
+      "bayt": 2037,
+      "icerik_turu": "image/jpeg"
+    },
+    {
+      "dosya": "03_img_logo.jpg",
+      "tur": "img_logo",
+      "kaynak": "https://www.teb.com.tr/UPLOAD/BANNER/footer_slider/teb-ozel-logo.jpg",
+      "indirme_utc": "2026-12-02T11:06:31Z",
+      "sha256": "2c4548eb70abebc112b16b166b92c25a5363461f95cc8e0e4a42902ff5b498b2",
+      "bayt": 1671,
+      "icerik_turu": "image/jpeg"
+    },
+    {
+      "dosya": "04_img_logo.jpg",
+      "tur": "img_logo",
+      "kaynak": "https://www.teb.com.tr/UPLOAD/BANNER/footer_slider/teb-kariyer-logo.jpg",
+      "indirme_utc": "2026-12-02T11:06:32Z",
+      "sha256": "305a5e11501693c1f17a98a89eeb8ddff700b86e3f966e18dbcb5d29507923aa",
+      "bayt": 2318,
+      "icerik_turu": "image/jpeg"
+    },
+    {
+      "dosya": "05_img_logo.jpg",
+      "tur": "img_logo",
+      "kaynak": "https://www.teb.com.tr/UPLOAD/BANNER/footer_slider/teb-yildiz-logo.jpg",
+      "indirme_utc": "2026-12-02T11:06:32Z",
+      "sha256": "36a44ac59b706ef7a35c4a48a09c283e38c8a8c50f2248e6a134c4fa719900f6",
+      "bayt": 1672,
+      "icerik_turu": "image/jpeg"
+    },
+    {
+      "dosya": "06_og_image.jpg",
+      "tur": "og_image",
+      "kaynak": "https://www.teb.com.tr/UPLOAD/IMAGES/teb/TEB-Share-Logo.jpg",
+      "indirme_utc": "2026-12-02T11:06:33Z",
+      "sha256": "1a76218742ca9516393c8f566a005a17dcf6b545e8eae0bd9c16cc9efac06d3b",
+      "bayt": 10330,
+      "icerik_turu": "image/jpeg"
+    }
+  ],
+  "hatalar": [],
+  "ana_sayfa": "https://www.teb.com.tr/",
+  "elenen_adaylar": [
+    {
+      "adres": "https://www.teb.com.tr/UPLOAD/BANNER/footer_slider/icat-cikar-logo.jpg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.teb.com.tr/UPLOAD/BANNER/footer_slider/aile-akademisi-logo.jpg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.teb.com.tr/images/TEB/fLogo.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    }
+  ],
+  "wikidata": []
+}

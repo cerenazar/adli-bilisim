@@ -41,6 +41,7 @@ IC_AG = "adli-ic"  # --internal: dışarı çıkışı yok; tarayıcı konteyner
 # Bu uzantılarla biten URL'ler açılmaz: oltalama kitinin log/sonuç dosyası olabilir (mağdur verisi riski)
 RISKLI_UZANTILAR = (".txt", ".log", ".json", ".csv", ".sql", ".zip", ".rar", ".7z", ".tar", ".gz",
                     ".apk", ".exe", ".msi", ".dmg", ".bak")
+TOR_CIKISI_YOK = 3  # capture.py'nin "Tor üzerinden çıkış yok" çıkış kodu
 EN_FAZLA_DENEME = 3
 DENEMELER_ARASI = timedelta(hours=6)
 
@@ -346,6 +347,13 @@ def main() -> None:
     docker_calistir(gorev_dosyasi, cikti, 900, "tr_erisim", f"adli-tr-{calisma}")
     kod = docker_calistir(gorev_dosyasi, cikti, a.zaman_asimi, "yakala", f"adli-yakala-{calisma}",
                           tor=not a.dogrudan)
+    if kod == TOR_CIKISI_YOK and not a.dogrudan:
+        # Mac uykudan uyanınca Tor konteyneri "çalışıyor" görünür ama devresi kopmuş olabilir (02.12.2026,
+        # 07:59 çalışması). Güvenlik gereği Tor'suz sayfa açılmaz; Tor'u yeniden başlatıp bir kez daha dene.
+        log.warning("Tor üzerinden çıkış yok; Tor konteyneri yeniden başlatılıp bir kez daha denenecek")
+        _docker("restart", TOR_KONTEYNER)
+        tor_hazirla()
+        kod = docker_calistir(gorev_dosyasi, cikti, a.zaman_asimi, "yakala", f"adli-yakala-{calisma}-2", tor=True)
     if kod != 0:
         log.warning("Konteyner %s koduyla çıktı; üretilen sonuçlar yine de işleniyor", kod)
     toplam, canli = sonuclari_isle(con, cikti, gorevler)

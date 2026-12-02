@@ -9,19 +9,24 @@
 #                     Tek başına marka iddiası sayılmaz; yalnızca güçlü kanıtı destekler.
 # tema              : kargo | hgs | edevlet | banka | operator | konut | eticaret | saglik | fatura | yatirim | diger
 #                     | uluslararasi (Türk olmayan ama Türk kullanıcıları hedef alan markalar)
-# logolar           : brands/logolar/<id>/ altına sonra eklenecek.
+# logolar           : insanın seçtiği asıl logo dosyaları (02.12.2026, Ceren). Her değer, brands/logolar/<id>/
+#                     kaynak.json'daki dosyanın SHA-256 özetinin ilk 8 karakteridir; dosya adı yeniden toplamada
+#                     değişebilir, kod değişmez. Adaylar: brands/logo_topla.py, seçim sayfası brands/logolar/secim.html.
+#                     Logosu olmayan markalarda (bot koruması) logo tarayıcıyla kaydedilip --elle ile eklenecek.
 
 markalar:
   - id: edevlet
     ad: e-Devlet Kapısı
     tema: edevlet
     resmi_alan_adlari: [turkiye.gov.tr]
+    logolar: [abf1c540, 9934eed7]
     anahtar_sozcukler: [e-devlet, edevlet, e devlet, türkiye.gov, turkiye-gov, turkiyegov]
 
   - id: ptt
     ad: PTT
     tema: kargo
     resmi_alan_adlari: [ptt.gov.tr, pttavm.com]
+    logolar: [34fa29f6, 3ff0351e, 398e4273, f342281f, fbca84ee]
     anahtar_sozcukler: [ptt, pttavm, ptt avm, ptt kargo, pttkargo, ptt ekspres, posta ve telgraf]
 
   - id: hgs
@@ -35,6 +40,7 @@ markalar:
     ad: Karayolları Genel Müdürlüğü
     tema: hgs
     resmi_alan_adlari: [kgm.gov.tr]
+    logolar: [76011ee3, 2f2e1483]
     anahtar_sozcukler: [kgm, karayolları genel müdürlüğü]
     zayif_sozcukler: [karayolları, otoyol]
 
@@ -42,6 +48,7 @@ markalar:
     ad: Sosyal Güvenlik Kurumu
     tema: edevlet
     resmi_alan_adlari: [sgk.gov.tr]
+    logolar: [031b6343, e74a6c49, 8e657c1a]
     anahtar_sozcukler: [sgk, sosyal güvenlik kurumu, sosyal güvenlik]
     zayif_sozcukler: [prim borcu]
 
@@ -49,6 +56,7 @@ markalar:
     ad: Ziraat Bankası
     tema: banka
     resmi_alan_adlari: [ziraatbank.com.tr]
+    logolar: [5ce3d318, 3f1941fc, fdbaf9e4]
     anahtar_sozcukler: [ziraatbank, ziraat bankası, ziraatmobile, ziraat mobil, ziraat katılım]
     zayif_sozcukler: [ziraat]   # "Ziraat Mühendisleri Odası" gibi kullanımlar var
 
@@ -56,6 +64,7 @@ markalar:
     ad: Garanti BBVA
     tema: banka
     resmi_alan_adlari: [garantibbva.com.tr, garanti.com.tr, garantibbvaticarikartlar.com, garantiticarikartlar.com]   # ikincil alanlar: gerçek reklam SMS'lerinde görüldü, 02.12.2026'da markanın ana sitesine yönlendiği doğrulandı
+    logolar: [c20f66be, cf43073c, 6397dece]
     anahtar_sozcukler: [garantibbva, garanti bbva, garanti bankası, bonus kart, bonus card]
     zayif_sozcukler: [garanti, bonus]
 
@@ -63,6 +72,7 @@ markalar:
     ad: Türkiye İş Bankası
     tema: banka
     resmi_alan_adlari: [isbank.com.tr]
+    logolar: [860ab080, 0bde0d54, 0fa95c85, 6cd653d9]
     anahtar_sozcukler: [işbank, isbank, iş bankası, is bankasi, işcep, iscep, maximum kart, maximiles]
     zayif_sozcukler: [maximum]
 
@@ -70,24 +80,28 @@ markalar:
     ad: Akbank
     tema: banka
     resmi_alan_adlari: [akbank.com, axess.com.tr]   # ikincil alanlar: gerçek reklam SMS'lerinde görüldü, 02.12.2026'da markanın ana sitesine yönlendiği doğrulandı
+    logolar: [fa205222, 0ed2c309]
     anahtar_sozcukler: [akbank, axess]
 
   - id: yapikredi
     ad: Yapı Kredi
     tema: banka
     resmi_alan_adlari: [yapikredi.com.tr]
+    logolar: [2210b6e0, 246060e4, b953103e]
     anahtar_sozcukler: [yapı kredi, yapikredi, yapi kredi, world card, worldcard]
 
   - id: vakifbank
     ad: VakıfBank
     tema: banka
     resmi_alan_adlari: [vakifbank.com.tr]
+    logolar: [4d1fc897, 22b4e5c5]
     anahtar_sozcukler: [vakıfbank, vakifbank, vakıf bank, vakif bank]
 
   - id: halkbank
     ad: Halkbank
     tema: banka
     resmi_alan_adlari: [halkbank.com.tr, halkbank.com, paraf.com.tr, parafcard.com.tr]   # ikincil alanlar: gerçek reklam SMS'lerinde görüldü, 02.12.2026'da markanın ana sitesine yönlendiği doğrulandı
+    logolar: [6487c1e3, d2c5ac02, 44cd5927]
     anahtar_sozcukler: [halkbank, halk bankası, halk bankasi, halk bank, paraf kart]
     zayif_sozcukler: [paraf]
 
@@ -95,12 +109,14 @@ markalar:
     ad: Türk Ekonomi Bankası
     tema: banka
     resmi_alan_adlari: [teb.com.tr, cepteteb.com.tr]   # ikincil alanlar: gerçek reklam SMS'lerinde görüldü, 02.12.2026'da markanın ana sitesine yönlendiği doğrulandı
+    logolar: [1a762187]
     anahtar_sozcukler: [teb, türk ekonomi bankası, cepteteb]
 
   - id: yurtici
     ad: Yurtiçi Kargo
     tema: kargo
     resmi_alan_adlari: [yurticikargo.com]
+    logolar: [d78975bd, 02cfffe8]
     anahtar_sozcukler: [yurtiçi kargo, yurticikargo, yurt içi kargo]
     zayif_sozcukler: [yurtiçi]
 
@@ -108,6 +124,7 @@ markalar:
     ad: Aras Kargo
     tema: kargo
     resmi_alan_adlari: [araskargo.com.tr]
+    logolar: [46cfc19c, 54862c17]
     anahtar_sozcukler: [aras kargo, araskargo]
     zayif_sozcukler: [aras]
 
@@ -115,6 +132,7 @@ markalar:
     ad: MNG Kargo / DHL eCommerce
     tema: kargo
     resmi_alan_adlari: [mngkargo.com.tr, dhlecommerce.com.tr]   # mngkargo.com.tr -> dhlecommerce.com.tr yönleniyor (01.12.2026)
+    logolar: [e0962759, c071b7d5]
     anahtar_sozcukler: [mng, mng kargo, mngkargo, dhl ecommerce]
     zayif_sozcukler: [dhl]   # DHL Express ayrı bir şirket
 
@@ -128,18 +146,21 @@ markalar:
     ad: Türk Telekom
     tema: operator
     resmi_alan_adlari: [turktelekom.com.tr]
+    logolar: [e4b5607c, 37e82742]
     anahtar_sozcukler: [türk telekom, turk telekom, turktelekom]
 
   - id: vodafone
     ad: Vodafone Türkiye
     tema: operator
     resmi_alan_adlari: [vodafone.com.tr]
+    logolar: [3dacc0da]
     anahtar_sozcukler: [vodafone]
 
   - id: toki
     ad: TOKİ
     tema: konut
     resmi_alan_adlari: [toki.gov.tr]
+    logolar: [ab0f7915]
     anahtar_sozcukler: [toki, toplu konut idaresi]
     zayif_sozcukler: [sosyal konut, kura sonuçları]
 
@@ -147,12 +168,14 @@ markalar:
     ad: Pazarama
     tema: eticaret
     resmi_alan_adlari: [pazarama.com]
+    logolar: [7a09c7d5]
     anahtar_sozcukler: [pazarama]
 
   - id: mhrs
     ad: MHRS / Sağlık Bakanlığı
     tema: saglik   # 01.12.2026 taramasında "MHRS Online Randevu Sistemi" başlıklı oltalama sayfası bulundu
     resmi_alan_adlari: [mhrs.gov.tr, saglik.gov.tr]
+    logolar: [607257f5, 913e43ee]
     anahtar_sozcukler: [mhrs, merkezi hekim randevu, hekim randevu, sağlık bakanlığı]
 
   # --- 01.12.2026 gece taramasında taklit edildiği görülen, sonradan eklenen markalar ---
@@ -160,12 +183,14 @@ markalar:
     ad: Trendyol
     tema: eticaret   # trendyool.cc, trendyooll.com gibi yazım hatası (typosquat) alan adları görüldü
     resmi_alan_adlari: [trendyol.com]
+    logolar: [0c3debcc, 0f7deeb3, aa0560df]
     anahtar_sozcukler: [trendyol, trendyol go, trendyolgo]
 
   - id: hepsiburada
     ad: Hepsiburada
     tema: eticaret   # "HepsiKredi" başlıklı oltalama sayfası görüldü
     resmi_alan_adlari: [hepsiburada.com]
+    logolar: [babb81ce]
     anahtar_sozcukler: [hepsiburada, hepsikredi, hepsipay, hepsiexpress]
     zayif_sozcukler: [hepsi burada]   # "indirimlerin hepsi burada"
 
@@ -173,6 +198,7 @@ markalar:
     ad: A101
     tema: eticaret
     resmi_alan_adlari: [a101.com.tr]
+    logolar: [cfaae700]
     anahtar_sozcukler: [a101, aldın aldın]
 
   - id: sahibinden
@@ -186,6 +212,7 @@ markalar:
     ad: Tapu ve Kadastro Genel Müdürlüğü
     tema: edevlet    # *.web.app üzerinde 3 tapu temalı sayfa görüldü
     resmi_alan_adlari: [tkgm.gov.tr]
+    logolar: [d0e1c2ad]
     anahtar_sozcukler: [tkgm, tapu ve kadastro, kadastro, web tapu, webtapu]
     zayif_sozcukler: [tapu, tapu harcı]
 
@@ -193,6 +220,7 @@ markalar:
     ad: Tarım Kredi Kooperatifleri
     tema: eticaret   # "Kooperatif Market" taklidi; market sitesinin resmî alan adı doğrulanmadı
     resmi_alan_adlari: [tarimkredi.org.tr]
+    logolar: [87ff8cc6, 9e211452]
     anahtar_sozcukler: [tarımkredi, tarım kredi kooperatif, kooperatif market, koop market]
     zayif_sozcukler: [tarım kredi]   # "tarım kredisi" genel bir kredi türü
 
@@ -200,30 +228,35 @@ markalar:
     ad: Yeşilırmak Elektrik (Çalık Enerji)
     tema: fatura     # calik-yedas-yesilirmak-elektrik-dagitim-a-s.pages.dev görüldü (Samsun)
     resmi_alan_adlari: [yesilirmakedas.com]   # başlık "YEDAŞ | Ana Sayfa", kayıt 2013 (01.12.2026). yedas.com.tr sertifika uyuşmuyor; yepas.com.tr başka şirket (ekmek)
+    logolar: [0eea9e90, ac0b3558]
     anahtar_sozcukler: [yeşilırmak, yesilirmak, yedaş, yedas, çalık enerji, calik enerji]
 
   - id: netflix
     ad: Netflix
     tema: uluslararasi
     resmi_alan_adlari: [netflix.com]
+    logolar: [0c12d537]
     anahtar_sozcukler: [netflix]
 
   - id: spotify
     ad: Spotify
     tema: uluslararasi
     resmi_alan_adlari: [spotify.com]
+    logolar: [b64ecc03, c1f0d98a]
     anahtar_sozcukler: [spotify]
 
   - id: snapchat
     ad: Snapchat
     tema: uluslararasi
     resmi_alan_adlari: [snapchat.com]
+    logolar: [182e92c0]
     anahtar_sozcukler: [snapchat]
 
   - id: whatsapp
     ad: WhatsApp
     tema: uluslararasi
     resmi_alan_adlari: [whatsapp.com]
+    logolar: [afce9b33]
     anahtar_sozcukler: [whatsapp, whats app]
 
   # --- 01.12.2026: Oltanom ve IMC25'te kurum etiketi olarak geçen, tabanda olmayan markalar ---
@@ -231,12 +264,14 @@ markalar:
     ad: e-Nabız (Sağlık Bakanlığı)
     tema: saglik
     resmi_alan_adlari: [enabiz.gov.tr]
+    logolar: [ea0214ba]
     anahtar_sozcukler: [e-nabız, enabız, e nabız]
 
   - id: gib
     ad: Gelir İdaresi Başkanlığı
     tema: edevlet
     resmi_alan_adlari: [gib.gov.tr]
+    logolar: [c85d8a34]
     anahtar_sozcukler: [gelir idaresi, gib, hazır beyan, interaktif vergi dairesi]
     zayif_sozcukler: [vergi dairesi, vergi iadesi]
 
@@ -244,6 +279,7 @@ markalar:
     ad: UYAP (Adalet Bakanlığı)
     tema: edevlet
     resmi_alan_adlari: [uyap.gov.tr]
+    logolar: [d11cb8f0, 02474fae]
     anahtar_sozcukler: [uyap, adalet bakanlığı, e-tebligat]
     zayif_sozcukler: [icra dairesi, icra müdürlüğü]
 
@@ -251,12 +287,14 @@ markalar:
     ad: AFAD
     tema: edevlet
     resmi_alan_adlari: [afad.gov.tr]
+    logolar: [47dd42de, 8e610559]
     anahtar_sozcukler: [afad, afet ve acil durum]
 
   - id: egm
     ad: Emniyet Genel Müdürlüğü
     tema: edevlet
     resmi_alan_adlari: [egm.gov.tr]
+    logolar: [1f127275]
     anahtar_sozcukler: [egm, emniyet genel müdürlüğü, emniyet müdürlüğü]
     zayif_sozcukler: [polis, emniyet]
 
@@ -264,42 +302,49 @@ markalar:
     ad: DenizBank
     tema: banka
     resmi_alan_adlari: [denizbank.com]
+    logolar: [05ed55f7]
     anahtar_sozcukler: [denizbank, deniz bank, mobildeniz, fastpay]
 
   - id: qnb
     ad: QNB Türkiye
     tema: banka
     resmi_alan_adlari: [qnb.com.tr, qnbcard.com.tr, finansbank.com.tr, cardfinans.com.tr]   # ikincil alanlar: gerçek reklam SMS'lerinde görüldü, 02.12.2026'da markanın ana sitesine yönlendiği doğrulandı
+    logolar: [ad8905ac]
     anahtar_sozcukler: [qnb, finansbank, cardfinans]
 
   - id: enpara
     ad: Enpara.com
     tema: banka
     resmi_alan_adlari: [enpara.com]
+    logolar: [d83caeb9, 65b34b78]
     anahtar_sozcukler: [enpara]
 
   - id: binance
     ad: Binance
     tema: yatirim
     resmi_alan_adlari: [binance.com, binance.tr]
+    logolar: [53513e35]
     anahtar_sozcukler: [binance, bnb]
 
   - id: paribu
     ad: Paribu
     tema: yatirim
     resmi_alan_adlari: [paribu.com]
+    logolar: [6001aa76]
     anahtar_sozcukler: [paribu, prb]
 
   - id: thy
     ad: Türk Hava Yolları
     tema: diger
     resmi_alan_adlari: [turkishairlines.com]
+    logolar: [703a4d87]
     anahtar_sozcukler: [türk hava yolları, thy, turkish airlines, miles&smiles, miles smiles]
 
   - id: surat
     ad: Sürat Kargo
     tema: kargo
     resmi_alan_adlari: [suratkargo.com.tr]
+    logolar: [387a70c3, fcd4c2a5]
     anahtar_sozcukler: [sürat kargo, suratkargo]
     zayif_sozcukler: [sürat]
 
@@ -313,6 +358,7 @@ markalar:
     ad: n11
     tema: eticaret
     resmi_alan_adlari: [n11.com]
+    logolar: [b2df11bf, 2b595dfe]
     anahtar_sozcukler: [n11]
 
   - id: amazon
@@ -325,16 +371,19 @@ markalar:
     ad: BİM
     tema: eticaret
     resmi_alan_adlari: [bim.com.tr]
+    logolar: [e9704421]
     anahtar_sozcukler: [bim, bim market, bim birleşik mağazalar]
 
   - id: migros
     ad: Migros
     tema: eticaret
     resmi_alan_adlari: [migros.com.tr]
+    logolar: [52b16500]
     anahtar_sozcukler: [migros, money kart, migros hemen]
 
   - id: instagram
     ad: Instagram
     tema: uluslararasi
     resmi_alan_adlari: [instagram.com]
+    logolar: [170ac595, 2d3810f1]
     anahtar_sozcukler: [instagram]

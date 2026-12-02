@@ -1,0 +1,22 @@
+{
+  "marka": "pazarama",
+  "alan": "pazarama.com",
+  "dosyalar": [
+    {
+      "dosya": "01_favicon.ico",
+      "tur": "favicon",
+      "kaynak": "https://www.pazarama.com/favicon.ico",
+      "indirme_utc": "2026-12-02T11:09:00Z",
+      "sha256": "7a09c7d543fe69e4c71868ae125d094c8f7484dc8533c5ddd83aeb57c73d9b14",
+      "bayt": 1150,
+      "icerik_turu": "image/x-icon"
+    }
+  ],
+  "hatalar": [
+    "https://img.pzrmcdn.com/mnresize/64/64/asset/icons/pwa.png: HTTP 403 text/html",
+    "https://img.pzrmcdn.com/mnresize/512/512/asset/icons/pwa.png: HTTP 403 text/html"
+  ],
+  "ana_sayfa": "https://www.pazarama.com/",
+  "elenen_adaylar": [],
+  "wikidata": []
+}
