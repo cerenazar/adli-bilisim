@@ -9,7 +9,7 @@ Tespiti · YZM365 Adli Bilişim · Ceren Azar (231118026)
 | Hedef | Başarı ölçütü (öneri formu) | Bu hafta yapılan | Durum |
 |---|---|---|---|
 | **H1** (1. hafta) | ≥15 kurum için resmî alan adı, logo, anahtar sözcük; zararlı bağlantılar listesinin API'den her gün taranması | **57 kurum**; 72 resmî alan adı (iki bağımsız otomatik kontrol); anahtar sözcükler; **46 kurum için insan tarafından seçilmiş 83 logo** (kaynak + SHA-256); SGB API'si **2 saatte bir** otomatik taranıyor; kurumların seçimi veriyle gerekçelendirildi | Ölçüt karşılandı. Alan adlarının insan onayı ve 11 kurumun logo seçimi sürüyor |
-| **H2** (1–3. hafta) | ≥150 etiketli üçlü; gerçek/sentetik ayrı; her sayfa için SHA-256 | Üçlü şeması, mesaj kayıt aracı (otomatik maskeleme), eşleştirici; 115 mesaj, 44 üçlü; her sayfada SHA-256 | Başladı (44/150, ~%29) |
+| **H2** (1–3. hafta) | ≥150 etiketli üçlü; gerçek/sentetik ayrı; her sayfa için SHA-256 | Üçlü şeması, mesaj kayıt aracı (otomatik maskeleme), eşleştirici; 115 mesaj, 45 üçlü; her sayfada SHA-256 | Başladı (45/150, %30) |
 | **H3** (2–4. hafta) | Üç modül + çelişki skoru; makro-F1 tek kaynaklı modellerden yüksek | Metin, bağlantı ve sayfa modülleri hazır ve ölçüldü (erken başlandı) | Çelişki skoru ve referans modeller 2. haftada |
 | **H4** (4–5. hafta) | 30 sn altında PDF rapor; eşik analizi; hata incelemesi | — | Planlandığı gibi |
 
@@ -107,15 +107,15 @@ Ayrıntı ve tüm kanıtlar: `docs/Marka tabanı.md`. Durum: 02.12.2026, 18:10 U
 | Açık kaynak alıntıları (Ekşi Sözlük, Şikayetvar) | 4 | Gerçek; birebir alıntı. |
 | Sentetik | 34 | Yakalanan **gerçek** sayfaların gerçek adresleri için yazıldı; `synthetic: true` |
 
-**Üçlüler: 44** (`dataset/olustur.py`).
+**Üçlüler: 45** (`dataset/olustur.py`).
 
 | Düzey | Gerçek mesaj | Sentetik mesaj |
 |---|---|---|
 | A (mesajın kendi bağlantısının sayfası) | 0 | 34 |
-| C (aynı marka ve temadaki sayfa) | 10 | 0 |
+| C (aynı marka ve temadaki sayfa) | 11 | 0 |
 
-- Tüm sayfalarda SHA-256 kayıtlı ve bütünlüğü doğrulanmış (44/44).
-- 71 gerçek mesaj henüz eşleşmedi: markalarına (çoğunlukla Binance, DenizBank) ait canlı sayfa henüz yakalanmadı.
+- Tüm sayfalarda SHA-256 kayıtlı ve bütünlüğü doğrulanmış (45/45).
+- 70 gerçek mesaj henüz eşleşmedi: markalarına (çoğunlukla Binance, DenizBank) ait canlı sayfa henüz yakalanmadı.
 - 2 mesaj tema uyuşmadığı için eşleştirilmedi (ör. "Trendyol işe alım" mesajı, Trendyol alışveriş sayfası).
 - Çelişki etiketleri şimdilik otomatik öneri; insan onayı bekliyor.
 
