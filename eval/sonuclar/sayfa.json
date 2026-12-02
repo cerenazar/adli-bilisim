@@ -1,0 +1,357 @@
+{
+  "taslak_etiketlerle_uyum": {
+    "sayfa": 134,
+    "marka_tabandaki_sayfalarda": {
+      "mesaj": 21,
+      "iddia_edilen": 20,
+      "dogru": 20,
+      "kesinlik": 1.0,
+      "duyarlilik": 0.952,
+      "f1": 0.976
+    },
+    "markasiz_sayfada_marka_iddiasi": 2,
+    "markasiz_sayfa": 113,
+    "giris_formu": {
+      "dp": 45,
+      "yp": 2,
+      "yn": 0,
+      "dn": 87,
+      "kesinlik": 0.957,
+      "duyarlilik": 1.0,
+      "f1": 0.978,
+      "makro_f1": 0.983
+    },
+    "icerik_durumu": {
+      "dp": 63,
+      "yp": 0,
+      "yn": 2,
+      "dn": 69,
+      "kesinlik": 1.0,
+      "duyarlilik": 0.969,
+      "f1": 0.984,
+      "makro_f1": 0.985
+    },
+    "istenen_veriler": {
+      "sifre": {
+        "dp": 45,
+        "yp": 2,
+        "yn": 0,
+        "kesinlik": 0.957,
+        "duyarlilik": 1.0
+      },
+      "tckn": {
+        "dp": 3,
+        "yp": 0,
+        "yn": 0,
+        "kesinlik": 1.0,
+        "duyarlilik": 1.0
+      },
+      "kart": {
+        "dp": 2,
+        "yp": 0,
+        "yn": 1,
+        "kesinlik": 1.0,
+        "duyarlilik": 0.667
+      },
+      "cvv": {
+        "dp": 2,
+        "yp": 0,
+        "yn": 1,
+        "kesinlik": 1.0,
+        "duyarlilik": 0.667
+      },
+      "sms_kodu": {
+        "dp": 3,
+        "yp": 0,
+        "yn": 0,
+        "kesinlik": 1.0,
+        "duyarlilik": 1.0
+      },
+      "telefon": {
+        "dp": 3,
+        "yp": 0,
+        "yn": 1,
+        "kesinlik": 1.0,
+        "duyarlilik": 0.75
+      },
+      "ad_soyad": {
+        "dp": 5,
+        "yp": 0,
+        "yn": 2,
+        "kesinlik": 1.0,
+        "duyarlilik": 0.714
+      },
+      "adres": {
+        "dp": 4,
+        "yp": 0,
+        "yn": 0,
+        "kesinlik": 1.0,
+        "duyarlilik": 1.0
+      },
+      "iban": {
+        "dp": 2,
+        "yp": 0,
+        "yn": 0,
+        "kesinlik": 1.0,
+        "duyarlilik": 1.0
+      },
+      "dogum_tarihi": {
+        "dp": 2,
+        "yp": 0,
+        "yn": 1,
+        "kesinlik": 1.0,
+        "duyarlilik": 0.667
+      }
+    },
+    "uyusmazliklar": [
+      {
+        "yakalama_id": "PG-20261201T175313Z-1201000",
+        "taslak_marka": "trendyol",
+        "bulunan": null,
+        "adaylar": [],
+        "baslik": "Home",
+        "taslak_guven": "orta",
+        "taslak_gerekce": "Trendyol logosu ve adıyla İngilizce 'cross-border sourcing' alışveriş uygulaması; resmi Trendyol arayüzü değil."
+      },
+      {
+        "yakalama_id": "PG-20261201T175313Z-1201164",
+        "taslak_marka": "yok",
+        "bulunan": "hepsiburada",
+        "adaylar": [
+          [
+            "hepsiburada",
+            4.0
+          ],
+          [
+            "qnb",
+            3.0
+          ],
+          [
+            "teb",
+            3.0
+          ]
+        ],
+        "baslik": "HepsiKredi | Kredi Tekliflerini Karşılaştır",
+        "taslak_guven": "dusuk",
+        "taslak_gerekce": "'HepsiKredi' adlı kredi karşılaştırma sayfası, banka logoları listeleniyor ve Telegram/WhatsApp bağlantısı var; sahte kredi tuzağı olabilir."
+      },
+      {
+        "yakalama_id": "PG-20261201T200530Z-1200904",
+        "taslak_marka": "yok",
+        "bulunan": "amazon",
+        "adaylar": [
+          [
+            "amazon",
+            3.0
+          ],
+          [
+            "netflix",
+            3.0
+          ],
+          [
+            "spotify",
+            3.0
+          ]
+        ],
+        "baslik": "Short.gy | Free URL Shortener ,Unlimited Shorts link & Traffic Tracking Solution",
+        "taslak_guven": "dusuk",
+        "taslak_gerekce": "'shorts.gy' kısa bağlantı hizmetinin ana sayfası; marka taklidi yok, yönlendirme altyapısı olarak kullanılıyor olabilir."
+      }
+    ]
+  },
+  "canli_sayfalar": {
+    "alan_adi": 104,
+    "marka_bulunan": 32,
+    "markalar": [
+      [
+        "tkgm",
+        3
+      ],
+      [
+        "tarimkredi",
+        3
+      ],
+      [
+        "a101",
+        3
+      ],
+      [
+        "ptt",
+        3
+      ],
+      [
+        "instagram",
+        3
+      ],
+      [
+        "mhrs",
+        2
+      ],
+      [
+        "netflix",
+        2
+      ],
+      [
+        "isbank",
+        2
+      ],
+      [
+        "whatsapp",
+        1
+      ],
+      [
+        "spotify",
+        1
+      ],
+      [
+        "snapchat",
+        1
+      ],
+      [
+        "hepsiburada",
+        1
+      ],
+      [
+        "yesilirmak",
+        1
+      ],
+      [
+        "trendyol",
+        1
+      ],
+      [
+        "amazon",
+        1
+      ],
+      [
+        "yurtici",
+        1
+      ],
+      [
+        "pazarama",
+        1
+      ],
+      [
+        "halkbank",
+        1
+      ],
+      [
+        "sahibinden",
+        1
+      ]
+    ],
+    "giris_formu": 18,
+    "istenen_veriler": [
+      [
+        "eposta",
+        36
+      ],
+      [
+        "sifre",
+        18
+      ],
+      [
+        "ad_soyad",
+        10
+      ],
+      [
+        "telefon",
+        8
+      ],
+      [
+        "kullanici",
+        5
+      ],
+      [
+        "sms_kodu",
+        4
+      ],
+      [
+        "tckn",
+        4
+      ],
+      [
+        "adres",
+        4
+      ],
+      [
+        "iban",
+        3
+      ],
+      [
+        "kart",
+        3
+      ],
+      [
+        "dogum_tarihi",
+        2
+      ],
+      [
+        "cvv",
+        2
+      ],
+      [
+        "son_kullanma",
+        2
+      ]
+    ],
+    "bulgular": [
+      [
+        "hassas_veri_talebi",
+        22
+      ],
+      [
+        "analiz_engeli",
+        4
+      ],
+      [
+        "form_dis_hedef",
+        2
+      ],
+      [
+        "resmi_kaynak_kullanimi",
+        1
+      ]
+    ],
+    "dil": [
+      [
+        "tr",
+        86
+      ],
+      [
+        "diger",
+        18
+      ]
+    ],
+    "tema": [
+      [
+        null,
+        30
+      ],
+      [
+        "kargo",
+        22
+      ],
+      [
+        "edevlet",
+        21
+      ],
+      [
+        "yatirim",
+        14
+      ],
+      [
+        "banka",
+        13
+      ],
+      [
+        "operator",
+        2
+      ],
+      [
+        "hgs",
+        2
+      ]
+    ]
+  }
+}
