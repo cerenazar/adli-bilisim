@@ -1,0 +1,35 @@
+{
+  "marka": "hgs",
+  "alan": "hgs.ptt.gov.tr",
+  "dosyalar": [
+    {
+      "dosya": "01_tarayici_css_logo.png",
+      "tur": "tarayici_css_logo",
+      "kaynak": "https://hgs.ptt.gov.tr/javax.faces.resource/gfx/logo_mh_big.png.jsf",
+      "indirme_utc": "2026-12-02T21:33:16Z",
+      "sha256": "071ecc8f4d9ca3e4bdcc1862b5afabf13529a13c8b5b606f3c86d48e8a5e79d7",
+      "bayt": 12853,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "02_tarayici_css_logo.png",
+      "tur": "tarayici_css_logo",
+      "kaynak": "https://hgs.ptt.gov.tr/javax.faces.resource/gfx/logo_mh_small.png.jsf",
+      "indirme_utc": "2026-12-02T21:33:16Z",
+      "sha256": "734e5179a6ec204cecdfa009a5cec7544dde1a133943c0cf1c06c71b098c668e",
+      "bayt": 10357,
+      "icerik_turu": "image/png"
+    }
+  ],
+  "hatalar": [],
+  "tarayici_sayfasi": {
+    "adres": "https://hgs.ptt.gov.tr/",
+    "son_adres": "https://hgs.ptt.gov.tr/hgs.jsf",
+    "http_durum": 200,
+    "zaman_utc": "2026-12-02T21:33:08Z",
+    "html_sha256": "1ee485e1654047ad649ebcf2ca1c54897e9a3866794efc65ce59e1bc1b979685",
+    "html_bayt": 146978,
+    "imaj": "adli-oltalama-crawler:1.65.2"
+  },
+  "tarayici_elenen_adaylar": []
+}

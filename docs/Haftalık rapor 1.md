@@ -40,8 +40,11 @@ Ayrıntı ve tüm kanıtlar: `docs/Marka tabanı.md`. Durum: 02.12.2026, 18:10 U
     Bu yüzden asıl logo insan tarafından seçildi: **46 kurum için 83 logo**.
   - Seçim, dosya içeriğinin SHA-256 özetinin ilk 8 karakteriyle `markalar.yaml`'a yazıldı; logolar yeniden
     toplansa da seçim bozulmaz.
-  - 11 kurumda seçim sürüyor: 7'sinin adayı var, 4'ü (HGS, Sahibinden, HepsiJet, Superonline) bot korumalı ve
-    tarayıcıyla kaydedilecek.
+  - JavaScript'le oluşan ya da düz isteğe boş dönen ana sayfalar gerçek tarayıcıyla açılıyor (`--tarayici`,
+    sayfa yakalayıcının Docker imajı). Logosu CSS arka planında olan siteler için bu görseller de aday sayılıyor.
+    Böylece HGS, Turkcell ve Superonline'ın logoları kendi resmî sitelerinden bulundu.
+  - 11 kurumda seçim sürüyor: 9'unun adayı var. Sahibinden ve HepsiJet tarayıcıyı da bot denetimiyle
+    durduruyor; logoları elle kaydedilecek.
 
 **Kurumların seçim gerekçesi** (`eval/marka_kapsami.py`):
 - Tabandaki kurumların gerçekten taklit edildiği dört bağımsız kaynakla ölçüldü: SGB alan adları, yakalanan
@@ -60,13 +63,17 @@ Ayrıntı ve tüm kanıtlar: `docs/Marka tabanı.md`. Durum: 02.12.2026, 18:10 U
 
 **Otomatik toplama** (`collector/sgb.py`, `crawler/`, `scripts/periyodik.sh`):
 - SGB zararlı bağlantılar API'si (anahtarsız) **2 saatte bir** taranıyor (macOS launchd).
-  - Günlük çalışma kanıtı `eval/altyapi_ozeti.py` ile üretiliyor: 01.12'de 6, 02.12'de 7 çalışma.
+  - Günlük çalışma kanıtı `eval/altyapi_ozeti.py` ile üretiliyor: 01.12'de 6, 02.12'de 8 çalışma.
   - Öneri formunda "her gün" yazıyordu; oltalama sayfaları saatler içinde kapanabildiği için sıklık artırıldı.
-- 28.11–02.12.2026 arasında **737 SGB kaydı**: 588 oltalama (PH), 149 bankacılık oltalaması (BP).
-- Yeni alan adlarının sayfaları izole konteynerde açılıyor: **1.331 yakalama denemesi, 737 alan adı,
-  140 alan adında canlı ve içerikli sayfa**.
+- 28.11–02.12.2026 arasında **752 SGB kaydı**: 602 oltalama (PH), 150 bankacılık oltalaması (BP).
+- Yeni alan adlarının sayfaları izole konteynerde açılıyor: **1.481 yakalama denemesi, 752 alan adı,
+  153 alan adında canlı ve içerikli sayfa** (02.12.2026 21:30 UTC).
+- Açılamayan sayfaların nedeni ölçülüyor: Tor'dan açılmayan her adres aynı anda Türkiye'den de deneniyor.
+  - Denemelerin %24,4'ünde alan adı artık çözülmüyor, yani kapanmış.
+  - Altyapımızdan kaynaklanan kayıp yalnızca %0,3 (4 deneme).
+  - Ayrıntı: `docs/Toplama altyapısı.md`.
 - İçeriksiz sayfalar canlı sayılmıyor ve 6 saat sonra yeniden deneniyor:
-  - 206 park sayfası (Plesk paneli, "Index of /"), 129 boş sayfa, 80 bot denetimi (yakalama sayısı).
+  - 231 park sayfası (Plesk paneli, "Index of /"), 138 boş sayfa, 88 bot denetimi (yakalama sayısı).
   - Bu sayfalarda alan adı alınmış ama oltalama kiti henüz kurulmamış.
 - Alan adı yaşı **RDAP** ile sorgulanıyor (`analyzers/alan_yasi.py`). Ham yanıtlar SHA-256 özetiyle saklanıyor.
   485 alan adında kayıt ile SGB listesine giriş arası **medyan 2 gün**; %72'si 7 gün içinde listeye girmiş.
@@ -80,7 +87,7 @@ Ayrıntı ve tüm kanıtlar: `docs/Marka tabanı.md`. Durum: 02.12.2026, 18:10 U
   yok; tek çıkış Tor konteyneri. Tor çalışmıyorsa hiçbir sayfa açılmıyor.
 - Her yakalamada ekran görüntüsü, tarayıcının oluşturduğu son HTML ve sunucunun ilk yanıtı kaydediliyor.
   **SHA-256 özeti ve UTC zamanı alındığı anda** konteyner içinde yazılıyor.
-- Ana makine özetleri **yeniden hesaplayıp** konteynerin bildirdiğiyle karşılaştırıyor: **1.331 yakalamanın
+- Ana makine özetleri **yeniden hesaplayıp** konteynerin bildirdiğiyle karşılaştırıyor: **1.481 yakalamanın
   hepsinde uyumlu**.
 - Forma veri girilmiyor, düğmeye basılmıyor, dosya indirilmiyor. Kit log dosyası olabilecek adresler
   (`.txt`, `.log`, `.zip`…) açılmıyor (7545 sayılı Kanun md. 16/4).

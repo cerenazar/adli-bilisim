@@ -50,5 +50,15 @@
       "commons_dosya": "File market logo.png",
       "lisans": "CC BY-SA 4.0"
     }
-  ]
+  ],
+  "tarayici_sayfasi": {
+    "adres": "https://www.file.com.tr/",
+    "son_adres": "https://www.file.com.tr/",
+    "http_durum": 200,
+    "zaman_utc": "2026-12-02T21:34:31Z",
+    "html_sha256": "8a254efccf13f8cbae696d17ff42b0569e8fa3a11630fc938279317f70424b14",
+    "html_bayt": 30764,
+    "imaj": "adli-oltalama-crawler:1.65.2"
+  },
+  "tarayici_elenen_adaylar": []
 }

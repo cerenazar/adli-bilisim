@@ -1,0 +1,17 @@
+{
+  "marka": "hepsijet",
+  "alan": "hepsijet.com",
+  "dosyalar": [],
+  "hatalar": [
+    "tarayici https://www.hepsijet.com/: HTTP 403"
+  ],
+  "tarayici_sayfasi": {
+    "adres": "https://www.hepsijet.com/",
+    "son_adres": "https://www.hepsijet.com/",
+    "http_durum": 403,
+    "zaman_utc": "2026-12-02T21:32:16Z",
+    "html_sha256": "350d5919d39994eb297aee5531ac1e4425935ea2622664e9acef61b7ea4886f6",
+    "html_bayt": 1334,
+    "imaj": "adli-oltalama-crawler:1.65.2"
+  }
+}

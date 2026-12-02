@@ -93,5 +93,15 @@
       "commons_dosya": "HSBC.svg",
       "lisans": "Public domain"
     }
-  ]
+  ],
+  "tarayici_sayfasi": {
+    "adres": "https://www.hsbc.com.tr/",
+    "son_adres": "https://www.hsbc.com.tr/",
+    "http_durum": 200,
+    "zaman_utc": "2026-12-02T21:34:39Z",
+    "html_sha256": "185767e4a31e0d7e71c0e32caefe0a4f6ad504e2d199d3d746cecdf46e5bb373",
+    "html_bayt": 166180,
+    "imaj": "adli-oltalama-crawler:1.65.2"
+  },
+  "tarayici_elenen_adaylar": []
 }

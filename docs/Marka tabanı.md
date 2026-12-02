@@ -14,7 +14,7 @@ Kapsam ölçümü: `uv run python -m eval.marka_kapsami` (sonuç: `eval/sonuclar
 | Resmî alan adı | 57 kurumun hepsinde; toplam **72 alan adı** | İki bağımsız otomatik kontrol, insan onayı: aşağıda |
 | Logo | **46 kurum, 83 logo**; insan seçti | `markalar.yaml` → `logolar`; kaynak, UTC, SHA-256: `brands/logolar/<id>/kaynak.json` |
 | Anahtar sözcük | 57 kurumun hepsinde | Türkçe karakterli ve ASCII yazımlar; gündelik anlamı da olan sözcükler ayrı (`zayif_sozcukler`) |
-| Listenin her gün otomatik taranması | 2 saatte bir (launchd) | `uv run python -m eval.altyapi_ozeti`: 01.12'de 6, 02.12'de 7 çalışma; 1.331 yakalamanın hepsinde delil bütünlüğü doğrulandı |
+| Listenin her gün otomatik taranması | 2 saatte bir (launchd) | `uv run python -m eval.altyapi_ozeti`: 01.12'de 6, 02.12'de 8 çalışma; 1.481 yakalamanın hepsinde delil bütünlüğü doğrulandı. Yakalanamayan sayfaların yalnızca %0,3'ü altyapı kaynaklı |
 
 ### Resmî alan adlarının doğrulanması
 Bir alan adının "resmî" sayılması için üç adım var:
@@ -83,10 +83,11 @@ tanımak; markasız dolandırıcılık bu projenin kapsamı dışında.
 
 ## Bilinen sınırlılıklar
 - **Logo:**
-  - 11 kurumda asıl logo seçilmedi. 7'sinin adayı var (Turkcell, Amazon, TÜVTÜRK, FİLE, HSBC, Boyner, OKX).
-  - HGS, Sahibinden, HepsiJet ve Superonline'ın sitesi bot korumalı ve Wikimedia Commons'ta logoları yok; logo
-    tarayıcıyla kaydedilecek.
-  - Turkcell için Commons'ta yalnızca "Turkcell Kuzey Kıbrıs" logosu var; asıl logo bu değil.
+  - 11 kurumda asıl logo seçilmedi. 9'unun adayı var: HGS, Turkcell, Superonline, Amazon, TÜVTÜRK, FİLE, HSBC,
+    Boyner, OKX. HGS, Turkcell ve Superonline'ınki gerçek tarayıcıyla resmî sitelerinden alındı (02.12.2026).
+  - Sahibinden ve HepsiJet'in sitesi tarayıcıyı da bot denetimiyle durduruyor ve Wikimedia Commons'ta logoları
+    yok. Logoları elle kaydedilecek (`--elle`).
+  - Turkcell için Commons'taki aday asıl logo değil; resmî sitedeki adaylar seçilmeli.
 - **Taslak etiketler:** Sayfa sayılarındaki kurum bilgisi kısmen ajan taslak etiketlerine dayanıyor; insan
   gözden geçirmesi sürüyor. Örneğin `hsbcau.jrni.com` HSBC'nin meşru randevu platformu olabilir.
 
@@ -99,7 +100,8 @@ tanımak; markasız dolandırıcılık bu projenin kapsamı dışında.
    - `uv run python -m brands.onay_listesi_uret`
    - insan onayı.
 3. Logo:
-   - `uv run python -m brands.logo_topla --marka <id>`, gerekirse `--commons <id> "File:..."` ya da
-     `--elle <id> <dosya> <kaynak_url>`.
+   - `uv run python -m brands.logo_topla --marka <id>`.
+   - Sayfa düz istekle boş geliyorsa `--tarayici --marka <id>` (gerçek tarayıcı, Docker).
+   - Gerekirse `--commons <id> "File:..."` ya da `--elle <id> <dosya> <kaynak_url>`.
    - Seçim `brands/logolar/secim.html` sayfasından yapılır; seçilen kodlar `logolar` alanına yazılır.
 4. Kapsam yeniden ölçülür: `uv run python -m eval.marka_kapsami`.

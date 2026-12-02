@@ -3,6 +3,10 @@
 Her markanın ilk resmî alan adının ana sayfası açılır ve logo adayları çıkarılır:
   - adında, alt metninde, class/id'sinde "logo" geçen <img> ve satır içi <svg>
   - apple-touch-icon (genelde 180x180 PNG), og:image, favicon
+JavaScript'le oluşan ya da düz isteğe boş dönen ana sayfalar için `--tarayici`: sayfa, sayfa yakalayıcının
+Docker imajındaki gerçek tarayıcıyla açılır (Tor'suz; resmî site). class/id'sinde "logo" geçen öğelerin CSS arka
+plan görselleri de aday sayılır (HGS'nin logosu böyle). Yeniden toplama önceki adayları silmez; aynı içerik iki
+kez eklenmez.
 Ek kaynak: Wikidata. Kurum, resmî web sitesi (P856) alan adımızla birebir eşleşen öğe olarak bulunur
 (adla arama yapılmaz, yanlış eşleşme riski düşük) ve logosu (P154) Wikimedia Commons'tan lisans bilgisiyle
 indirilir. Wikidata'da da hata olabilir (02.12.2026: PTT'nin P154 değeri bir fotoğraf); seçimi insan yapar.
@@ -22,6 +26,7 @@ import argparse
 import hashlib
 import json
 import re
+import subprocess
 import time
 import urllib.error
 import urllib.parse
@@ -33,6 +38,8 @@ from urllib.parse import urljoin, urlsplit
 import truststore
 import yaml
 from bs4 import BeautifulSoup
+
+from analyzers.url import PSL
 
 truststore.inject_into_ssl()
 
@@ -165,7 +172,7 @@ def _commons(url: str) -> tuple[int, str, str, bytes]:
 def topla(marka: dict) -> dict:
     alan = marka["resmi_alan_adlari"][0]
     hedef = LOGOLAR / marka["id"]
-    rapor = {"marka": marka["id"], "alan": alan, "dosyalar": [], "hatalar": []}
+    rapor = {"marka": marka["id"], "alan": alan, "dosyalar": _mevcut(hedef), "hatalar": []}
     sayfa = None
     for aday_url in (f"https://{alan}/", f"https://www.{alan}/"):
         try:
@@ -194,8 +201,17 @@ def topla(marka: dict) -> dict:
     liste += [("wikidata_p154", w["url"]) for w in wd if w.get("url")]
     if not liste:
         return rapor
+    _indir(liste, svgler, sayfa[0] if sayfa else None, hedef, rapor)
+    return rapor
+
+
+def _indir(liste: list[tuple[str, str]], svgler: list, taban: str | None, hedef: Path, rapor: dict) -> None:
+    """Adayları indirip `rapor["dosyalar"]`a ekler ve kaynak.json'u yazar. Numaralandırma mevcut dosyalardan
+    devam eder; aynı içerik (SHA-256) zaten kayıtlıysa yeniden eklenmez, böylece önceki seçim kodları korunur."""
     hedef.mkdir(parents=True, exist_ok=True)
-    for n, (tur, adres) in enumerate(liste, 1):
+    kayitli = {d["sha256"] for d in rapor["dosyalar"]}
+    for tur, adres in liste:
+        n = len(rapor["dosyalar"]) + 1
         zaman = datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ")
         if adres.startswith("satir_ici_svg:"):
             veri, icerik = str(svgler[int(adres.split(":")[1])]).encode("utf-8"), "image/svg+xml"
@@ -210,14 +226,91 @@ def topla(marka: dict) -> dict:
                 rapor["hatalar"].append(f"{adres}: HTTP {durum} {icerik}"[:200])
                 continue
             kaynak = adres
+        ozet = hashlib.sha256(veri).hexdigest()
+        if ozet in kayitli:
+            continue
+        kayitli.add(ozet)
         uzanti = UZANTI.get(icerik) or Path(urlsplit(adres).path).suffix.lstrip(".").lower() or "bin"
         ad = f"{n:02d}_{tur}.{uzanti}"
         (hedef / ad).write_bytes(veri)
         rapor["dosyalar"].append({"dosya": ad, "tur": tur, "kaynak": kaynak, "indirme_utc": zaman,
-                                  "sha256": hashlib.sha256(veri).hexdigest(), "bayt": len(veri),
-                                  "icerik_turu": icerik})
+                                  "sha256": ozet, "bayt": len(veri), "icerik_turu": icerik})
         time.sleep(0.5)
     (hedef / "kaynak.json").write_text(json.dumps(rapor, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+def _mevcut(hedef: Path) -> list[dict]:
+    """Önceden kayda geçmiş adaylar (Commons, elle, tarayıcı): yeniden toplamada silinmez."""
+    yol = hedef / "kaynak.json"
+    return json.loads(yol.read_text(encoding="utf-8"))["dosyalar"] if yol.exists() else []
+
+
+# Resmî sitenin ana sayfasını gerçek tarayıcıyla açan betik. Sayfa yakalayıcının Docker imajında çalışır,
+# internete açık ağda ve Tor'suz (resmî site oltalama sayfası değildir). Yalnızca HTML yazılır.
+TARAYICI_BETIGI = """
+import asyncio, json, sys
+from playwright.async_api import async_playwright
+JS = "() => [...document.querySelectorAll('[class*=logo i],[id*=logo i]')].map(e => getComputedStyle(e).backgroundImage).filter(b => b && b.startsWith('url(')).map(b => b.slice(5, -2))"
+async def main():
+    async with async_playwright() as pw:
+        b = await pw.chromium.launch(headless=True)
+        c = await b.new_context(locale="tr-TR", viewport={"width": 1366, "height": 900}, user_agent=sys.argv[2])
+        p = await c.new_page()
+        r = await p.goto(sys.argv[1], wait_until="domcontentloaded", timeout=45000)
+        await p.wait_for_timeout(6000)
+        open("/out/sayfa.html", "w", encoding="utf-8").write(await p.content())
+        # class/id'sinde "logo" geçen öğelerin CSS arka plan görselleri (logo <img> değil CSS'te olabilir)
+        css = await p.evaluate(JS)
+        open("/out/css_logolar.json", "w").write(json.dumps(sorted(set(css))))
+        print(r.status if r else 0, p.url)
+        await b.close()
+asyncio.run(main())
+"""
+TARAYICI_IMAJI = "adli-oltalama-crawler:1.65.2"
+TARAYICI_AGI = "adli-net"
+
+
+def tarayici_ile_topla(marka: dict) -> dict:
+    """Düz istekle boş ya da JavaScript'le oluşan ana sayfalar için: sayfa gerçek tarayıcıda açılır, oluşan
+    HTML'den aynı kurallarla logo adayları çıkarılır. Adaylar mevcut kayda eklenir; oluşturulan HTML'nin
+    SHA-256 özeti ve UTC zamanı kaynak.json'a yazılır."""
+    alan = marka["resmi_alan_adlari"][0]
+    hedef = LOGOLAR / marka["id"]
+    rapor = {"marka": marka["id"], "alan": alan, "dosyalar": _mevcut(hedef), "hatalar": []}
+    yol = hedef / "kaynak.json"
+    if yol.exists():
+        eski = json.loads(yol.read_text(encoding="utf-8"))
+        rapor = {**eski, "dosyalar": rapor["dosyalar"], "hatalar": eski.get("hatalar", [])}
+    gecici = KLASOR.parent / "data" / "resmi_sayfa" / marka["id"]  # Docker'ın görebildiği proje klasörü
+    gecici.mkdir(parents=True, exist_ok=True)
+    gecici.chmod(0o777)
+    (gecici / "betik.py").write_text(TARAYICI_BETIGI, encoding="utf-8")
+    url = f"https://{alan}/" if PSL(alan).subdomain else f"https://www.{alan}/"  # hgs.ptt.gov.tr olduğu gibi
+    zaman = datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ")
+    c = subprocess.run(["docker", "run", "--rm", "--network", TARAYICI_AGI, "--cap-drop=ALL",
+                        "--security-opt", "no-new-privileges", "-v", f"{gecici}:/out", TARAYICI_IMAJI,
+                        "python", "/out/betik.py", url, UA], capture_output=True, text=True, timeout=120)
+    html_yolu = gecici / "sayfa.html"
+    if c.returncode != 0 or not html_yolu.exists():
+        rapor["hatalar"].append(f"tarayici {url}: {(c.stderr or c.stdout).strip().splitlines()[-1:]}"[:200])
+        return rapor
+    durum, son = c.stdout.strip().split(" ", 1)
+    html = html_yolu.read_bytes()
+    rapor["tarayici_sayfasi"] = {"adres": url, "son_adres": son, "http_durum": int(durum), "zaman_utc": zaman,
+                                 "html_sha256": hashlib.sha256(html).hexdigest(), "html_bayt": len(html),
+                                 "imaj": TARAYICI_IMAJI}
+    if int(durum) >= 400:
+        rapor["hatalar"].append(f"tarayici {url}: HTTP {durum}")
+        yol.parent.mkdir(parents=True, exist_ok=True)
+        yol.write_text(json.dumps(rapor, ensure_ascii=False, indent=2), encoding="utf-8")
+        return rapor
+    sozcukler = marka["anahtar_sozcukler"] + [marka["ad"]] + [a.split(".")[0] for a in marka["resmi_alan_adlari"]]
+    liste, soup, rapor["tarayici_elenen_adaylar"] = adaylar(html, son, sozcukler)
+    css_yolu = gecici / "css_logolar.json"
+    css = json.loads(css_yolu.read_text(encoding="utf-8")) if css_yolu.exists() else []
+    liste = [(f"tarayici_{t}", a) for t, a in liste[:EN_FAZLA_ADAY]]
+    liste += [("tarayici_css_logo", a) for a in css[:EN_FAZLA_ADAY] if a.startswith("http")]
+    _indir(liste, soup.find_all("svg"), son, hedef, rapor)
     return rapor
 
 
@@ -335,6 +428,8 @@ def main() -> None:
     p.add_argument("--elle", nargs=3, metavar=("MARKA", "DOSYA", "KAYNAK_URL"),
                    help="tarayıcıyla kaydedilmiş bir logoyu kayda geçir")
     p.add_argument("--sayfa", action="store_true", help="yalnızca seçim sayfasını yeniden üret")
+    p.add_argument("--tarayici", action="store_true",
+                   help="ana sayfayı gerçek tarayıcıda (Docker) aç; JavaScript'le oluşan sayfalar için")
     p.add_argument("--commons", nargs=2, metavar=("MARKA", "DOSYA_BASLIGI"),
                    help='Wikimedia Commons dosyasını aday olarak ekle, ör. amazon "File:Amazon logo.svg"')
     a = p.parse_args()
@@ -349,8 +444,8 @@ def main() -> None:
         hedefler = [m for m in markalar if not a.marka or m["id"] in a.marka]
         basarili = 0
         for m in hedefler:
-            r = topla(m)
-            logolu = [d for d in r["dosyalar"] if d["tur"] in ("img_logo", "svg_logo", "wikidata_p154")]
+            r = tarayici_ile_topla(m) if a.tarayici else topla(m)
+            logolu = [d for d in r["dosyalar"] if d["tur"].removeprefix("tarayici_") in ("img_logo", "svg_logo", "wikidata_p154")]
             basarili += bool(r["dosyalar"])
             print(f"{m['id']:<12} {len(r['dosyalar'])} dosya ({len(logolu)} logo adayı)"
                   + (f"  HATA: {r['hatalar'][0]}" if not r["dosyalar"] and r["hatalar"] else ""))

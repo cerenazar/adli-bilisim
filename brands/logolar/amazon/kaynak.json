@@ -11,7 +11,78 @@
       "sha256": "60a60cfd55864e76a5fec5c851ca9898363bac5027e081b9ce6c4a4325fd197a",
       "bayt": 5530,
       "icerik_turu": "image/svg+xml"
+    },
+    {
+      "dosya": "02_tarayici_img_logo.png",
+      "tur": "tarayici_img_logo",
+      "kaynak": "https://m.media-amazon.com/images/I/31tsHaxKuuL._AIweblab1431263,T1_SF1065,132_QL80_._FMpng_.png?aicid=homepage-card-logo",
+      "indirme_utc": "2026-12-02T21:34:18Z",
+      "sha256": "a04112aa93bc791e636da220619a480b25f5387f20cf6753f286b3a90c1bfeda",
+      "bayt": 8633,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "03_tarayici_favicon.ico",
+      "tur": "tarayici_favicon",
+      "kaynak": "https://www.amazon.com.tr/favicon.ico",
+      "indirme_utc": "2026-12-02T21:34:19Z",
+      "sha256": "5866636f18764cd66366ae6eb682e972b4eae1771512cd76b304b6dd3c0f1d2d",
+      "bayt": 15086,
+      "icerik_turu": "image/x-icon"
+    },
+    {
+      "dosya": "04_tarayici_og_image.jpg",
+      "tur": "tarayici_og_image",
+      "kaynak": "https://m.media-amazon.com/images/I/51lgaj0hgoL.jpg",
+      "indirme_utc": "2026-12-02T21:34:20Z",
+      "sha256": "e27bad83b6dbc97abba63ea0630622079db4191277fdd41e26d99238f4226e33",
+      "bayt": 36769,
+      "icerik_turu": "image/jpeg"
+    },
+    {
+      "dosya": "05_tarayici_css_logo.png",
+      "tur": "tarayici_css_logo",
+      "kaynak": "https://m.media-amazon.com/images/G/41/gno/sprites/nav-sprite-global-1x-reorg-privacy._CB546775804_.png",
+      "indirme_utc": "2026-12-02T21:34:20Z",
+      "sha256": "903b27a296b7bc4aaa65573259cb5c72725d92224c336c1b10877deda2359ea1",
+      "bayt": 20786,
+      "icerik_turu": "image/png"
     }
   ],
-  "hatalar": []
+  "hatalar": [],
+  "tarayici_sayfasi": {
+    "adres": "https://www.amazon.com.tr/",
+    "son_adres": "https://www.amazon.com.tr/",
+    "http_durum": 202,
+    "zaman_utc": "2026-12-02T21:34:11Z",
+    "html_sha256": "7896e9dc2c142a7104454ce3c02d88194bb077f392f875d8a5607dd2eeffa5c0",
+    "html_bayt": 1797748,
+    "imaj": "adli-oltalama-crawler:1.65.2"
+  },
+  "tarayici_elenen_adaylar": [
+    {
+      "adres": "https://m.media-amazon.com/images/I/51MmCnV9ZrL._AIweblab1431263,T1_SF1065,132_QL80_._FMpng_.png?aicid=homepage-card-logo",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://m.media-amazon.com/images/I/615869OAZbL._AIweblab1431263,T1_SF1086,132_QL80_._FMpng_.png?aicid=homepage-card-logo",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://m.media-amazon.com/images/I/41S9S4tvgvL._AIweblab1431263,T1_SF1065,132_QL80_._FMpng_.png?aicid=homepage-card-logo",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://m.media-amazon.com/images/I/31aVHSnAroL._AIweblab1431263,T1_SF1065,132_QL80_._FMpng_.png?aicid=homepage-card-logo",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://m.media-amazon.com/images/I/21Ey+Q3Q5AL._AIweblab1431263,T1_SF144,144_QL80_._FMpng_.png?aicid=homepage-card-logo",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://m.media-amazon.com/images/I/31kzVQD8PcL._AIweblab1431263,T1_SF1065,132_QL80_._FMpng_.png?aicid=homepage-card-logo",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    }
+  ]
 }

@@ -1,0 +1,26 @@
+{
+  "marka": "sahibinden",
+  "alan": "sahibinden.com",
+  "dosyalar": [
+    {
+      "dosya": "01_tarayici_favicon.ico",
+      "tur": "tarayici_favicon",
+      "kaynak": "https://www.sahibinden.com/favicon.ico",
+      "indirme_utc": "2026-12-02T21:32:14Z",
+      "sha256": "62e10d5a188c6a3abe53cf5596a1d2e3b0ff95b32967920f6623f2de1c81e8c6",
+      "bayt": 15086,
+      "icerik_turu": "image/x-icon"
+    }
+  ],
+  "hatalar": [],
+  "tarayici_sayfasi": {
+    "adres": "https://www.sahibinden.com/",
+    "son_adres": "https://www.sahibinden.com/cs/tloading?returnUrl=https%3A%2F%2Fwww.sahibinden.com",
+    "http_durum": 200,
+    "zaman_utc": "2026-12-02T21:32:06Z",
+    "html_sha256": "521d3099b1741ced966c546505d86bc0503af037b474d5fde5da19fd97247869",
+    "html_bayt": 10301,
+    "imaj": "adli-oltalama-crawler:1.65.2"
+  },
+  "tarayici_elenen_adaylar": []
+}

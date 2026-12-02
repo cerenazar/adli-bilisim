@@ -46,6 +46,15 @@
       "sha256": "391b59eed933a4fe58471f979092476bc379a11c7914c6329dc3cc3d81cb06e5",
       "bayt": 488166,
       "icerik_turu": "image/jpeg"
+    },
+    {
+      "dosya": "06_tarayici_img_logo.png",
+      "tur": "tarayici_img_logo",
+      "kaynak": "https://cdn.cookielaw.org/logos/042427e1-6daf-414d-acf5-3b45f761f7a2/d2c9e9bb-552b-4186-b04a-7f7815115927/6597e0b4-0f7e-4125-9c41-769586a6155e/boyner-logo.png",
+      "indirme_utc": "2026-12-02T21:35:06Z",
+      "sha256": "568daa6ce5a7e6b71f9f06342f594bf45300d2fd4ce015741c12d52376019d0d",
+      "bayt": 15419,
+      "icerik_turu": "image/png"
     }
   ],
   "hatalar": [],
@@ -58,6 +67,21 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Boyner_Logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "commons_dosya": "Boyner Logo.jpg",
       "lisans": "Public domain"
+    }
+  ],
+  "tarayici_sayfasi": {
+    "adres": "https://www.boyner.com.tr/",
+    "son_adres": "https://www.boyner.com.tr/",
+    "http_durum": 200,
+    "zaman_utc": "2026-12-02T21:34:59Z",
+    "html_sha256": "e27bff22372f8ad74e4b864a4421c490c0737aeb2a46cfb66a0e78969583bd8e",
+    "html_bayt": 745580,
+    "imaj": "adli-oltalama-crawler:1.65.2"
+  },
+  "tarayici_elenen_adaylar": [
+    {
+      "adres": "https://cdn.cookielaw.org/logos/static/powered_by_logo.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
     }
   ]
 }

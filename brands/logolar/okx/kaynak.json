@@ -28,6 +28,15 @@
       "sha256": "ce39319d952e827978c831cacf95bb4eee655aa4c255d3ef07d9140e5b71e004",
       "bayt": 39124,
       "icerik_turu": "image/jpeg"
+    },
+    {
+      "dosya": "04_tarayici_css_logo.png",
+      "tur": "tarayici_css_logo",
+      "kaynak": "https://static.okx.ac/cdn/assets/imgs/221/187957948BD02D97.png",
+      "indirme_utc": "2026-12-02T21:35:17Z",
+      "sha256": "272ae70c22d0c8550df22acbddbaf6838ca9706facd5bd08e95819e2dfefc565",
+      "bayt": 480,
+      "icerik_turu": "image/png"
     }
   ],
   "hatalar": [],
@@ -58,5 +67,64 @@
       "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
     }
   ],
-  "wikidata": []
+  "wikidata": [],
+  "tarayici_sayfasi": {
+    "adres": "https://www.okx.com/",
+    "son_adres": "https://www.okx.com/",
+    "http_durum": 200,
+    "zaman_utc": "2026-12-02T21:35:09Z",
+    "html_sha256": "84d66c6c5889a2d0357d51c8985410bbfe6b4d7cde0a809ba7e3dd7d6aa8fdbe",
+    "html_bayt": 111832,
+    "imaj": "adli-oltalama-crawler:1.65.2"
+  },
+  "tarayici_elenen_adaylar": [
+    {
+      "adres": "https://static.okx.ac/cdn/assets/imgs/236/DD7AC9432E675714.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://static.okx.ac/cdn/assets/imgs/2210/499A92F3657A52EC.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://static.okx.ac/cdn/assets/imgs/2210/6279B178FADAFCC5.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://static.okx.ac/cdn/assets/imgs/236/DD7AC9432E675714.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://static.okx.ac/cdn/assets/imgs/2210/499A92F3657A52EC.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://static.okx.ac/cdn/assets/imgs/2210/6279B178FADAFCC5.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://static.okx.ac/cdn/oksupport/asset/currency/icon/btc20230419112752.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://static.okx.ac/cdn/oksupport/asset/currency/icon/eth20230419112854.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://static.okx.ac/cdn/oksupport/asset/currency/icon/usdt20250820172730.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://static.okx.ac/cdn/oksupport/asset/currency/icon/xrp20230419113140.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://static.okx.ac/cdn/oksupport/asset/currency/icon/sol20230419112951.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://static.okx.ac/cdn/oksupport/asset/currency/icon/ltc20230419112918.png",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    }
+  ]
 }

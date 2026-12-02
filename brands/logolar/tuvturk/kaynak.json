@@ -91,5 +91,64 @@
       "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
     }
   ],
-  "wikidata": []
+  "wikidata": [],
+  "tarayici_sayfasi": {
+    "adres": "https://www.tuvturk.com.tr/",
+    "son_adres": "https://www.tuvturk.com.tr/",
+    "http_durum": 200,
+    "zaman_utc": "2026-12-02T21:34:22Z",
+    "html_sha256": "e749d845f6a7b867306d3eaa8ca44763eb757291773bc5dbc652866e0f99d61a",
+    "html_bayt": 237258,
+    "imaj": "adli-oltalama-crawler:1.65.2"
+  },
+  "tarayici_elenen_adaylar": [
+    {
+      "adres": "https://www.tuvturk.com.tr/_next/static/media/search1.93ab314c.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.tuvturk.com.tr/_next/static/media/search1.93ab314c.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.tuvturk.com.tr/_next/static/media/step-by-step.0cdb99b9.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.tuvturk.com.tr/_next/static/media/step-by-step.0cdb99b9.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.tuvturk.com.tr/_next/static/media/pluse-minus.4dfa19e0.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.tuvturk.com.tr/_next/static/media/pluse-minus.4dfa19e0.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.tuvturk.com.tr/_next/static/media/location.65214f0a.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.tuvturk.com.tr/_next/static/media/location.65214f0a.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.tuvturk.com.tr/_next/static/media/report.5a2a249b.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.tuvturk.com.tr/_next/static/media/report.5a2a249b.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.tuvturk.com.tr/_next/static/media/car.02e8b803.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://www.tuvturk.com.tr/_next/static/media/car.02e8b803.svg",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    }
+  ]
 }

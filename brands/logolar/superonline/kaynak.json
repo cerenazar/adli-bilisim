@@ -1,0 +1,56 @@
+{
+  "marka": "superonline",
+  "alan": "superonline.net",
+  "dosyalar": [
+    {
+      "dosya": "01_tarayici_img_logo.png",
+      "tur": "tarayici_img_logo",
+      "kaynak": "https://s.superonline.net/SiteAssets/Redesign/Superonline_2026_yeni_logo.png?v=20260308032141?20261202_04",
+      "indirme_utc": "2026-12-02T21:32:31Z",
+      "sha256": "ed55e2d4b61231453ab48381d7ce187059b03e7dbe8a0d0d8265b38005c9944e",
+      "bayt": 7356,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "02_tarayici_favicon.png",
+      "tur": "tarayici_favicon",
+      "kaynak": "https://s.superonline.net/SiteAssets/img/favicon.png?v=20261202_04",
+      "indirme_utc": "2026-12-02T21:32:32Z",
+      "sha256": "97258c585b4791daba900dc5f468a9f4e9bd46b512604fe5d95ccab7f35731dd",
+      "bayt": 389,
+      "icerik_turu": "image/png"
+    }
+  ],
+  "hatalar": [],
+  "tarayici_sayfasi": {
+    "adres": "https://www.superonline.net/",
+    "son_adres": "https://www.superonline.net/",
+    "http_durum": 200,
+    "zaman_utc": "2026-12-02T21:33:27Z",
+    "html_sha256": "f1df13cadc99a9208e366d73807065afd811fdb15e7093421ea925b4162c8201",
+    "html_bayt": 917352,
+    "imaj": "adli-oltalama-crawler:1.65.2"
+  },
+  "tarayici_elenen_adaylar": [
+    {
+      "adres": "https://s.superonline.net/SiteAssets/Redesign/5GLogoPromo.png?20261202_04",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://s.superonline.net/SiteAssets/Redesign/social.x.logo.svg?v=20240122214241?20261202_04",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://s.superonline.net/SiteAssets/Redesign/social.facebook.logo.svg?v=20240122214241?20261202_04",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://s.superonline.net/SiteAssets/Redesign/social.insta.logo.svg?v=20240122214241?20261202_04",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://s.superonline.net/SiteAssets/Redesign/social.youtube.logo.svg?v=20240122214241?20261202_04",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "gunluk": [
+    {
+      "gun": "2026-12-01",
+      "toplayici_calisma": 6,
+      "yeni_sgb_kaydi": 515,
+      "yakalama_denemesi": 463,
+      "canli": 98,
+      "butunluk_ok": 463,
+      "nedenler": {
+        "zaman_asimi": 66,
+        "canli": 98,
+        "park": 61,
+        "http_hata": 79,
+        "olculmedi": 84,
+        "engel": 8,
+        "bos": 18,
+        "gizleme": 3,
+        "dns_yok": 46
+      }
+    },
+    {
+      "gun": "2026-12-02",
+      "toplayici_calisma": 8,
+      "yeni_sgb_kaydi": 237,
+      "yakalama_denemesi": 1018,
+      "canli": 55,
+      "butunluk_ok": 1018,
+      "nedenler": {
+        "engel": 80,
+        "http_hata": 126,
+        "dns_yok": 315,
+        "park": 170,
+        "zaman_asimi": 138,
+        "canli": 55,
+        "bos": 120,
+        "gizleme": 5,
+        "tr_engel": 5,
+        "tor_erisemedi": 4
+      }
+    }
+  ],
+  "toplam_deneme": 1481,
+  "nedenler": {
+    "zaman_asimi": 204,
+    "canli": 153,
+    "park": 231,
+    "http_hata": 205,
+    "olculmedi": 84,
+    "engel": 88,
+    "bos": 138,
+    "gizleme": 8,
+    "dns_yok": 361,
+    "tr_engel": 5,
+    "tor_erisemedi": 4
+  },
+  "neden_aciklamalari": {
+    "canli": "Canlı oltalama sayfası yakalandı",
+    "dns_yok": "Alan adı çözülmüyor (DNS kaydı yok: alan adı kapatılmış ya da askıya alınmış)",
+    "tr_engel": "Yalnızca Türkiye ISS engel sayfası yanıt veriyor; Tor üzerinden açılmadı",
+    "zaman_asimi": "Sunucu yanıt vermedi (zaman aşımı, boş yanıt, bağlantı reddi)",
+    "http_hata": "Sunucu hata kodu döndü (HTTP 4xx/5xx)",
+    "park": "Park/varsayılan sayfa (kit kurulmamış ya da kaldırılmış)",
+    "bos": "Boş sayfa",
+    "engel": "Bot denetimi sayfası (Cloudflare vb.)",
+    "gizleme": "Meşru bir siteye yönlendirildi (gizleme)",
+    "tor_erisemedi": "Türkiye'den açılıyor ama Tor üzerinden açılamadı (altyapı kaynaklı)",
+    "olculmedi": "Sayfa açılamadı; neden ölçülmedi (Türkiye erişim denemesi eklenmeden önceki yakalamalar)"
+  },
+  "sgb_kaydi": 752
+}

@@ -57,7 +57,7 @@ kuralları).
 **Delil bütünlüğü:**
 - Özetler, dosyalar diske yazıldığı anda konteyner içinde alınır.
 - Ana makine her dosyanın özetini **yeniden hesaplar** ve konteynerin bildirdiğiyle karşılaştırır
-  (`sayfa_yakalama.butunluk_ok`). 02.12.2026 itibarıyla 1.331/1.331 yakalamada uyumlu.
+  (`sayfa_yakalama.butunluk_ok`). 02.12.2026 21:30 UTC itibarıyla 1.481/1.481 yakalamada uyumlu.
 
 **Canlı sayılma kuralları:**
 - **Gizleme (cloaking):** Bilinen meşru bir siteye (google.com, markanın resmî sitesi) yönlenen ziyaret, oltalama
@@ -66,6 +66,29 @@ kuralları).
 - **İçeriksiz sayfa:** boş DOM, park sayfası (Plesk, "Index of /", "domain for sale") ve bot denetimi ("Just a
   moment") canlı sayılmaz. 6 saat arayla en çok 3 kez denenir; kit sonradan kurulabilir.
 - **Kilit:** aynı anda iki yakalama çalışmaz (dosya kilidi).
+
+**Yakalanamayan sayfaların nedeni** (`eval/altyapi_ozeti.py`):
+- Tor üzerinden açılamayan her adres için aynı anda Türkiye'den de bir deneme yapılıyor (`tr_erisim.json`).
+- Böylece sayfanın açılmamasının nedeni ayrılabiliyor: alan adı kapanmış mı, yoksa sorun bizim altyapımızda mı?
+
+| Sonuç (02.12.2026 21:30 UTC, 1.481 deneme) | Deneme | Oran |
+|---|---|---|
+| Canlı oltalama sayfası yakalandı | 153 | %10,3 |
+| Alan adı çözülmüyor (DNS kaydı yok: kapatılmış ya da askıya alınmış) | 361 | %24,4 |
+| Park/varsayılan sayfa | 231 | %15,6 |
+| Sunucu yanıt vermedi (zaman aşımı, boş yanıt, bağlantı reddi) | 204 | %13,8 |
+| Sunucu hata kodu döndü (HTTP 4xx/5xx) | 205 | %13,8 |
+| Boş sayfa | 138 | %9,3 |
+| Bot denetimi sayfası | 88 | %5,9 |
+| Meşru siteye yönlendirme (gizleme) | 8 | %0,5 |
+| Türkiye'den yalnızca ISS engel sayfası yanıt veriyor | 5 | %0,3 |
+| **Türkiye'den açılıyor ama Tor'dan açılmadı (altyapı kaynaklı)** | **4** | **%0,3** |
+| Neden ölçülmedi (Türkiye denemesi eklenmeden önceki ilk yakalamalar) | 84 | %5,7 |
+
+- Yorum: sayfaların çoğu oltalama sitesinin kendisinden dolayı yakalanamıyor (kapanmış, kurulmamış, yanıt
+  vermiyor). Altyapıdan kaynaklanan kayıp %0,3.
+- Altyapı kaynaklı 4 denemenin 3'ü aynı dinamik DNS hizmetinde (my-homeip.com): bu hizmet Tor çıkış düğümlerini
+  engelliyor olabilir (doğrulanmadı).
 
 ## 3. Alan adı yaşı (`analyzers/alan_yasi.py`)
 - RDAP: WHOIS'in yerini alan, JSON döndüren resmî protokol. Sunucu adresi IANA önyükleme dosyasından alınır.
@@ -87,3 +110,4 @@ kuralları).
 - `tests/test_sgb.py`: artımlı çekme, 429 geri çekilmesi, bozuk yanıtın delil olarak saklanması.
 - `tests/test_crawler_run.py`: aday seçimi, riskli uzantılar, 6 saat/3 deneme kuralı, gizleme, içeriksiz sayfa.
 - `tests/test_alan_yasi.py`: RDAP sorgusu, ham yanıt özeti, paylaşımlı alanların atlanması.
+- `tests/test_altyapi_ozeti.py`: yakalanamama nedeninin Türkiye erişim denemesiyle ayrılması.

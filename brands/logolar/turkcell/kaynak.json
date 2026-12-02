@@ -11,7 +11,112 @@
       "sha256": "f65e6f4bc9ef8d510d4768f4ac2ba0a97b21f0d47a91b75d270fac61de38280d",
       "bayt": 13560,
       "icerik_turu": "image/gif"
+    },
+    {
+      "dosya": "02_tarayici_img_logo.png",
+      "tur": "tarayici_img_logo",
+      "kaynak": "https://ffo3gv1cf3ir.merlincdn.net/SiteAssets/Bireysel/Navigasyon/turkcell-logo.png?20261202_03-173222",
+      "indirme_utc": "2026-12-02T21:32:02Z",
+      "sha256": "fc1f830b9a7c3a176aec3b7bd5f95b69ee9626597d384fe32de72ebd15b209a0",
+      "bayt": 2560,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "03_tarayici_img_logo.png",
+      "tur": "tarayici_img_logo",
+      "kaynak": "https://ffo3gv1cf3ir.merlincdn.net/SiteAssets/Kategori/menu/sol-logo-2026.png?20261202_03-173222",
+      "indirme_utc": "2026-12-02T21:32:02Z",
+      "sha256": "4fdd002ba7bc071102fd5668615cb383224252e036102fc19ee07279993946e1",
+      "bayt": 3216,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "04_tarayici_img_logo.png",
+      "tur": "tarayici_img_logo",
+      "kaynak": "https://ffo3gv1cf3ir.merlincdn.net/SiteAssets/Kategori/menu/paycell_logo2.png?20261202_03-173222",
+      "indirme_utc": "2026-12-02T21:32:03Z",
+      "sha256": "4fb00b4677fdfc481bdc484e22c81458cc46e3002263e1b8e5388e0641c54851",
+      "bayt": 2872,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "05_tarayici_img_logo.png",
+      "tur": "tarayici_img_logo",
+      "kaynak": "https://ffo3gv1cf3ir.merlincdn.net/SiteAssets/Kategori/menu/Global-Bilgi-Logo.png?20261202_03-173222",
+      "indirme_utc": "2026-12-02T21:32:03Z",
+      "sha256": "fcbeba652d58b79b560f391f6829aa3ab7c2019440cdf5e42b38452745e8740b",
+      "bayt": 2378,
+      "icerik_turu": "image/png"
+    },
+    {
+      "dosya": "06_tarayici_svg_logo.svg",
+      "tur": "tarayici_svg_logo",
+      "kaynak": "https://www.turkcell.com.tr/ (satır içi SVG)",
+      "indirme_utc": "2026-12-02T21:32:04Z",
+      "sha256": "30f5a692df7ae0a570a0107aa07216ab231d86e4b1ca6bba7b3911f953f86b8e",
+      "bayt": 296,
+      "icerik_turu": "image/svg+xml"
+    },
+    {
+      "dosya": "07_tarayici_favicon.ico",
+      "tur": "tarayici_favicon",
+      "kaynak": "https://ffo3gv1cf3ir.merlincdn.net/static_lib/assetsv2/common/images/favicon.ico?20261202_03-173222",
+      "indirme_utc": "2026-12-02T21:32:05Z",
+      "sha256": "a5e602b85dcca3719bd8ebef0081963b6e8f839f80144e11e058bbe48d1ea0da",
+      "bayt": 1150,
+      "icerik_turu": "image/x-icon"
     }
   ],
-  "hatalar": []
+  "hatalar": [],
+  "tarayici_sayfasi": {
+    "adres": "https://www.turkcell.com.tr/",
+    "son_adres": "https://www.turkcell.com.tr/",
+    "http_durum": 200,
+    "zaman_utc": "2026-12-02T21:33:18Z",
+    "html_sha256": "a2d500e5ee5fb48936b1d98254e61575714641bea3b5d63792059f8784d26ec5",
+    "html_bayt": 997401,
+    "imaj": "adli-oltalama-crawler:1.65.2"
+  },
+  "tarayici_elenen_adaylar": [
+    {
+      "adres": "https://ffo3gv1cf3ir.merlincdn.net/SiteAssets/Genel/logo/pasaj_logo.svg?20261202_03-173222",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://ffo3gv1cf3ir.merlincdn.net/SiteAssets/Genel/logo/pasaj_logo.svg?20261202_03-173222",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://ffo3gv1cf3ir.merlincdn.net/SiteAssets/Genel/ana-sayfa/assetsv2/tvplus-logo.png?20261202_03-173222",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://ffo3gv1cf3ir.merlincdn.net/SiteAssets/Kategori/menu/fizy-logo.png?20261202_03-173222",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://ffo3gv1cf3ir.merlincdn.net/SiteAssets/Kategori/menu/platinum-logo.png?20261202_03-173222",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://ffo3gv1cf3ir.merlincdn.net/SiteAssets/Kategori/menu/bip-logo.png?20261202_03-173222",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://ffo3gv1cf3ir.merlincdn.net/SiteAssets/Kategori/menu/tv-plus-logo-yeni.png?20261202_03-173222",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://ffo3gv1cf3ir.merlincdn.net/SiteAssets/Kategori/menu/lifebox-logo-v2.png?20261202_03-173222",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://ffo3gv1cf3ir.merlincdn.net/SiteAssets/Kategori/menu/logo_gaming.png?20261202_03-173222",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    },
+    {
+      "adres": "https://ffo3gv1cf3ir.merlincdn.net/SiteAssets/Kategori/menu/gnc-logo.png?20261202_03-173222",
+      "neden": "marka adı yok ve ana sayfa bağlantısı/üst başlık içinde değil"
+    }
+  ]
 }
