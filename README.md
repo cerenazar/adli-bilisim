@@ -23,7 +23,7 @@ uzmanının kararını destekler.
 |---|---|
 | `collector/` | SGB zararlı bağlantılar API'sinden artımlı toplama; ham yanıtlar SHA-256 özetiyle |
 | `crawler/` | İzole Docker + Tor sayfa yakalayıcı (ekran görüntüsü, HTML, köken bilgileri, SHA-256) |
-| `brands/` | Türk marka bilgi tabanı (`markalar.yaml`), alan adı doğrulama, logo toplama, onay listesi |
+| `brands/` | Türk marka bilgi tabanı (`markalar.yaml`), alan adı doğrulama (ön kontrol, Wikidata, gerçek tarayıcı), logo toplama, onay listesi |
 | `analyzers/` | Metin, URL, sayfa modülleri; alan adı yaşı (RDAP) |
 | `messages/` | Mesaj kayıt aracı (otomatik maskeleme), IMC25 aktarımı, açık kaynak alıntıları, sentetik mesajlar |
 | `dataset/` | Üçlü şeması ve eşleştirici |

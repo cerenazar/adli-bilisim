@@ -67,3 +67,15 @@ def test_diger_etiketi_sonradan_eklenen_kuruma_baglanir():
     assert etiket_markasi("diger:koc_rent", taban) == ("koc_rent", False)
     assert etiket_markasi("yok", taban) == (None, True)
     assert etiket_markasi("ptt", taban) == ("ptt", True)
+
+
+def test_tarayici_dogrulama_son_adresin_kurumda_kaldigini_denetler():
+    from brands.tarayici_dogrula import degerlendir
+    marka = {"id": "hgs", "ad": "HGS", "anahtar_sozcukler": ["hgs"], "resmi_alan_adlari": ["hgs.ptt.gov.tr"]}
+    s = degerlendir({"baslik": "HGS - Hızlı Geçiş", "son_url": "https://hgs.ptt.gov.tr/hgs.jsf"}, dict(marka))
+    assert s["baslikta_marka_var"] and s["son_adres_kurumda"]
+    # Aynı kayıtlı alan (ptt.gov.tr) kurum içi sayılır; başka bir siteye yönlenme sayılmaz
+    assert degerlendir({"baslik": "PTT", "son_url": "https://www.ptt.gov.tr/"}, dict(marka))["son_adres_kurumda"]
+    s = degerlendir({"baslik": "HGS Ödeme", "son_url": "https://hgs-odeme.xyz/"}, dict(marka))
+    assert s["baslikta_marka_var"] and not s["son_adres_kurumda"]
+    assert not degerlendir({"hata": "Error: ERR_HTTP2_PROTOCOL_ERROR"}, dict(marka))["son_adres_kurumda"]

@@ -11,7 +11,7 @@ Kapsam ölçümü: `uv run python -m eval.marka_kapsami` (sonuç: `eval/sonuclar
 | Ölçüt (öneri formu, H1) | Durum | Kanıt |
 |---|---|---|
 | En az 15 kurum | **57 kurum** | `brands/markalar.yaml` |
-| Resmî alan adı | 57 kurumun hepsinde; toplam **72 alan adı** | İki bağımsız otomatik kontrol, insan onayı: aşağıda |
+| Resmî alan adı | 57 kurumun hepsinde; toplam **72 alan adı** | Üç otomatik kontrol (ön kontrol, Wikidata, gerçek tarayıcı) ve insan onayı: aşağıda |
 | Logo | **46 kurum, 83 logo**; insan seçti | `markalar.yaml` → `logolar`; kaynak, UTC, SHA-256: `brands/logolar/<id>/kaynak.json` |
 | Anahtar sözcük | 57 kurumun hepsinde | Türkçe karakterli ve ASCII yazımlar; gündelik anlamı da olan sözcükler ayrı (`zayif_sozcukler`) |
 | Listenin her gün otomatik taranması | 2 saatte bir (launchd) | `uv run python -m eval.altyapi_ozeti`: 01.12'de 6, 02.12'de 8 çalışma; 1.481 yakalamanın hepsinde delil bütünlüğü doğrulandı. Yakalanamayan sayfaların yalnızca %0,3'ü altyapı kaynaklı |
@@ -23,10 +23,14 @@ Bir alan adının "resmî" sayılması için üç adım var:
 |---|---|---|
 | 1. Otomatik ön kontrol (`brands/dogrula.py`) | DNS, HTTPS, yönlendirme, sayfa başlığında kurum adı | 72 alan adından 57'si geçti; 15'i bot koruması (Cloudflare), boş başlık ya da başlıkta farklı yazım nedeniyle geçemedi (`brands/dogrulama/2026-12-02.json`) |
 | 2. Bağımsız ikinci kaynak (`brands/wikidata_capraz.py`) | Wikidata'da "resmî web sitesi" (P856) tam olarak bu alan adı olan kurum | 72 alan adından 50'si doğru kurumla eşleşti. Otomatik kontrolden geçemeyen 15'in 9'u burada doğrulandı (Turkcell, A101, Sahibinden, Yurtiçi…) (`brands/dogrulama/wikidata_2026-12-02.json`) |
-| 3. İnsan onayı (`brands/onay_listesi.md`) | Tarayıcıda elle kontrol, iki kaynağın sonucu yan yana | Sürüyor |
+| 3. Gerçek tarayıcı (`brands/tarayici_dogrula.py`) | 1. adımdan geçemeyen 15 alan adı Docker'daki tarayıcıyla açıldı: başlık, son adres, TLS sertifikası, ekran görüntüsü | 9'unda başlıkta kurum adı var ve adres kurumda kaldı (`brands/dogrulama/tarayici_2026-12-03.json`) |
+| 4. İnsan onayı (`brands/onay_listesi.md`) | Üç kanıt yan yana; ekran görüntüsüne ve tarayıcıya bakarak son karar | Sürüyor |
 
-İki kaynakta da doğrulanmayan alan adları (pttavm.com, paraf.com.tr, parafcard.com.tr, hepsijet.com,
-amazon.com.tr, superonline.net) insan onayında özellikle kontrol ediliyor.
+- Wikidata'da karşılığı olmayan 6 alan adından 3'ü tarayıcıyla doğrulandı: pttavm.com, amazon.com.tr,
+  superonline.net.
+- Kalan 3'ü insan onayında özellikle kontrol ediliyor:
+  - paraf.com.tr ve parafcard.com.tr: ekran görüntüsünde Paraf ve Halkbank logoları görülüyor.
+  - hepsijet.com: bot denetimi sayfası açılıyor; sertifikanın konusu hepsiburada.com.
 
 ## Neden bu kurumlar? ("Türkiye'de sık taklit edilen")
 

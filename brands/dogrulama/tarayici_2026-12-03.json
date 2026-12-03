@@ -1,0 +1,328 @@
+{
+  "kontrol_utc": "2026-12-03T05:26:38Z",
+  "imaj": "adli-oltalama-crawler:1.65.2",
+  "ekran_klasoru": "data/resmi_sayfa/dogrulama",
+  "sonuclar": {
+    "pttavm.com": {
+      "adres": "https://www.pttavm.com/",
+      "zaman_utc": "2026-12-03T05:26:38Z",
+      "http_durum": 200,
+      "sertifika": {
+        "konu": "*.pttavm.com",
+        "veren": "GeoTrust TLS RSA CA G1",
+        "protokol": "TLS 1.3",
+        "gecerlilik_bas": "2026-09-17T00:00:00Z",
+        "gecerlilik_son": "2027-04-03T23:59:59Z"
+      },
+      "son_url": "https://www.pttavm.com/",
+      "baslik": "PttAVM.com - Güvenli Alışveriş Merkezi",
+      "imaj": "adli-oltalama-crawler:1.65.2",
+      "sha256": {
+        "sayfa.html": "2c90ae597a54fe19d6791a7bff40afb18c71aab5a441ad8285f5b095fb2b9e42",
+        "shot.png": "d25a4d2fe95cf0bd60485890dac95eae479866f05203d124366bbe5d592cf97f"
+      },
+      "baslikta_marka_var": true,
+      "son_adres_kurumda": true,
+      "marka": "ptt"
+    },
+    "paraf.com.tr": {
+      "adres": "https://www.paraf.com.tr/",
+      "zaman_utc": "2026-12-03T05:26:46Z",
+      "http_durum": 200,
+      "sertifika": {
+        "konu": "www.paraf.com.tr",
+        "veren": "GeoTrust TLS RSA CA G1",
+        "protokol": "TLS 1.3",
+        "gecerlilik_bas": "2026-11-06T00:00:00Z",
+        "gecerlilik_son": "2027-05-23T23:59:59Z"
+      },
+      "son_url": "https://www.paraf.com.tr/",
+      "baslik": "Ana Sayfa",
+      "imaj": "adli-oltalama-crawler:1.65.2",
+      "sha256": {
+        "sayfa.html": "9f7f7c595ded21ce81fdc96a84d9b4b04ce14f518cbb01ec86d3e9fe38b0d6c2",
+        "shot.png": "8eab61dec5b9fd6c9c1ec697bc6245852e412912989314d1a0c63f7bdf38c1ba"
+      },
+      "baslikta_marka_var": false,
+      "son_adres_kurumda": true,
+      "marka": "halkbank"
+    },
+    "parafcard.com.tr": {
+      "adres": "https://www.parafcard.com.tr/",
+      "zaman_utc": "2026-12-03T05:26:53Z",
+      "http_durum": 200,
+      "sertifika": {
+        "konu": "www.paraf.com.tr",
+        "veren": "GeoTrust TLS RSA CA G1",
+        "protokol": "TLS 1.3",
+        "gecerlilik_bas": "2026-11-06T00:00:00Z",
+        "gecerlilik_son": "2027-05-23T23:59:59Z"
+      },
+      "son_url": "https://www.paraf.com.tr/",
+      "baslik": "Ana Sayfa",
+      "imaj": "adli-oltalama-crawler:1.65.2",
+      "sha256": {
+        "sayfa.html": "a0c9d904f75620597109484c90aaef534872108b0391315163abf7e42bc49901",
+        "shot.png": "8eab61dec5b9fd6c9c1ec697bc6245852e412912989314d1a0c63f7bdf38c1ba"
+      },
+      "baslikta_marka_var": false,
+      "son_adres_kurumda": true,
+      "marka": "halkbank"
+    },
+    "yurticikargo.com": {
+      "adres": "https://www.yurticikargo.com/",
+      "zaman_utc": "2026-12-03T05:27:00Z",
+      "http_durum": 200,
+      "sertifika": {
+        "konu": "*.yurticikargo.com",
+        "veren": "GlobalSign GCC R46 DV TLS CA 2025",
+        "protokol": "TLS 1.2",
+        "gecerlilik_bas": "2026-11-18T05:38:42Z",
+        "gecerlilik_son": "2027-06-05T05:38:42Z"
+      },
+      "son_url": "https://www.yurticikargo.com/",
+      "baslik": "Yurtiçi Kargo",
+      "imaj": "adli-oltalama-crawler:1.65.2",
+      "sha256": {
+        "sayfa.html": "8fd285706fad9f9ccfacaceaa1c1fe74a1c4a0fd53bb92be07706a7658899208",
+        "shot.png": "83914266940d65f194f2b79a8873419ad59306f08b123cdbeb42b9629e6e30ae"
+      },
+      "baslikta_marka_var": true,
+      "son_adres_kurumda": true,
+      "marka": "yurtici"
+    },
+    "turkcell.com.tr": {
+      "adres": "https://www.turkcell.com.tr/",
+      "zaman_utc": "2026-12-03T05:27:07Z",
+      "http_durum": 200,
+      "sertifika": {
+        "konu": "*.turkcell.com.tr",
+        "veren": "GlobalSign RSA OV SSL CA 2018",
+        "protokol": "TLS 1.3",
+        "gecerlilik_bas": "2026-03-09T14:57:08Z",
+        "gecerlilik_son": "2027-04-10T14:55:43Z"
+      },
+      "son_url": "https://www.turkcell.com.tr/",
+      "baslik": "Turkcell’le Bağlan Hayata!",
+      "imaj": "adli-oltalama-crawler:1.65.2",
+      "sha256": {
+        "sayfa.html": "66427438446c94641bff0f5606afbed89ca960e4a7e96eaf30360cb117413a3e",
+        "shot.png": "ce4bb1e40f0cb2b93a0b6cbd60d9b4e9ecd6653dbc971c5b34641148519b3947"
+      },
+      "baslikta_marka_var": true,
+      "son_adres_kurumda": true,
+      "marka": "turkcell"
+    },
+    "a101.com.tr": {
+      "adres": "https://www.a101.com.tr/",
+      "zaman_utc": "2026-12-03T05:27:15Z",
+      "http_durum": 200,
+      "sertifika": {
+        "konu": "*.a101.com.tr",
+        "veren": "GlobalSign GCC R46 AlphaSSL CA 2025",
+        "protokol": "TLS 1.3",
+        "gecerlilik_bas": "2026-10-14T06:50:25Z",
+        "gecerlilik_son": "2027-05-01T06:50:25Z"
+      },
+      "son_url": "https://www.a101.com.tr/",
+      "baslik": "A101",
+      "imaj": "adli-oltalama-crawler:1.65.2",
+      "sha256": {
+        "sayfa.html": "1aac1a79ea2f442d7a149c1d3dc3e6deee4e452676264c2263f750f2a9817501",
+        "shot.png": "77123ac9fc276e62536e89d2a7ea6c45e52858f5df035a206311706564eda9c1"
+      },
+      "baslikta_marka_var": true,
+      "son_adres_kurumda": true,
+      "marka": "a101"
+    },
+    "sahibinden.com": {
+      "adres": "https://www.sahibinden.com/",
+      "zaman_utc": "2026-12-03T05:27:24Z",
+      "http_durum": 200,
+      "sertifika": {
+        "konu": "www.sahibinden.com",
+        "veren": "DigiCert EV RSA CA G2",
+        "protokol": "TLS 1.3",
+        "gecerlilik_bas": "2026-08-17T00:00:00Z",
+        "gecerlilik_son": "2027-03-03T23:59:59Z"
+      },
+      "son_url": "https://www.sahibinden.com/cs/tloading?returnUrl=https%3A%2F%2Fwww.sahibinden.com",
+      "baslik": "sahibinden.com Yükleniyor",
+      "imaj": "adli-oltalama-crawler:1.65.2",
+      "sha256": {
+        "sayfa.html": "9fbcf821bec9b55451b94ee55241ae7c37261a3a208134115ecb840969431219",
+        "shot.png": "899fe2b6304a2d713d91bca8189f029f3cbd0f7d143118d8d66991abb9bb510f"
+      },
+      "baslikta_marka_var": true,
+      "son_adres_kurumda": true,
+      "marka": "sahibinden"
+    },
+    "tarimkredi.org.tr": {
+      "adres": "https://www.tarimkredi.org.tr/",
+      "zaman_utc": "2026-12-03T05:27:33Z",
+      "http_durum": 200,
+      "sertifika": {
+        "konu": "*.tarimkredi.org.tr",
+        "veren": "GeoTrust TLS RSA CA G1",
+        "protokol": "TLS 1.2",
+        "gecerlilik_bas": "2026-02-09T00:00:00Z",
+        "gecerlilik_son": "2027-02-23T23:59:59Z"
+      },
+      "son_url": "https://tarimkredi.org.tr/",
+      "baslik": "Tarım Kredi",
+      "imaj": "adli-oltalama-crawler:1.65.2",
+      "sha256": {
+        "sayfa.html": "28a7a5a39631d153efc4a2f412dfc063aa16c3c518c2d9fcf1df3add0f08b302",
+        "shot.png": "972c7cd5ae9be7c77bfea1574ec35b98bb1e79b24c61440ad4f716f9d4b27ea6"
+      },
+      "baslikta_marka_var": false,
+      "son_adres_kurumda": true,
+      "marka": "tarimkredi"
+    },
+    "whatsapp.com": {
+      "adres": "https://www.whatsapp.com/",
+      "zaman_utc": "2026-12-03T05:27:41Z",
+      "http_durum": 200,
+      "sertifika": {
+        "konu": "*.whatsapp.net",
+        "veren": "DigiCert Global G2 TLS RSA SHA256 2020 CA1",
+        "protokol": "TLS 1.3",
+        "gecerlilik_bas": "2026-09-11T00:00:00Z",
+        "gecerlilik_son": "2026-12-10T23:59:59Z"
+      },
+      "son_url": "https://www.whatsapp.com/",
+      "baslik": "WhatsApp | Güvenli ve Güvenilir Ücretsiz Özel Mesajlaşma ve Arama",
+      "imaj": "adli-oltalama-crawler:1.65.2",
+      "sha256": {
+        "sayfa.html": "148490fff5bb131a26bd92662faa0a1a6083124e8d6d26b1a3f26f90829fe63e",
+        "shot.png": "a57af0e8c6c039ee56792ab5d65c62ed192789759aa1474150f80124d62b0472"
+      },
+      "baslikta_marka_var": true,
+      "son_adres_kurumda": true,
+      "marka": "whatsapp"
+    },
+    "binance.com": {
+      "adres": "https://www.binance.com/",
+      "zaman_utc": "2026-12-03T05:27:48Z",
+      "http_durum": 202,
+      "sertifika": {
+        "konu": "*.binance.com",
+        "veren": "GeoTrust TLS RSA CA G1",
+        "protokol": "TLS 1.3",
+        "gecerlilik_bas": "2025-12-09T00:00:00Z",
+        "gecerlilik_son": "2027-01-09T23:59:59Z"
+      },
+      "son_url": "https://www.binance.com/en-TR",
+      "baslik": "Binance: Türkiye Top Crypto Exchange & Financial Trading Platform",
+      "imaj": "adli-oltalama-crawler:1.65.2",
+      "sha256": {
+        "sayfa.html": "f7c48ad709acacc872f272e37f0c2ef28ec2069e1afc85eab329f2ddb7b8d7a1",
+        "shot.png": "7f7f809bf7ca9e9b0acbf008ce87bdcf275fb5d85902c5522d2c8a3378b7cff5"
+      },
+      "baslikta_marka_var": true,
+      "son_adres_kurumda": true,
+      "marka": "binance"
+    },
+    "turkishairlines.com": {
+      "adres": "https://www.turkishairlines.com/",
+      "zaman_utc": "2026-12-03T05:27:55Z",
+      "hata": "Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.turkishairlines.com/",
+      "imaj": "adli-oltalama-crawler:1.65.2",
+      "sha256": {
+        "sayfa.html": null,
+        "shot.png": null
+      },
+      "baslikta_marka_var": false,
+      "son_adres_kurumda": false,
+      "marka": "thy"
+    },
+    "suratkargo.com.tr": {
+      "adres": "https://www.suratkargo.com.tr/",
+      "zaman_utc": "2026-12-03T05:27:56Z",
+      "http_durum": 200,
+      "sertifika": {
+        "konu": "suratkargo.com.tr",
+        "veren": "WE1",
+        "protokol": "TLS 1.3",
+        "gecerlilik_bas": "2026-12-02T18:46:08Z",
+        "gecerlilik_son": "2027-03-02T19:45:49Z"
+      },
+      "son_url": "https://www.suratkargo.com.tr/",
+      "baslik": "Anasayfa",
+      "imaj": "adli-oltalama-crawler:1.65.2",
+      "sha256": {
+        "sayfa.html": "743cd534ec12966c42b331ec114bcdffb7038d4f3144c4721642a10640f14f97",
+        "shot.png": "cabb562d8d23d8562958cffc45795634bdb976d6d158314c12a114f659921d8d"
+      },
+      "baslikta_marka_var": false,
+      "son_adres_kurumda": true,
+      "marka": "surat"
+    },
+    "hepsijet.com": {
+      "adres": "https://www.hepsijet.com/",
+      "zaman_utc": "2026-12-03T05:28:04Z",
+      "http_durum": 403,
+      "sertifika": {
+        "konu": "hepsiburada.com",
+        "veren": "DigiCert Global G3 TLS ECC SHA384 2020 CA1",
+        "protokol": "TLS 1.3",
+        "gecerlilik_bas": "2026-08-25T00:00:00Z",
+        "gecerlilik_son": "2027-03-11T23:59:59Z"
+      },
+      "son_url": "https://www.hepsijet.com/",
+      "baslik": "Hepsiburada | Güvenlik",
+      "imaj": "adli-oltalama-crawler:1.65.2",
+      "sha256": {
+        "sayfa.html": "44bfb93537d894dff701e82db4d064d9241dea7f2e491fc2f59ad1bf6e72d0dd",
+        "shot.png": "e5a7a78b3b12dc4a00b9e002cec4a076df3b94c1e2673ef94413c16f6bf73fac"
+      },
+      "baslikta_marka_var": false,
+      "son_adres_kurumda": true,
+      "marka": "hepsijet"
+    },
+    "amazon.com.tr": {
+      "adres": "https://www.amazon.com.tr/",
+      "zaman_utc": "2026-12-03T05:28:11Z",
+      "http_durum": 202,
+      "sertifika": {
+        "konu": "www.amazon.com.tr",
+        "veren": "Amazon RSA 2048 M01",
+        "protokol": "TLS 1.3",
+        "gecerlilik_bas": "2026-10-26T00:00:00Z",
+        "gecerlilik_son": "2027-05-11T23:59:59Z"
+      },
+      "son_url": "https://www.amazon.com.tr/",
+      "baslik": "Amazon.com.tr: Elektronik, bilgisayar, akıllı telefon, kitap, oyuncak, yapı market, ev, mutfak, oyun konsolları ürünleri ve daha fazlası için internet alışveriş sitesi",
+      "imaj": "adli-oltalama-crawler:1.65.2",
+      "sha256": {
+        "sayfa.html": "3f53947a8a1beca5db046ecc8a9943acea7525d9f108b52d5f472f8a8cebfb7b",
+        "shot.png": "6569f5f17d8e2345638e991498df38209519203d563db3bdd0aef6f3dad34127"
+      },
+      "baslikta_marka_var": true,
+      "son_adres_kurumda": true,
+      "marka": "amazon"
+    },
+    "superonline.net": {
+      "adres": "https://www.superonline.net/",
+      "zaman_utc": "2026-12-03T05:28:18Z",
+      "http_durum": 200,
+      "sertifika": {
+        "konu": "*.superonline.net",
+        "veren": "GlobalSign RSA OV SSL CA 2018",
+        "protokol": "TLS 1.3",
+        "gecerlilik_bas": "2026-03-09T14:51:44Z",
+        "gecerlilik_son": "2027-04-10T14:51:43Z"
+      },
+      "son_url": "https://www.superonline.net/",
+      "baslik": "Işık Hızında Fiber İnternet için Superonline’a Gel",
+      "imaj": "adli-oltalama-crawler:1.65.2",
+      "sha256": {
+        "sayfa.html": "795e128d1b357a0852e54756ea42056b61d1c9c7bc2dd28a038ecee9540d63ad",
+        "shot.png": "a61e4d06adc0d01ab78b01224bf9bbc54be5a765cd6515ce0d1c1d06f80564ed"
+      },
+      "baslikta_marka_var": true,
+      "son_adres_kurumda": true,
+      "marka": "superonline"
+    }
+  }
+}

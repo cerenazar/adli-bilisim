@@ -26,7 +26,6 @@ import argparse
 import hashlib
 import json
 import re
-import subprocess
 import time
 import urllib.error
 import urllib.parse
@@ -40,6 +39,7 @@ import yaml
 from bs4 import BeautifulSoup
 
 from analyzers.url import PSL
+from brands import tarayici
 
 truststore.inject_into_ssl()
 
@@ -245,72 +245,33 @@ def _mevcut(hedef: Path) -> list[dict]:
     return json.loads(yol.read_text(encoding="utf-8"))["dosyalar"] if yol.exists() else []
 
 
-# Resmî sitenin ana sayfasını gerçek tarayıcıyla açan betik. Sayfa yakalayıcının Docker imajında çalışır,
-# internete açık ağda ve Tor'suz (resmî site oltalama sayfası değildir). Yalnızca HTML yazılır.
-TARAYICI_BETIGI = """
-import asyncio, json, sys
-from playwright.async_api import async_playwright
-JS = "() => [...document.querySelectorAll('[class*=logo i],[id*=logo i]')].map(e => getComputedStyle(e).backgroundImage).filter(b => b && b.startsWith('url(')).map(b => b.slice(5, -2))"
-async def main():
-    async with async_playwright() as pw:
-        b = await pw.chromium.launch(headless=True)
-        c = await b.new_context(locale="tr-TR", viewport={"width": 1366, "height": 900}, user_agent=sys.argv[2])
-        p = await c.new_page()
-        r = await p.goto(sys.argv[1], wait_until="domcontentloaded", timeout=45000)
-        await p.wait_for_timeout(6000)
-        open("/out/sayfa.html", "w", encoding="utf-8").write(await p.content())
-        # class/id'sinde "logo" geçen öğelerin CSS arka plan görselleri (logo <img> değil CSS'te olabilir)
-        css = await p.evaluate(JS)
-        open("/out/css_logolar.json", "w").write(json.dumps(sorted(set(css))))
-        print(r.status if r else 0, p.url)
-        await b.close()
-asyncio.run(main())
-"""
-TARAYICI_IMAJI = "adli-oltalama-crawler:1.65.2"
-TARAYICI_AGI = "adli-net"
-
-
 def tarayici_ile_topla(marka: dict) -> dict:
-    """Düz istekle boş ya da JavaScript'le oluşan ana sayfalar için: sayfa gerçek tarayıcıda açılır, oluşan
-    HTML'den aynı kurallarla logo adayları çıkarılır. Adaylar mevcut kayda eklenir; oluşturulan HTML'nin
-    SHA-256 özeti ve UTC zamanı kaynak.json'a yazılır."""
+    """Düz istekle boş ya da JavaScript'le oluşan ana sayfalar için: sayfa gerçek tarayıcıda açılır
+    (`brands/tarayici.py`), oluşan HTML'den aynı kurallarla logo adayları çıkarılır. Adaylar mevcut kayda
+    eklenir; oluşturulan HTML'nin SHA-256 özeti ve UTC zamanı kaynak.json'a yazılır."""
     alan = marka["resmi_alan_adlari"][0]
     hedef = LOGOLAR / marka["id"]
-    rapor = {"marka": marka["id"], "alan": alan, "dosyalar": _mevcut(hedef), "hatalar": []}
     yol = hedef / "kaynak.json"
-    if yol.exists():
-        eski = json.loads(yol.read_text(encoding="utf-8"))
-        rapor = {**eski, "dosyalar": rapor["dosyalar"], "hatalar": eski.get("hatalar", [])}
+    rapor = (json.loads(yol.read_text(encoding="utf-8")) if yol.exists()
+             else {"marka": marka["id"], "alan": alan, "dosyalar": [], "hatalar": []})
     gecici = KLASOR.parent / "data" / "resmi_sayfa" / marka["id"]  # Docker'ın görebildiği proje klasörü
-    gecici.mkdir(parents=True, exist_ok=True)
-    gecici.chmod(0o777)
-    (gecici / "betik.py").write_text(TARAYICI_BETIGI, encoding="utf-8")
     url = f"https://{alan}/" if PSL(alan).subdomain else f"https://www.{alan}/"  # hgs.ptt.gov.tr olduğu gibi
-    zaman = datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ")
-    c = subprocess.run(["docker", "run", "--rm", "--network", TARAYICI_AGI, "--cap-drop=ALL",
-                        "--security-opt", "no-new-privileges", "-v", f"{gecici}:/out", TARAYICI_IMAJI,
-                        "python", "/out/betik.py", url, UA], capture_output=True, text=True, timeout=120)
-    html_yolu = gecici / "sayfa.html"
-    if c.returncode != 0 or not html_yolu.exists():
-        rapor["hatalar"].append(f"tarayici {url}: {(c.stderr or c.stdout).strip().splitlines()[-1:]}"[:200])
-        return rapor
-    durum, son = c.stdout.strip().split(" ", 1)
-    html = html_yolu.read_bytes()
-    rapor["tarayici_sayfasi"] = {"adres": url, "son_adres": son, "http_durum": int(durum), "zaman_utc": zaman,
-                                 "html_sha256": hashlib.sha256(html).hexdigest(), "html_bayt": len(html),
-                                 "imaj": TARAYICI_IMAJI}
-    if int(durum) >= 400:
-        rapor["hatalar"].append(f"tarayici {url}: HTTP {durum}")
-        yol.parent.mkdir(parents=True, exist_ok=True)
+    b = tarayici.ac(url, gecici)
+    rapor["tarayici_sayfasi"] = {"adres": url, "son_adres": b.get("son_url"), "http_durum": b.get("http_durum"),
+                                 "zaman_utc": b["zaman_utc"], "html_sha256": (b.get("sha256") or {}).get("sayfa.html"),
+                                 "imaj": tarayici.IMAJ}
+    if b.get("hata") or (b.get("http_durum") or 500) >= 400:
+        rapor["hatalar"].append(f"tarayici {url}: {b.get('hata') or 'HTTP ' + str(b.get('http_durum'))}"[:200])
+        hedef.mkdir(parents=True, exist_ok=True)
         yol.write_text(json.dumps(rapor, ensure_ascii=False, indent=2), encoding="utf-8")
         return rapor
+    html = (gecici / "sayfa.html").read_bytes()
     sozcukler = marka["anahtar_sozcukler"] + [marka["ad"]] + [a.split(".")[0] for a in marka["resmi_alan_adlari"]]
-    liste, soup, rapor["tarayici_elenen_adaylar"] = adaylar(html, son, sozcukler)
-    css_yolu = gecici / "css_logolar.json"
-    css = json.loads(css_yolu.read_text(encoding="utf-8")) if css_yolu.exists() else []
+    liste, soup, rapor["tarayici_elenen_adaylar"] = adaylar(html, b["son_url"], sozcukler)
+    css = json.loads((gecici / "css_logolar.json").read_text(encoding="utf-8"))
     liste = [(f"tarayici_{t}", a) for t, a in liste[:EN_FAZLA_ADAY]]
     liste += [("tarayici_css_logo", a) for a in css[:EN_FAZLA_ADAY] if a.startswith("http")]
-    _indir(liste, soup.find_all("svg"), son, hedef, rapor)
+    _indir(liste, soup.find_all("svg"), b["son_url"], hedef, rapor)
     return rapor
 
 

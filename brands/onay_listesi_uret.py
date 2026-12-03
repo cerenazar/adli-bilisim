@@ -34,6 +34,8 @@ def main() -> None:
     eski = onceki_isaretler()
     wd_yollar = sorted((KLASOR / "dogrulama").glob("wikidata_*.json"))
     wd = json.loads(wd_yollar[-1].read_text(encoding="utf-8")) if wd_yollar else {"alanlar": {}}
+    tr_yollar = sorted((KLASOR / "dogrulama").glob("tarayici_*.json"))
+    tr = json.loads(tr_yollar[-1].read_text(encoding="utf-8")) if tr_yollar else {"sonuclar": {}}
     gecemeyen, gecen = [], []
     for s in rapor["sonuclar"]:
         ok = s.get("baslikta_marka_var") and not s.get("hata")
@@ -41,6 +43,11 @@ def main() -> None:
         son_host = urlsplit(s.get("son_url") or "").hostname or ""
         if son_host and son_host.removeprefix("www.") != s["alan_adi"].removeprefix("www."):
             sonuc += f", yönlendirme: {son_host}"
+        if (t := tr["sonuclar"].get(s["alan_adi"])) and not ok:
+            sonuc += " · **tarayıcı:** " + (t.get("hata") or f"{t.get('http_durum')}, başlık: {(t.get('baslik') or '(boş)')[:40]}"
+                                          + ("" if t.get("son_adres_kurumda") else ", son adres kurum dışında")
+                                          + (f", sertifika: {t['sertifika']['konu']}" if t.get("sertifika") else ""))
+            sonuc += " ✓" if t.get("baslikta_marka_var") and t.get("son_adres_kurumda") and not t.get("hata") else ""
         onay, not_ = eski.get(s["alan_adi"], (False, ""))
         ogeler = (wd["alanlar"].get(s["alan_adi"]) or {}).get("ogeler") or []
         wd_metin = "; ".join(f"{o['etiket']} ({o['qid']})" for o in ogeler[:3]) or "-"
@@ -63,6 +70,10 @@ def main() -> None:
         f"{wd.get('kontrol_utc', 'yok')}): resmî sitesi (P856) tam olarak bu alan adı olan Wikidata öğeleri. Doğru "
         "kurum görünüyorsa alan adı iki bağımsız kaynakla desteklenir. `-` alan adının yanlış olduğunu göstermez "
         "(ikincil alanlar genelde Wikidata'da yoktur); bunlara tarayıcıda daha dikkatli bak.\n\n"
+        + (f"**Tarayıcı** sonucu üçüncü kanıttır (`brands/tarayici_dogrula.py`, {tr['kontrol_utc']}): ön kontrolden "
+           "geçemeyen alan adları gerçek tarayıcıyla açıldı. ✓: başlıkta kurum adı var ve son adres kurumun alan "
+           f"adında kaldı. Ekran görüntüleri: `{tr['ekran_klasoru']}/<alan adı>/shot.png`.\n\n" if tr_yollar else "")
+        +
         f"## 1. Otomatik kontrolden geçemeyenler ({len(gecemeyen)})\n"
         "Bot koruması, boş başlık ya da başlıkta marka adının farklı yazılması; alan adının yanlış olduğu anlamına "
         "gelmez, ama mutlaka elle bakılmalı.\n\n" + bas + "\n".join(gecemeyen) + "\n\n"

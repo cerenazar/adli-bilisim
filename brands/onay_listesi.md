@@ -6,26 +6,28 @@ Otomatik ön kontrol: `brands/dogrulama/2026-12-02.json` (2026-12-02T12:57:20Z),
 
 **Wikidata sütunu** bağımsız ikinci kaynaktır (`brands/wikidata_capraz.py`, 2026-12-02T18:04:09Z): resmî sitesi (P856) tam olarak bu alan adı olan Wikidata öğeleri. Doğru kurum görünüyorsa alan adı iki bağımsız kaynakla desteklenir. `-` alan adının yanlış olduğunu göstermez (ikincil alanlar genelde Wikidata'da yoktur); bunlara tarayıcıda daha dikkatli bak.
 
+**Tarayıcı** sonucu üçüncü kanıttır (`brands/tarayici_dogrula.py`, 2026-12-03T05:26:38Z): ön kontrolden geçemeyen alan adları gerçek tarayıcıyla açıldı. ✓: başlıkta kurum adı var ve son adres kurumun alan adında kaldı. Ekran görüntüleri: `data/resmi_sayfa/dogrulama/<alan adı>/shot.png`.
+
 ## 1. Otomatik kontrolden geçemeyenler (15)
 Bot koruması, boş başlık ya da başlıkta marka adının farklı yazılması; alan adının yanlış olduğu anlamına gelmez, ama mutlaka elle bakılmalı.
 
 | Onay | Marka | Alan adı | Otomatik sonuç | Wikidata resmî sitesi (P856) | Not |
 |---|---|---|---|---|---|
-| [ ] | ptt | pttavm.com | 403, başlık: Just a moment... | - |  |
-| [ ] | halkbank | paraf.com.tr | 200, başlık: Ana Sayfa | - |  |
-| [ ] | halkbank | parafcard.com.tr | 200, başlık: Ana Sayfa, yönlendirme: www.paraf.com.tr | - |  |
-| [ ] | yurtici | yurticikargo.com | 200, başlık: (boş) | Yurtiçi Kargo (Q6505802) |  |
-| [ ] | turkcell | turkcell.com.tr | 200, başlık: (boş) | Turkcell (Q283852) |  |
-| [ ] | a101 | a101.com.tr | 403, başlık: Just a moment... | A101 (Q6034496) |  |
-| [ ] | sahibinden | sahibinden.com | 403, başlık: Just a moment... | Sahibinden (Q7399617) |  |
-| [ ] | tarimkredi | tarimkredi.org.tr | 200, başlık: Tarım Kredi | Türkiye Tarım Kredi Kooperatifleri (Q20010130) |  |
-| [ ] | whatsapp | whatsapp.com | 400, başlık: Error | Q1049511 (Q1049511) |  |
-| [ ] | binance | binance.com | 202, başlık: (boş) | Binance (Q51403327); Q112112589 (Q112112589) |  |
-| [ ] | thy | turkishairlines.com | TimeoutError: The read operation timed out | Türk Hava Yolları (Q4548); Q131889667 (Q131889667) |  |
-| [ ] | surat | suratkargo.com.tr | 200, başlık: Anasayfa | Sürat Kargo (Q6051265) |  |
-| [ ] | hepsijet | hepsijet.com | 403, başlık: Hepsiburada / Güvenlik | - |  |
-| [ ] | amazon | amazon.com.tr | 202, başlık: (boş) | - |  |
-| [ ] | superonline | superonline.net | 200, başlık: (boş) | Turkcell Superonline (Q6101205) |  |
+| [ ] | ptt | pttavm.com | 403, başlık: Just a moment... · **tarayıcı:** 200, başlık: PttAVM.com - Güvenli Alışveriş Merkezi, sertifika: *.pttavm.com ✓ | - |  |
+| [ ] | halkbank | paraf.com.tr | 200, başlık: Ana Sayfa · **tarayıcı:** 200, başlık: Ana Sayfa, sertifika: www.paraf.com.tr | - |  |
+| [ ] | halkbank | parafcard.com.tr | 200, başlık: Ana Sayfa, yönlendirme: www.paraf.com.tr · **tarayıcı:** 200, başlık: Ana Sayfa, sertifika: www.paraf.com.tr | - |  |
+| [ ] | yurtici | yurticikargo.com | 200, başlık: (boş) · **tarayıcı:** 200, başlık: Yurtiçi Kargo, sertifika: *.yurticikargo.com ✓ | Yurtiçi Kargo (Q6505802) |  |
+| [ ] | turkcell | turkcell.com.tr | 200, başlık: (boş) · **tarayıcı:** 200, başlık: Turkcell’le Bağlan Hayata!, sertifika: *.turkcell.com.tr ✓ | Turkcell (Q283852) |  |
+| [ ] | a101 | a101.com.tr | 403, başlık: Just a moment... · **tarayıcı:** 200, başlık: A101, sertifika: *.a101.com.tr ✓ | A101 (Q6034496) |  |
+| [ ] | sahibinden | sahibinden.com | 403, başlık: Just a moment... · **tarayıcı:** 200, başlık: sahibinden.com Yükleniyor, sertifika: www.sahibinden.com ✓ | Sahibinden (Q7399617) |  |
+| [ ] | tarimkredi | tarimkredi.org.tr | 200, başlık: Tarım Kredi · **tarayıcı:** 200, başlık: Tarım Kredi, sertifika: *.tarimkredi.org.tr | Türkiye Tarım Kredi Kooperatifleri (Q20010130) |  |
+| [ ] | whatsapp | whatsapp.com | 400, başlık: Error · **tarayıcı:** 200, başlık: WhatsApp / Güvenli ve Güvenilir Ücretsiz, sertifika: *.whatsapp.net ✓ | Q1049511 (Q1049511) |  |
+| [ ] | binance | binance.com | 202, başlık: (boş) · **tarayıcı:** 202, başlık: Binance: Türkiye Top Crypto Exchange & F, sertifika: *.binance.com ✓ | Binance (Q51403327); Q112112589 (Q112112589) |  |
+| [ ] | thy | turkishairlines.com | TimeoutError: The read operation timed out · **tarayıcı:** Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.turkishairlines.com/ | Türk Hava Yolları (Q4548); Q131889667 (Q131889667) |  |
+| [ ] | surat | suratkargo.com.tr | 200, başlık: Anasayfa · **tarayıcı:** 200, başlık: Anasayfa, sertifika: suratkargo.com.tr | Sürat Kargo (Q6051265) |  |
+| [ ] | hepsijet | hepsijet.com | 403, başlık: Hepsiburada / Güvenlik · **tarayıcı:** 403, başlık: Hepsiburada / Güvenlik, sertifika: hepsiburada.com | - |  |
+| [ ] | amazon | amazon.com.tr | 202, başlık: (boş) · **tarayıcı:** 202, başlık: Amazon.com.tr: Elektronik, bilgisayar, a, sertifika: www.amazon.com.tr ✓ | - |  |
+| [ ] | superonline | superonline.net | 200, başlık: (boş) · **tarayıcı:** 200, başlık: Işık Hızında Fiber İnternet için Superon, sertifika: *.superonline.net ✓ | Turkcell Superonline (Q6101205) |  |
 
 ## 2. Otomatik kontrolden geçenler (57)
 Başlıkta marka adı görüldü. Hızlı bir göz kontrolü yeter; kısa adlı markalara özellikle bak (01.12.2026'da başlığında "OK" geçen bir ekmek firmasının sitesi yanlışlıkla eşleşmişti).

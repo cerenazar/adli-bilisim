@@ -26,9 +26,8 @@
     "adres": "https://hgs.ptt.gov.tr/",
     "son_adres": "https://hgs.ptt.gov.tr/hgs.jsf",
     "http_durum": 200,
-    "zaman_utc": "2026-12-02T21:33:08Z",
-    "html_sha256": "1ee485e1654047ad649ebcf2ca1c54897e9a3866794efc65ce59e1bc1b979685",
-    "html_bayt": 146978,
+    "zaman_utc": "2026-12-03T05:26:05Z",
+    "html_sha256": "c6c474bda0d42675f91ef0e2a329ffeab67d811c2cf82af15428f6b83a1b46ce",
     "imaj": "adli-oltalama-crawler:1.65.2"
   },
   "tarayici_elenen_adaylar": []

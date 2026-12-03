@@ -21,38 +21,38 @@
     },
     {
       "gun": "2026-12-02",
-      "toplayici_calisma": 8,
-      "yeni_sgb_kaydi": 237,
-      "yakalama_denemesi": 1018,
-      "canli": 55,
-      "butunluk_ok": 1018,
+      "toplayici_calisma": 9,
+      "yeni_sgb_kaydi": 255,
+      "yakalama_denemesi": 1168,
+      "canli": 85,
+      "butunluk_ok": 1168,
       "nedenler": {
-        "engel": 80,
-        "http_hata": 126,
-        "dns_yok": 315,
-        "park": 170,
-        "zaman_asimi": 138,
-        "canli": 55,
-        "bos": 120,
+        "engel": 81,
+        "http_hata": 136,
+        "dns_yok": 375,
+        "park": 184,
+        "zaman_asimi": 163,
+        "canli": 85,
+        "bos": 129,
         "gizleme": 5,
         "tr_engel": 5,
-        "tor_erisemedi": 4
+        "tor_erisemedi": 5
       }
     }
   ],
-  "toplam_deneme": 1481,
+  "toplam_deneme": 1631,
   "nedenler": {
-    "zaman_asimi": 204,
-    "canli": 153,
-    "park": 231,
-    "http_hata": 205,
+    "zaman_asimi": 229,
+    "canli": 183,
+    "park": 245,
+    "http_hata": 215,
     "olculmedi": 84,
-    "engel": 88,
-    "bos": 138,
+    "engel": 89,
+    "bos": 147,
     "gizleme": 8,
-    "dns_yok": 361,
+    "dns_yok": 421,
     "tr_engel": 5,
-    "tor_erisemedi": 4
+    "tor_erisemedi": 5
   },
   "neden_aciklamalari": {
     "canli": "Canlı oltalama sayfası yakalandı",
@@ -67,5 +67,5 @@
     "tor_erisemedi": "Türkiye'den açılıyor ama Tor üzerinden açılamadı (altyapı kaynaklı)",
     "olculmedi": "Sayfa açılamadı; neden ölçülmedi (Türkiye erişim denemesi eklenmeden önceki yakalamalar)"
   },
-  "sgb_kaydi": 752
+  "sgb_kaydi": 770
 }

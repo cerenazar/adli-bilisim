@@ -29,7 +29,10 @@ Ayrıntı ve tüm kanıtlar: `docs/Marka tabanı.md`. Durum: 02.12.2026, 18:10 U
      57'si geçti; 15'i bot koruması ya da boş başlık nedeniyle geçemedi.
   2. Bağımsız ikinci kaynak: Wikidata'nın "resmî web sitesi" (P856) kaydı (`brands/wikidata_capraz.py`).
      50'si doğru kurumla eşleşti; ilk adımda geçemeyen 15'in 9'u burada doğrulandı.
-  3. İnsan onayı: iki kaynak yan yana (`brands/onay_listesi.md`), sürüyor.
+  3. Gerçek tarayıcı (`brands/tarayici_dogrula.py`): 1. adımdan geçemeyen 15 alan adı Docker'daki tarayıcıyla
+     açıldı. Başlık, son adres, TLS sertifikası ve ekran görüntüsü kaydedildi. 9'unda başlıkta kurum adı var ve
+     adres kurumun alanında kaldı.
+  4. İnsan onayı: üç kanıt yan yana (`brands/onay_listesi.md`), sürüyor.
 - **Logolar** (`brands/logo_topla.py`):
   - Kaynaklar: kurumun kendi ana sayfası, Wikidata (P154) ve Wikimedia Commons. Commons'tan gelenler lisans
     bilgisiyle alındı.
