@@ -171,6 +171,52 @@ def olc_hepsi() -> pd.DataFrame:
     return sonuc
 
 
+# Her LLM kümesinin, ML tahminlerinin bulunduğu dosyası (aynı mesajlar; metin üzerinden eşlenir)
+ML_DOSYA = {
+    "smishx_kaynak_disi": "tahmin_SmishX_kaynak_dışı_179.csv",  # D4: büyük setlerden gelenlerle eğitilmiş
+    "uci_orneklem": "tahmin_UCI_SmishX_te_yok.csv",               # D3: SmishX'in tamamıyla eğitilmiş
+    "mendeley_orneklem": "tahmin_Mendeley_SmishX_ve_UCI_de_yok.csv",
+    "sp24_orneklem": "tahmin_SP24_İngilizce_SmishX_te_yok.csv",
+    "smishx_diger": "d1_tahminler.csv",                           # D1: SmishX içi çapraz doğrulama
+}
+
+
+def eslesik_karsilastir() -> pd.DataFrame:
+    """LLM ile ML modellerini aynı mesajlarda karşılaştırır; fark için kesin McNemar testi."""
+    from scipy.stats import binomtest
+
+    hazir = onbellek()
+    satirlar = []
+    for kume, df in test_kumeleri().items():
+        yol = HAM_SONUC / ML_DOSYA[kume]
+        if not yol.exists():
+            continue
+        ml = pd.read_csv(yol).drop_duplicates("metin")
+        ml["id"] = ml["metin"].map(_kimlik)
+        ml = ml[ml["id"].isin(hazir) & ml["id"].isin(df["metin"].map(_kimlik))].reset_index(drop=True)
+        if ml.empty:
+            continue
+        ml["zararli"] = (ml["sinif"] != "legitimate").astype(int)
+        p_llm = np.array([hazir[i]["karar"] for i in ml["id"]], dtype=int)
+        r_llm = olc(ml, p_llm)
+        for m in ["url_kurali", "nb", "lr", "svm"]:
+            p_ml = ml[m].to_numpy(dtype=int)
+            r_ml = olc(ml, p_ml)
+            dogru_llm, dogru_ml = p_llm == ml["zararli"].to_numpy(), p_ml == ml["zararli"].to_numpy()
+            b_, c_ = int((dogru_llm & ~dogru_ml).sum()), int((~dogru_llm & dogru_ml).sum())
+            p = binomtest(b_, b_ + c_, 0.5).pvalue if b_ + c_ else 1.0
+            satirlar.append({
+                "kume": kume, "n": len(ml), "ml_model": m,
+                "mesru_ml": r_ml.get("ozgulluk_mesru"), "mesru_llm": r_llm.get("ozgulluk_mesru"),
+                "zararli_ml": r_ml.get("duyarlilik_zararli"), "zararli_llm": r_llm.get("duyarlilik_zararli"),
+                "dengeli_ml": r_ml.get("dengeli_dogruluk"), "dengeli_llm": r_llm.get("dengeli_dogruluk"),
+                "yalniz_llm_dogru": b_, "yalniz_ml_dogru": c_, "mcnemar_p": p,
+            })
+    sonuc = pd.DataFrame(satirlar)
+    sonuc.to_csv(SONUC / f"d5_llm_ml_eslesik_{MODEL.replace(':', '_')}.csv", index=False)
+    return sonuc
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("is_", choices=["calistir", "olc"])
@@ -181,3 +227,4 @@ if __name__ == "__main__":
     else:
         pd.set_option("display.width", 250)
         print(olc_hepsi().round(3).to_string())
+        print(eslesik_karsilastir().round(3).to_string())

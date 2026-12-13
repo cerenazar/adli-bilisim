@@ -1,0 +1,2 @@
+kume,tamamlanan,toplam,model,ana_olcut,ga95_alt,ga95_ust,bicim_hatasi,n,dogru_smishing,n_smishing,dogru_spam,n_spam,dogru_legitimate,n_legitimate,genel_dogruluk,duyarlilik_zararli,ozgulluk_mesru,kesinlik_zararli,dengeli_dogruluk,makro_f1,yanlis_alarm_orani
+smishx_kaynak_disi,56,179,qwen3:8b,dengeli_dogruluk,0.8181818181818181,0.9545454545454546,0,56,1.0,13,1.0,10,0.7878787878787878,33,0.875,1.0,0.7878787878787878,0.7666666666666667,0.8939393939393939,0.8746402302526384,0.21212121212121215

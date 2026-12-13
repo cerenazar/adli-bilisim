@@ -118,6 +118,21 @@ test arasında ortak mesaj olamaz, çünkü test mesajlarının hiçbiri büyük
 Tekilleştirme sonucu değiştirmiyor: 227 satırın tamamıyla LR'nin dengeli doğruluğu %62,7, meşru
 doğruluğu %26,8.
 
+**Yakın kopya denetimi.** Köken birebir eşleşmeyle belirlendiği için, bir harfi farklı olan kopyalar
+"kaynak dışı" sayılmış olabilir. Bunu sınamak için her kaynak dışı mesajın SP24, UCI ve Mendeley'deki en
+benzer mesaja olan benzerliği (harf 3–5 gram TF-IDF, kosinüs) hesaplandı. Meşru mesajlar gerçekten yeni:
+en yakın benzerliğin ortancası 0,20. Spam'lerin yarısı ise SP24 kampanyalarının yakın kopyası (ortanca
+0,82). Eşikler sonuca bakmadan seçildi ve en sıkısında bile sonuç aynı kalıyor:
+
+| Çıkarılan | Kalan (meşru) | URL kuralı | NB | LR | SVM |
+|---|---|---|---|---|---|
+| Hiçbiri | 179 (58) | %62,5 | %64,8 | %63,0 | %63,4 |
+| Benzerliği ≥ 0,9 olanlar | 131 (56) | %63,4 | %62,3 | %62,7 | %62,5 |
+| Benzerliği ≥ 0,8 olanlar | 125 (56) | %63,4 | %61,9 | %62,7 | %62,5 |
+| Benzerliği ≥ 0,7 olanlar | 119 (54) | %62,0 | %60,4 | %61,3 | %61,1 |
+
+Kaynak: `eval/sonuclar/ingilizce/d4_yakin_kopya.csv`.
+
 ![Sınıf bazında](../eval/sonuclar/ingilizce/gorseller/f3_kaynak_disi_sinif_bazinda.png)
 
 Zararlıları yakalama oranı kaynak dışında da %93–100 arasında kalıyor. Düşüş meşru mesajlardan
@@ -254,15 +269,14 @@ ya da Türkçe veri seti makalesinin bir bölümü olarak yazılabilir.
 - Yerel LLM sonuçlarının tamamlanması (bkz. Bölüm 7) ve mümkünse GPT-4o ile bağlamsız koşulun 179 kaynak
   dışı mesajda çalıştırılması (tahmini maliyet birkaç dolar, **doğrulanmadı**).
 - 179 kaynak dışı mesajın ve SP24'le çakışan 16 meşru mesajın ikinci bir kişi tarafından etiket kontrolü.
-- Köken eşleştirmesinin bulanık (yakın kopya) eşleştirmeyle tekrarlanması; şu anki birebir eşleştirme,
-  kökeni olan bazı mesajları "hiçbirinde yok" sayıyor olabilir.
+- SmishX'in meşru mesajları aldığı Kaggle setinin bulunup köken tablosuna eklenmesi.
 - Druker (2026) ve arXiv 2607.11707'nin tam metinlerinin okunması.
 
 ## 11. Sınırlılıklar
 
-- Köken, metnin URL ve rakamlar çıkarıldıktan sonra birebir eşleşmesiyle belirlendi. Ufak yazım
-  farkları olan kopyalar kaçmış olabilir; bu, kaynak dışı kümenin bir kısmının aslında kaynaklı olması
-  demek ve düşüşü küçültür, büyütmez.
+- Köken, metnin URL ve rakamlar çıkarıldıktan sonra birebir eşleşmesiyle belirlendi. Yakın kopyalar
+  ayrıca denetlendi (Bölüm 5); 0,7 benzerlik eşiğiyle çıkarılınca da sonuç değişmiyor. Ancak SmishX'in
+  kendi Kaggle kaynağına bakılmadığı için o kaynaktan gelen kopyalar denetlenemedi.
 - Kaynak dışı küme küçük (179 tekil mesaj, 58 meşru). Güven aralıkları buna göre geniş, ama rastgele
   bölmeyle arada çakışma yok.
 - Kaynak dışı meşru mesajların önemli bir kısmı Hindistan'daki hizmetlerden (Jio, Kotak, ICICI, KFC
@@ -282,7 +296,7 @@ ya da Türkçe veri seti makalesinin bir bölümü olarak yazılabilir.
 
 | Ne | Nerede |
 |---|---|
-| Kod | `eval/ingilizce/` (`veri.py`, `deney_ml.py`, `deney_llm.py`, `deney_turkce.py`, `cizim.py`) |
+| Kod | `eval/ingilizce/` (`veri.py`, `deney_ml.py`, `deney_yakin_kopya.py`, `deney_llm.py`, `deney_turkce.py`, `cizim.py`) |
 | Toplu sonuçlar (git'te) | `eval/sonuclar/ingilizce/*.csv`, `ozet.json` |
 | Görseller | `eval/sonuclar/ingilizce/gorseller/f1…f5*.png` |
 | Mesaj başına tahminler (ham metin, git dışı) | `data/sonuclar_ingilizce/` |
@@ -290,6 +304,7 @@ ya da Türkçe veri seti makalesinin bir bölümü olarak yazılabilir.
 
 ```
 uv run python -m eval.ingilizce.deney_ml        # D1–D4, ~1 dk
+uv run python -m eval.ingilizce.deney_yakin_kopya   # D4 yakın kopya denetimi, ~1 dk
 uv run python -m eval.ingilizce.deney_turkce    # D6, ~1 dk
 uv run python -m eval.ingilizce.deney_llm calistir   # D5, mesaj başına ~20 sn (Ollama + qwen3:8b)
 uv run python -m eval.ingilizce.deney_llm olc

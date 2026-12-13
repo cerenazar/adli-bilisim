@@ -157,6 +157,8 @@ def bootstrap(df: pd.DataFrame, tahmin: np.ndarray, olcut: str, tekrar: int = 10
         v = olc(df.iloc[idx].reset_index(drop=True), np.asarray(tahmin)[idx]).get(olcut)
         if v is not None:
             degerler.append(v)
+    if not degerler:  # ölçüt hesaplanamıyorsa (ör. tek sınıflı küçük küme) aralık yok
+        return float("nan"), float("nan")
     return float(np.percentile(degerler, 2.5)), float(np.percentile(degerler, 97.5))
 
 
