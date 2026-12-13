@@ -1,0 +1,356 @@
+{
+  "tarih": "2026-12-13T20:44:15.082946+00:00",
+  "set_boyutlari": {
+    "smishx": {
+      "satir": 1200,
+      "tekil": 1027,
+      "url_orani": 0.5275,
+      "siniflar": {
+        "legitimate": 622,
+        "spam": 319,
+        "smishing": 259
+      }
+    },
+    "sp24": {
+      "satir": 68029,
+      "tekil": 12752,
+      "url_orani": 0.9976,
+      "siniflar": {
+        "malicious": 68029
+      }
+    },
+    "uci": {
+      "satir": 5574,
+      "tekil": 5097,
+      "url_orani": 0.0301,
+      "siniflar": {
+        "legitimate": 4827,
+        "spam": 747
+      }
+    },
+    "mendeley": {
+      "satir": 5971,
+      "tekil": 5703,
+      "url_orani": 0.0467,
+      "siniflar": {
+        "legitimate": 4844,
+        "smishing": 638,
+        "spam": 489
+      }
+    }
+  },
+  "sp24_ingilizce": {
+    "satir": 20329,
+    "tekil": 5134
+  },
+  "test_boyutlari": {
+    "SP24 (İngilizce, SmishX'te yok)": {
+      "n": 4911,
+      "siniflar": {
+        "malicious": 4911
+      }
+    },
+    "UCI (SmishX'te yok)": {
+      "n": 4574,
+      "siniflar": {
+        "legitimate": 4012,
+        "spam": 562
+      }
+    },
+    "Mendeley (SmishX ve UCI'de yok)": {
+      "n": 724,
+      "siniflar": {
+        "legitimate": 413,
+        "smishing": 172,
+        "spam": 139
+      }
+    }
+  },
+  "d4_boyut": {
+    "egitim": 973,
+    "test_satir": 227,
+    "test": {
+      "spam": 67,
+      "legitimate": 58,
+      "smishing": 54
+    }
+  },
+  "smishx_ortusme": {
+    "smishing": {
+      "uci": 32,
+      "mendeley": 37,
+      "sp24": 161
+    },
+    "spam": {
+      "uci": 10,
+      "mendeley": 11,
+      "sp24": 218
+    },
+    "legitimate": {
+      "uci": 487,
+      "mendeley": 535,
+      "sp24": 16
+    },
+    "mendeley_ici_uci": {
+      "mendeley_tekil": 5703,
+      "uci_de_de_var": 4924
+    }
+  },
+  "url_regex_if_URL_uyumu": 0.9942,
+  "koken_etiket_saflik": {
+    "n": 918,
+    "dogruluk": 0.9434
+  },
+  "kaynak_disi_mesru_url_orani": 0.7414,
+  "smishx_url_orani_sinif": {
+    "legitimate": 0.1141,
+    "smishing": 0.9421,
+    "spam": 0.9969
+  },
+  "lr_ozellikleri": {
+    "zararli_yonunde": [
+      [
+        "https",
+        9.568
+      ],
+      [
+        "tx vc",
+        4.915
+      ],
+      [
+        "vc",
+        4.915
+      ],
+      [
+        "tx",
+        4.915
+      ],
+      [
+        "https tx",
+        4.849
+      ],
+      [
+        "http",
+        4.125
+      ],
+      [
+        "stop",
+        3.628
+      ],
+      [
+        "your",
+        3.567
+      ],
+      [
+        "information",
+        2.839
+      ],
+      [
+        "our",
+        2.822
+      ],
+      [
+        "delivery",
+        2.822
+      ],
+      [
+        "link",
+        2.727
+      ],
+      [
+        "cc",
+        2.682
+      ],
+      [
+        "td",
+        2.632
+      ],
+      [
+        "de",
+        2.515
+      ],
+      [
+        "optout",
+        2.46
+      ],
+      [
+        "www",
+        2.434
+      ],
+      [
+        "18",
+        2.402
+      ],
+      [
+        "click",
+        2.382
+      ],
+      [
+        "la",
+        2.31
+      ],
+      [
+        "qi",
+        2.31
+      ],
+      [
+        "qi lv",
+        2.31
+      ],
+      [
+        "lv",
+        2.31
+      ],
+      [
+        "co",
+        2.278
+      ],
+      [
+        "txt",
+        2.235
+      ],
+      [
+        "optout https",
+        2.193
+      ],
+      [
+        "000",
+        2.177
+      ],
+      [
+        "join",
+        2.17
+      ],
+      [
+        "account",
+        2.162
+      ],
+      [
+        "com",
+        2.091
+      ]
+    ],
+    "mesru_yonunde": [
+      [
+        "my",
+        -3.046
+      ],
+      [
+        "it",
+        -2.544
+      ],
+      [
+        "do",
+        -2.513
+      ],
+      [
+        "that",
+        -2.398
+      ],
+      [
+        "what",
+        -2.344
+      ],
+      [
+        "but",
+        -2.234
+      ],
+      [
+        "one",
+        -2.232
+      ],
+      [
+        "will",
+        -2.209
+      ],
+      [
+        "ok",
+        -2.137
+      ],
+      [
+        "info stop",
+        -2.109
+      ],
+      [
+        "thanks",
+        -1.974
+      ],
+      [
+        "know",
+        -1.919
+      ],
+      [
+        "you",
+        -1.839
+      ],
+      [
+        "then",
+        -1.838
+      ],
+      [
+        "great",
+        -1.713
+      ],
+      [
+        "me",
+        -1.674
+      ],
+      [
+        "da",
+        -1.657
+      ],
+      [
+        "plan",
+        -1.634
+      ],
+      [
+        "going",
+        -1.617
+      ],
+      [
+        "like",
+        -1.616
+      ],
+      [
+        "feedback",
+        -1.576
+      ],
+      [
+        "time",
+        -1.574
+      ],
+      [
+        "kfc",
+        -1.57
+      ],
+      [
+        "am",
+        -1.569
+      ],
+      [
+        "home",
+        -1.565
+      ],
+      [
+        "good",
+        -1.551
+      ],
+      [
+        "been",
+        -1.549
+      ],
+      [
+        "sorry",
+        -1.544
+      ],
+      [
+        "hope",
+        -1.534
+      ],
+      [
+        "help for",
+        -1.501
+      ]
+    ]
+  }
+}
