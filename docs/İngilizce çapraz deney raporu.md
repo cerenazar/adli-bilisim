@@ -16,7 +16,7 @@ yalnızca %27,6'sı doğru sınıflanıyor. Aynı tuzak Türkçe verilerde de ku
 oltalamayı birleştiren bir set, kendi içinde %100 verirken güncel meşru mesajların yarısını oltalama sayıyor.
 
 Gece çalışan yerel LLM (qwen3:8b, eğitimsiz, SmishX'in talimatıyla) bu tabloyu tamamlıyor. LLM SmishX
-içinde ML'in gerisinde kalıyor (%96,1'e karşı LR %98,8), ama kaynak dışı mesajlarda belirgin biçimde önde
+içinde ML'in gerisinde kalıyor (%96,4'e karşı LR %98,2), ama kaynak dışı mesajlarda belirgin biçimde önde
 (%82,8'e karşı %63,0). UCI ve Mendeley'de de üstün. Yani köken kestirmesi asıl olarak *eğitilen*
 modelleri yanıltıyor. Yine de LLM'in meşru doğruluğu kaynak dışında %67,2'ye düşüyor. Yanlış işaretlediği
 19 meşru mesajın 17'sinde kısaltılmış ya da markaya ait kısa bağlantı var (Walmart `w-mt.co`, Amazon
@@ -190,8 +190,8 @@ her iki yönde de yanılıyor. SP24'te yüksek görünen yakalama oranı da ayn�
 Kurulum: SmishX'in tespit talimatı (`main.py`) aynen, model yerel qwen3:8b (Ollama, Q4_K_M), sıcaklık 0,
 dış bağlam yok. Bu, makaledeki "bağlamsız" koşulun yerel karşılığıdır; GPT-4o ile aynı sonucu vermesi
 beklenmez. SmishX kodu bağlam yokken talimata "No URL in the SMS" ekliyor; mesajda URL varken bu yanlış
-bilgi olacağı için eklenmedi. 1.227 öncelikli mesajın hepsi ve SmishX'in geri kalanından 848 tekil
-mesajın [SMISHX_DIGER_N]'i işlendi; mesaj başına ortalama 10–20 saniye sürdü. Yanıtlardan [BICIM_HATASI]'inde
+bilgi olacağı için eklenmedi. 1.179 öncelikli mesajın (179 + 400 + 300 + 300) ve SmishX'in geri kalanındaki 848 tekil
+mesajın hepsi (toplam 2.027) işlendi; mesaj başına ortalama 10–20 saniye sürdü. Yanıtlardan 10'unda
 JSON biçimi bozuktu; SmishX kodundaki gibi bunlar "zararlı" sayıldı.
 
 ML ile karşılaştırma aynı mesajlarda yapıldı; fark kesin McNemar testiyle sınandı (yalnızca birinin doğru
@@ -200,7 +200,7 @@ bildiği mesaj sayıları). ML sütununda LR var; NB ve SVM sonuçları aynı y�
 
 | Test kümesi | n | LLM dengeli (%95 GA) | LLM meşru | LLM zararlı | LR dengeli | Yalnız LLM doğru / yalnız LR doğru | McNemar p |
 |---|---|---|---|---|---|---|---|
-| SmishX içi (kaynak dışı olmayan) | [SMISHX_DIGER_SATIR] |
+| SmishX içi (kaynak dışı olmayan) | 848 | %96,4 (95,0–97,6) | %96,7 | %96,0 | %98,2 | 8 / 26 | 0,003 |
 | SmishX kaynak dışı | 179 | %82,8 (76,3–88,8) | %67,2 | %98,3 | %63,0 | 31 / 8 | < 0,001 |
 | UCI 2011 örneklemi | 400 | %91,0 (88,3–93,8) | %98,5 | %83,5 | %78,5 | 59 / 9 | < 0,001 |
 | Mendeley örneklemi | 300 | %93,0 (90,5–95,2) | %100 | %86,0 | %77,5 | 69 / 7 | < 0,001 |
@@ -210,7 +210,7 @@ SmishX içinde LR, kaynak dışı test kümelerinin hepsinde LLM öne geçiyor. 
 olarak öğrenilmiş bir kestirmeden geldiğini doğruluyor: hiç eğitilmemiş bir model SmishX'in kaynak
 yapısını öğrenemez, dolayısıyla onun kaynak dışındaki düşüşü yalnızca mesajların zorluğunu yansıtır.
 
-LLM'in de düştüğü yer var: meşru doğruluğu SmishX içinde [SMISHX_DIGER_MESRU], kaynak dışında %67,2. Bu düşüş
+LLM'in de düştüğü yer var: meşru doğruluğu SmishX içinde %96,7, kaynak dışında %67,2. Bu düşüş
 kestirmeden değil, kaynak dışı meşru mesajların daha zor olmasından geliyor; SmishX'in raporladığı
 %98,2'lik meşru doğruluğunun neden kolay örneklere dayandığını da gösteriyor. Makalede bağlamsız GPT-4o'nun
 URL'li meşru mesajlardaki doğruluğu %71,4; Druker'in yeniden üretiminde tam SmishX'in özgüllüğü %67,6.
