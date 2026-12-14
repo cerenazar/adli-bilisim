@@ -15,9 +15,20 @@ tamamen güncel meşru bildirimlerde: Amazon kargo, WhatsApp kodu, banka uyarıs
 yalnızca %27,6'sı doğru sınıflanıyor. Aynı tuzak Türkçe verilerde de kuruluyor: eski gerçek meşru mesajlarla sentetik
 oltalamayı birleştiren bir set, kendi içinde %100 verirken güncel meşru mesajların yarısını oltalama sayıyor.
 
-Bu bulgu projemize iki şey söylüyor. Birincisi, SmishX'e "biz de %98 aldık" diye karşılık vermek anlamsız;
+Gece çalışan yerel LLM (qwen3:8b, eğitimsiz, SmishX'in talimatıyla) bu tabloyu tamamlıyor. LLM SmishX
+içinde ML'in gerisinde kalıyor (%96,1'e karşı LR %98,8), ama kaynak dışı mesajlarda belirgin biçimde önde
+(%82,8'e karşı %63,0). UCI ve Mendeley'de de üstün. Yani köken kestirmesi asıl olarak *eğitilen*
+modelleri yanıltıyor. Yine de LLM'in meşru doğruluğu kaynak dışında %67,2'ye düşüyor. Yanlış işaretlediği
+19 meşru mesajın 17'sinde kısaltılmış ya da markaya ait kısa bağlantı var (Walmart `w-mt.co`, Amazon
+`a.co`, `bit.ly`). Bunları ayırmak için bağlantının nereye gittiğini ve sayfanın kime ait olduğunu bilmek
+gerekiyor, ki bu da projemizin URL ve sayfa modüllerinin işi.
+
+Bu bulgu projemize üç şey söylüyor. Birincisi, SmishX'e "biz de %98 aldık" diye karşılık vermek anlamsız;
 o veri setinde %98 kolay. İkincisi, kendi Türkçe veri setimizi kurarken meşru ve oltalama örneklerini
-aynı dönemden ve mümkünse aynı kanaldan toplamamız, testi de kaynağa göre ayırmamız gerekiyor.
+aynı dönemden ve mümkünse aynı kanaldan toplamamız, testi de kaynağa göre ayırmamız gerekiyor. Üçüncüsü,
+"GPT yerine eğitilmiş ML" fikri bu veride desteklenmiyor: yalnızca metinle eğitilen ML, eğitimsiz küçük
+bir LLM'den daha kırılgan. Farkımızı model türünde değil, metnin yanına URL ve sayfa kanıtını koymakta
+aramalıyız.
 
 ## 1. Neden bu deney?
 
@@ -176,12 +187,48 @@ her iki yönde de yanılıyor. SP24'te yüksek görünen yakalama oranı da ayn�
 
 ## 7. Bulgu 5: Yerel LLM (eğitimsiz) aynı tuzağa düşüyor mu?
 
-[SABAH DOLDURULACAK: qwen3:8b sonuçları, `eval/sonuclar/ingilizce/d5_llm_qwen3_8b.csv`]
-
 Kurulum: SmishX'in tespit talimatı (`main.py`) aynen, model yerel qwen3:8b (Ollama, Q4_K_M), sıcaklık 0,
 dış bağlam yok. Bu, makaledeki "bağlamsız" koşulun yerel karşılığıdır; GPT-4o ile aynı sonucu vermesi
 beklenmez. SmishX kodu bağlam yokken talimata "No URL in the SMS" ekliyor; mesajda URL varken bu yanlış
-bilgi olacağı için eklenmedi.
+bilgi olacağı için eklenmedi. 1.227 öncelikli mesajın hepsi ve SmishX'in geri kalanından 848 tekil
+mesajın [SMISHX_DIGER_N]'i işlendi; mesaj başına ortalama 10–20 saniye sürdü. Yanıtlardan [BICIM_HATASI]'inde
+JSON biçimi bozuktu; SmishX kodundaki gibi bunlar "zararlı" sayıldı.
+
+ML ile karşılaştırma aynı mesajlarda yapıldı; fark kesin McNemar testiyle sınandı (yalnızca birinin doğru
+bildiği mesaj sayıları). ML sütununda LR var; NB ve SVM sonuçları aynı yönde
+(`eval/sonuclar/ingilizce/d5_llm_ml_eslesik_qwen3_8b.csv`).
+
+| Test kümesi | n | LLM dengeli (%95 GA) | LLM meşru | LLM zararlı | LR dengeli | Yalnız LLM doğru / yalnız LR doğru | McNemar p |
+|---|---|---|---|---|---|---|---|
+| SmishX içi (kaynak dışı olmayan) | [SMISHX_DIGER_SATIR] |
+| SmishX kaynak dışı | 179 | %82,8 (76,3–88,8) | %67,2 | %98,3 | %63,0 | 31 / 8 | < 0,001 |
+| UCI 2011 örneklemi | 400 | %91,0 (88,3–93,8) | %98,5 | %83,5 | %78,5 | 59 / 9 | < 0,001 |
+| Mendeley örneklemi | 300 | %93,0 (90,5–95,2) | %100 | %86,0 | %77,5 | 69 / 7 | < 0,001 |
+| SP24 örneklemi (yalnız zararlı) | 300 | — | — | %98,3 (97,0–99,7) | %93,7 duyarlılık | 19 / 5 | 0,007 |
+
+SmishX içinde LR, kaynak dışı test kümelerinin hepsinde LLM öne geçiyor. Bu, Bölüm 5'teki düşüşün asıl
+olarak öğrenilmiş bir kestirmeden geldiğini doğruluyor: hiç eğitilmemiş bir model SmishX'in kaynak
+yapısını öğrenemez, dolayısıyla onun kaynak dışındaki düşüşü yalnızca mesajların zorluğunu yansıtır.
+
+LLM'in de düştüğü yer var: meşru doğruluğu SmishX içinde [SMISHX_DIGER_MESRU], kaynak dışında %67,2. Bu düşüş
+kestirmeden değil, kaynak dışı meşru mesajların daha zor olmasından geliyor; SmishX'in raporladığı
+%98,2'lik meşru doğruluğunun neden kolay örneklere dayandığını da gösteriyor. Makalede bağlamsız GPT-4o'nun
+URL'li meşru mesajlardaki doğruluğu %71,4; Druker'in yeniden üretiminde tam SmishX'in özgüllüğü %67,6.
+Bizim yerel modelimizin kaynak dışı meşru doğruluğu da bu aralıkta (%67,2). Kümeler farklı olduğundan bu
+benzerlik yalnızca yön gösterir.
+
+LLM'in yanlış işaretlediği 19 meşru mesajın 17'sinde bağlantı var: beşi Walmart kargo bildirimi
+(`w-mt.co`), ikisi Amazon (`a.co`), diğerleri `bit.ly`, Zoom, Kotak gibi bağlantılar. Modelin 19
+gerekçesinin hepsi URL'den söz ediyor, 16'sı açıkça "kısaltılmış URL" diyor; birçoğu mesajın meşru bir
+bildirime benzediğini kabul edip yine de bağlantı yüzünden zararlı diyor. İki mesajın metni SmishX'in
+kendi dosyasında bozuk kodlanmış (İbranice ve Rusça metinler iki kez UTF-8'e çevrilmiş); model bunları
+okuyamıyor. UCI'de kaçırdığı 33 spam'in yalnızca
+ikisinde URL var; çoğu 2000'lerin ücretli hat ve "bizi arayın" reklamları.
+
+İki uyarı. Birincisi, eğitim verisi sızıntısı: UCI 2011'den beri, SP24 Mayıs 2024'ten beri herkese
+açık. qwen3'ün bu mesajları eğitimde görmüş olması mümkün ve bu UCI, Mendeley ve SP24 sonuçlarını
+şişirebilir. Kaynak dışı küme ise incelediğimiz üç açık sette bulunmadığı için sızıntıdan en az etkilenmesi
+beklenen kümedir (başka bir açık sette bulunup bulunmadığı **doğrulanmadı**). İkincisi, bu bir 8B modeldir; GPT-4o ile aynı deney yapılmadı.
 
 ## 8. Bulgu 6: Türkçede de aynı tuzak
 
@@ -242,12 +289,14 @@ setinde setler arası bir inceleme ve Türkçe veri seti için tasarım kurallar
 **Araştırma soruları**
 - AS1: SmishX setinde sınıf etiketi ile mesajın kaynağı ve dönemi ne ölçüde örtüşüyor?
 - AS2: Bu örtüşme, rastgele bölmeyle ölçülen başarıyı ne kadar şişiriyor?
-- AS3: Eğitimsiz bir LLM bu şişmeden etkileniyor mu, yoksa yalnızca eğitilen modeller mi?
+- AS3: Eğitimsiz bir LLM bu şişmeden etkileniyor mu, yoksa yalnızca eğitilen modeller mi? (İlk yanıt:
+  kestirme eğitilen modelleri vuruyor; LLM'in düşüşü daha küçük ve zorluktan kaynaklanıyor.)
 - AS4: Aynı tuzak Türkçe hazır setleri birleştirince de kuruluyor mu?
 
 **Önerilen katkı cümlesi:** SmishX setinin meşru mesajlarının %78'inin 2011 UCI'den, zararlılarının
 %66'sının 2022–23 SP24'ten geldiğini gösteriyoruz; kaynak dışı testte üç metin sınıflandırıcısının
-(NB, LR, SVM) dengeli doğruluğu %97–98'den %63–65'e iniyor.
+(NB, LR, SVM) dengeli doğruluğu %97–98'den %63–65'e iniyor, eğitimsiz yerel bir LLM ise %83'te kalıyor.
+Kalan hataların neredeyse hepsi bağlantılı meşru bildirimlerde ve metnin ötesinde kanıt gerektiriyor.
 
 **Türkçe veri setimiz için çıkan kurallar** (H2'ye doğrudan uygulanabilir)
 1. Meşru ve oltalama mesajları aynı dönemden toplanmalı. 2015–16 TurkishSMSCollection, 2026 oltalamasının
@@ -266,8 +315,11 @@ UBMK, APWG eCrime. Kısa bir "değerlendirme yöntemi" bildirisi olarak
 ya da Türkçe veri seti makalesinin bir bölümü olarak yazılabilir.
 
 **Yayından önce eksikler**
-- Yerel LLM sonuçlarının tamamlanması (bkz. Bölüm 7) ve mümkünse GPT-4o ile bağlamsız koşulun 179 kaynak
-  dışı mesajda çalıştırılması (tahmini maliyet birkaç dolar, **doğrulanmadı**).
+- GPT-4o ile bağlamsız koşulun 179 kaynak dışı mesajda çalıştırılması (tahmini maliyet birkaç dolar,
+  **doğrulanmadı**); ikinci bir yerel modelle (ör. farklı bir aile) tekrar.
+- LLM'in hatalı 17 bağlantılı meşru mesajı için yalnızca alan adı bilgisi (kısaltıcı mı, markanın kendi
+  alanı mı) eklenince kararın değişip değişmediğinin sınanması. Bu, "metin + bağlantı" katkısını
+  sayfaları açmadan ölçmenin en ucuz yolu.
 - 179 kaynak dışı mesajın ve SP24'le çakışan 16 meşru mesajın ikinci bir kişi tarafından etiket kontrolü.
 - SmishX'in meşru mesajları aldığı Kaggle setinin bulunup köken tablosuna eklenmesi.
 - Druker (2026) ve arXiv 2607.11707'nin tam metinlerinin okunması.
@@ -288,6 +340,8 @@ ya da Türkçe veri seti makalesinin bir bölümü olarak yazılabilir.
   mesajlarda URL oranını düşürmüş olabilir: URL'si ölmüş eski bir meşru mesaj sete giremiyor.
 - ML modellerinin hiperparametreleri sabit tutuldu, ayar araması yapılmadı. Daha güçlü modellerin
   (BERT vb.) aynı düşüşü gösterip göstermediği sınanmadı.
+- LLM tek bir küçük modelle (qwen3:8b, 4 bit nicemleme) ve tek bir talimatla denendi; sonuçlar talimata
+  duyarlı olabilir. Eğitim verisi sızıntısı dışlanamıyor (Bölüm 7).
 - SmishX'in tam hattı (dış bağlamla) çalıştırılamadı. "SmishX de kaynak dışında düşer" denemez; yalnızca
   "SmishX'in raporladığı başarı ağırlıkla kolay örneklerden oluşuyor" denebilir.
 - Türkçe deneyde oltalama tarafı sentetik (Oltanom); gerçek oltalama yalnızca 88 IMC25 mesajı.
