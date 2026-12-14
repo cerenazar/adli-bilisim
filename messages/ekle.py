@@ -1,9 +1,15 @@
 """Mesaj kayıt aracı: oltalama mesajını maskeleyip tekilleştirerek kaydeder (H2).
 
 Her mesaj data/messages/mesajlar.jsonl dosyasına bir satır olarak yazılır. Kayıt sırasında:
-  1. Kişisel veriler maskelenir: TCKN (resmî sağlama algoritmasıyla doğrulanan 11 hane), cep telefonu,
-     IBAN, kart numarası, e-posta, "Sayın AD SOYAD" kalıbı. Ne maskelendiği kayda yazılır.
-     Dolandırıcının yerleştirdiği bu bilgiler analiz için gereksizdir (CLAUDE.md, KVKK bölümü).
+  1. Kişisel veriler maskelenir (CLAUDE.md, KVKK bölümü; karar 14.12.2026). Ne maskelendiği kayda yazılır.
+     - Silinenler (geri döndürülemez): TCKN (resmî sağlama algoritmasıyla doğrulanan 11 hane), IBAN, kart
+       numarası, e-posta, "Sayın AD SOYAD" kalıbı, avukat adları, kargo takip/sipariş numarası; meşru
+       mesajlarda ayrıca tutar.
+     - Takma ada çevrilenler: cep telefonu numaraları <TEL:xxxxxxxxxx> olur. Değer, yalnızca yerelde duran
+       gizli bir anahtarla HMAC-SHA256'dan geçirilir. Aynı numara her mesajda aynı takma ada dönüşür, böylece
+       kampanyalar ilişkilendirilebilir; anahtar olmadan numara geri bulunamaz (telefon numarası uzayı küçük
+       olduğu için anahtarsız düz özet geri çözülebilirdi). Anahtar data/gizli/ altında kalır, kimseyle
+       paylaşılmaz.
   2. URL'ler ayrılır (defang geri alınır), mesajın iddia ettiği marka ve tema metin modülünden ÖNERİ olarak
      eklenir (etiketleyen: otomatik_oneri). Son etiketi insan verir.
   3. Tekillik: normalleştirilmiş metnin SHA-256 özeti. Aynı mesaj ikinci kez eklenmez.
@@ -19,8 +25,10 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import hmac
 import json
 import re
+import secrets
 from datetime import UTC, datetime
 from pathlib import Path
 
@@ -29,8 +37,10 @@ from analyzers.url import refang
 
 KOK = Path(__file__).resolve().parent.parent
 MESAJLAR = KOK / "data" / "messages" / "mesajlar.jsonl"
+ANAHTAR = KOK / "data" / "gizli" / "takma_ad_anahtari"
 KAYNAK_TURLERI = ("x_ekran", "sikayetvar", "haber", "forum", "imc25", "gonullu", "sentetik", "diger")
 KANALLAR = ("sms", "whatsapp", "eposta", "bilinmiyor")
+SINIFLAR = ("oltalama", "mesru")
 
 # --- Maskeleme ----------------------------------------------------------------------------------
 
@@ -46,6 +56,14 @@ AVUKAT = re.compile(r"\b(Av\.|Avukat)\s*((?:[A-ZÇĞİÖŞÜ][A-Za-zÇĞİÖŞÜ
 AD_DEGIL = {"musterimiz", "musteri", "kullanici", "kullanicimiz", "abonemiz", "abone", "uyemiz", "vatandasimiz",
             "vatandas", "yetkili", "ilgili", "alici", "aliciya", "hesap", "kart", "sahibi", "aday", "sevgili",
             "degerli", "uye", "musterilerimiz", "kullanicilarimiz", "veli", "hasta", "mukellef", "sigortali"}
+# Kargo takip / sipariş / gönderi numarası: yalnızca önünde bu sözcüklerden biri varsa ("Takip no: 123…").
+# Numara en az 6 karakter ve en az bir rakam içermeli; "takip no" sonrası sıradan bir sözcük maskelenmez.
+TAKIP = re.compile(
+    r"\b((?:kargo\s+)?(?:takip|g[öo]nderi|sipari[şs]|order|barkod|referans)"
+    r"(?:\s+(?:no|numaras[ıi]|numaran[ıi]z|kodu|kodunuz))?\s*[:#]?\s*)"
+    r"(?=[A-Z0-9-]*\d)([A-Z0-9][A-Z0-9-]{5,})\b", re.I)
+# Tutar (yalnızca meşru mesajlarda: oltalamada tutarı dolandırıcı yazar ve analiz için anlamlıdır)
+TUTAR = re.compile(r"(?:₺\s?\d[\d.]*(?:,\d{1,2})?|\b\d[\d.]*(?:,\d{1,2})?\s?(?:(?:TL|TRY)\b|₺))")
 
 
 def tckn_gecerli(s: str) -> bool:
@@ -57,8 +75,25 @@ def tckn_gecerli(s: str) -> bool:
     return on == d[9] and sum(d[:10]) % 10 == d[10]
 
 
-def maskele(metin: str) -> tuple[str, list[str]]:
-    """(maskeli metin, uygulanan maske türleri)"""
+def _anahtar(yol: Path | None = None) -> bytes:
+    """Takma ad anahtarı; yoksa bir kez üretilir. Anahtar değişirse eski takma adlar yenileriyle eşleşmez."""
+    yol = yol or ANAHTAR
+    if not yol.exists():
+        yol.parent.mkdir(parents=True, exist_ok=True)
+        yol.write_bytes(secrets.token_bytes(32))
+        yol.chmod(0o600)
+    return yol.read_bytes()
+
+
+def telefon_takma_adi(numara: str, anahtar: bytes | None = None) -> str:
+    """Biçimden bağımsız takma ad: "+90 532 111 22 33", "0532 1112233" ve "5321112233" aynı sonucu verir."""
+    rakam = re.sub(r"\D", "", numara)
+    rakam = rakam[-10:]  # ülke kodu ve baştaki 0 atılır: 5xxxxxxxxx
+    return hmac.new(anahtar or _anahtar(), rakam.encode(), hashlib.sha256).hexdigest()[:10]
+
+
+def maskele(metin: str, mesru: bool = False, anahtar: bytes | None = None) -> tuple[str, list[str]]:
+    """(maskeli metin, uygulanan maske türleri). mesru=True ise tutarlar da maskelenir."""
     turler: list[str] = []
 
     def degistir(desen: re.Pattern, jeton: str, kosul=lambda m: True):
@@ -75,7 +110,18 @@ def maskele(metin: str) -> tuple[str, list[str]]:
     degistir(IBAN, "IBAN")
     degistir(KART, "KART")
     degistir(ON_BIR_HANE, "TCKN", lambda m: tckn_gecerli(m.group(0)))
-    degistir(CEP, "TELEFON")
+
+    def telefon(m: re.Match) -> str:
+        turler.append("TEL")
+        return f"<TEL:{telefon_takma_adi(m.group(0), anahtar)}>"
+    metin = CEP.sub(telefon, metin)
+
+    def takip(m: re.Match) -> str:
+        turler.append("TAKIP_NO")
+        return f"{m.group(1)}<TAKIP_NO>"
+    metin = TAKIP.sub(takip, metin)
+    if mesru:
+        degistir(TUTAR, "TUTAR")
 
     def hitap(m: re.Match) -> str:
         sozcukler = m.group(2).split()
@@ -109,19 +155,23 @@ def kayitlari_oku(yol: Path = MESAJLAR) -> list[dict]:
 
 def kayit_olustur(metin: str, kaynak_turu: str, kanal: str = "bilinmiyor", ay: str | None = None,
                   gonderen_turu: str = "bilinmiyor", sentetik: bool = False, dosya: Path | None = None,
-                  not_: str | None = None, ek: dict | None = None) -> dict:
+                  not_: str | None = None, ek: dict | None = None, sinif: str = "oltalama",
+                  gonderen_no: str | None = None) -> dict:
     if kaynak_turu not in KAYNAK_TURLERI:
         raise ValueError(f"kaynak türü {KAYNAK_TURLERI} içinden olmalı")
     if kanal not in KANALLAR:
         raise ValueError(f"kanal {KANALLAR} içinden olmalı")
+    if sinif not in SINIFLAR:
+        raise ValueError(f"sınıf {SINIFLAR} içinden olmalı")
     if sentetik != (kaynak_turu == "sentetik"):
         raise ValueError("sentetik mesajın kaynak türü 'sentetik' olmalı (ve tersi)")
-    maskeli, maskeler = maskele(metin.strip())
+    maskeli, maskeler = maskele(metin.strip(), mesru=sinif == "mesru")
     analiz = analiz_et(maskeli)
     simdi = datetime.now(UTC)
     kayit = {
         "metin": maskeli,
         "maskeler": maskeler,
+        "sinif": sinif,
         "kaynak_turu": kaynak_turu,
         "kanal": kanal,
         "gonderen_turu": gonderen_turu,
@@ -133,6 +183,10 @@ def kayit_olustur(metin: str, kaynak_turu: str, kanal: str = "bilinmiyor", ay: s
         "eklenme_utc": simdi.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "metin_ozeti": metin_ozeti(maskeli),
     }
+    if gonderen_no:
+        # Göndericinin numarası da takma ada çevrilir; alfanumerik başlıklar ("PTT", "TEB") olduğu gibi kalır
+        kayit["gonderen_takma_adi"] = (telefon_takma_adi(gonderen_no) if re.fullmatch(r"[\d\s+()-]{7,}", gonderen_no)
+                                       else gonderen_no.strip())
     if dosya:
         kayit["kaynak_dosya_sha256"] = hashlib.sha256(dosya.read_bytes()).hexdigest()
     if not_:
@@ -161,12 +215,14 @@ def main() -> None:
     p.add_argument("--kaynak", required=True, choices=KAYNAK_TURLERI)
     p.add_argument("--kanal", default="bilinmiyor", choices=KANALLAR)
     p.add_argument("--gonderen", default="bilinmiyor", help="alfanumerik | kisa_kod | gsm | bilinmiyor")
+    p.add_argument("--gonderen-no", help="göndericinin numarası ya da başlığı (numaralar takma ada çevrilir)")
+    p.add_argument("--sinif", default="oltalama", choices=SINIFLAR)
     p.add_argument("--ay", help="mesajın görüldüğü ay, YYYY-AA")
     p.add_argument("--dosya", type=Path, help="yazıya geçirilen ekran görüntüsü (yalnızca özeti tutulur)")
     p.add_argument("--not", dest="not_", help="kısa not (kişisel bilgi yazmayın)")
     a = p.parse_args()
     kayit, yeni = ekle(kayit_olustur(a.metin, a.kaynak, a.kanal, a.ay, a.gonderen, a.kaynak == "sentetik",
-                                     a.dosya, a.not_))
+                                     a.dosya, a.not_, sinif=a.sinif, gonderen_no=a.gonderen_no))
     print(("Eklendi " if yeni else "Zaten var ") + kayit["mesaj_id"], "| maskeler:", kayit["maskeler"] or "-",
           "| öneri:", kayit["oneri"]["iddia_edilen_marka"], kayit["oneri"]["tema"], "| URL:", kayit["urller"])
     if "AD" not in kayit["maskeler"]:

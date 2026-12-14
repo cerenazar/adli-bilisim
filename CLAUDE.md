@@ -155,8 +155,17 @@ KVKK veri toplamayı ve hazır veri setlerini kullanmayı **engellemez**. Uygula
 - Hazır veri setleri (Oltanom, TurkishSMSCollection, IMC25, PhreshPhish vb.) serbestçe kullanılır; lisansına uyulur, kaynak gösterilir.
 - Mesajlar yalnızca açık kaynaklardan (X, Şikayetvar, haberler, hazır setler) toplanır; gönüllü toplanmadığı için
   açık rıza / aydınlatma metni / etik kurul gerekmez. (Gönüllüden toplanacaksa bu karar yeniden ele alınır.)
-- Mesaj metnine dolandırıcının yerleştirdiği ad, TCKN, telefon gibi bilgiler `<AD>`, `<TCKN>`, `<TELEFON>` ile
-  maskelenir; paylaşan kişinin kullanıcı adı tutulmaz. (Analiz için gereksiz, maliyeti yok.)
+- Maskeleme (karar 14.12.2026; yayımlanmasa da uygulanır: veri hocaya teslim edildiğinde KVKK md. 28/1-(a)
+  kişisel kullanım istisnası düşer, md. 28/1-(b) araştırma istisnası anonimleştirmeye bağlıdır). Araç:
+  `messages/ekle.py`.
+  - **Silinir:** ad soyad, TCKN, IBAN, kart no, e-posta (`<AD>`, `<TCKN>`…), kargo takip/sipariş no
+    (`<TAKIP_NO>`); meşru mesajlarda ayrıca tutar (`<TUTAR>`).
+  - **Takma ada çevrilir:** cep telefonu ve gönderici numarası → `<TEL:xxxxxxxxxx>` (gizli anahtarlı
+    HMAC-SHA256). Aynı numara hep aynı takma ada dönüşür, kampanya ilişkilendirmesi korunur. Anahtar
+    `data/gizli/` altında kalır, paylaşılmaz.
+  - **Dokunulmaz:** kurum adı, bağlantı, alan adı, alfanumerik gönderici başlığı, kurumsal numaralar (444, 0850).
+  - Paylaşan kişinin kullanıcı adı tutulmaz.
+  - Sayfalardaki mağdur verisi maskeleme konusu değildir: hiç kaydedilmez (md. 16/4).
 - Ham veri (`data/`) GitHub'a gönderilmez (`.gitignore`).
 - Defang, ay düzeyine indirme, tekillik kontrolü, veri belgesi gibi **yayın kuralları uygulanmaz**.
 - Sunumda bir slaytla "KVKK açısından ne yapıldı" anlatılır.

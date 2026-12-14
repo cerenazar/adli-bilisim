@@ -99,38 +99,159 @@
     },
     {
       "gun": "2026-12-06",
-      "toplayici_calisma": 2,
-      "yeni_sgb_kaydi": 66,
-      "yakalama_denemesi": 103,
-      "canli": 18,
-      "butunluk_ok": 103,
+      "toplayici_calisma": 3,
+      "yeni_sgb_kaydi": 111,
+      "yakalama_denemesi": 171,
+      "canli": 25,
+      "butunluk_ok": 171,
       "nedenler": {
-        "zaman_asimi": 20,
-        "canli": 18,
-        "bos": 14,
-        "engel": 8,
-        "park": 26,
-        "dns_yok": 9,
-        "http_hata": 5,
+        "zaman_asimi": 32,
+        "canli": 25,
+        "bos": 20,
+        "engel": 15,
+        "park": 52,
+        "dns_yok": 12,
+        "http_hata": 12,
         "tor_erisemedi": 1,
         "tr_engel": 1,
         "gizleme": 1
       }
+    },
+    {
+      "gun": "2026-12-07",
+      "toplayici_calisma": 1,
+      "yeni_sgb_kaydi": 36,
+      "yakalama_denemesi": 123,
+      "canli": 18,
+      "butunluk_ok": 123,
+      "nedenler": {
+        "bos": 8,
+        "park": 46,
+        "zaman_asimi": 22,
+        "canli": 18,
+        "http_hata": 9,
+        "engel": 8,
+        "dns_yok": 11,
+        "gizleme": 1
+      }
+    },
+    {
+      "gun": "2026-12-08",
+      "toplayici_calisma": 3,
+      "yeni_sgb_kaydi": 396,
+      "yakalama_denemesi": 450,
+      "canli": 70,
+      "butunluk_ok": 450,
+      "nedenler": {
+        "canli": 70,
+        "dns_yok": 91,
+        "http_hata": 37,
+        "bos": 58,
+        "engel": 24,
+        "park": 107,
+        "zaman_asimi": 58,
+        "gizleme": 4,
+        "tor_erisemedi": 1
+      }
+    },
+    {
+      "gun": "2026-12-09",
+      "toplayici_calisma": 2,
+      "yeni_sgb_kaydi": 213,
+      "yakalama_denemesi": 0,
+      "canli": 0,
+      "butunluk_ok": 0,
+      "nedenler": {}
+    },
+    {
+      "gun": "2026-12-11",
+      "toplayici_calisma": 3,
+      "yeni_sgb_kaydi": 363,
+      "yakalama_denemesi": 300,
+      "canli": 58,
+      "butunluk_ok": 300,
+      "nedenler": {
+        "bos": 34,
+        "canli": 58,
+        "park": 63,
+        "zaman_asimi": 47,
+        "dns_yok": 65,
+        "engel": 17,
+        "http_hata": 14,
+        "tr_engel": 1,
+        "gizleme": 1
+      }
+    },
+    {
+      "gun": "2026-12-12",
+      "toplayici_calisma": 11,
+      "yeni_sgb_kaydi": 213,
+      "yakalama_denemesi": 900,
+      "canli": 87,
+      "butunluk_ok": 900,
+      "nedenler": {
+        "park": 265,
+        "engel": 49,
+        "zaman_asimi": 157,
+        "canli": 87,
+        "dns_yok": 187,
+        "http_hata": 48,
+        "bos": 98,
+        "gizleme": 6,
+        "tr_engel": 1,
+        "tor_erisemedi": 2
+      }
+    },
+    {
+      "gun": "2026-12-13",
+      "toplayici_calisma": 12,
+      "yeni_sgb_kaydi": 45,
+      "yakalama_denemesi": 315,
+      "canli": 28,
+      "butunluk_ok": 315,
+      "nedenler": {
+        "canli": 28,
+        "park": 116,
+        "zaman_asimi": 49,
+        "http_hata": 30,
+        "gizleme": 3,
+        "engel": 28,
+        "bos": 26,
+        "dns_yok": 34,
+        "tr_engel": 1
+      }
+    },
+    {
+      "gun": "2026-12-14",
+      "toplayici_calisma": 3,
+      "yeni_sgb_kaydi": 17,
+      "yakalama_denemesi": 34,
+      "canli": 4,
+      "butunluk_ok": 34,
+      "nedenler": {
+        "park": 8,
+        "engel": 4,
+        "dns_yok": 1,
+        "canli": 4,
+        "http_hata": 5,
+        "bos": 8,
+        "zaman_asimi": 4
+      }
     }
   ],
-  "toplam_deneme": 2986,
+  "toplam_deneme": 5176,
   "nedenler": {
-    "zaman_asimi": 386,
-    "canli": 316,
-    "park": 458,
-    "http_hata": 311,
+    "zaman_asimi": 735,
+    "canli": 588,
+    "park": 1089,
+    "http_hata": 461,
     "olculmedi": 84,
-    "engel": 226,
-    "bos": 460,
-    "gizleme": 23,
-    "dns_yok": 693,
-    "tr_engel": 20,
-    "tor_erisemedi": 9
+    "engel": 363,
+    "bos": 698,
+    "gizleme": 38,
+    "dns_yok": 1085,
+    "tr_engel": 23,
+    "tor_erisemedi": 12
   },
   "neden_aciklamalari": {
     "canli": "Canlı oltalama sayfası yakalandı",
@@ -145,5 +266,5 @@
     "tor_erisemedi": "Türkiye'den açılıyor ama Tor üzerinden açılamadı (altyapı kaynaklı)",
     "olculmedi": "Sayfa açılamadı; neden ölçülmedi (Türkiye erişim denemesi eklenmeden önceki yakalamalar)"
   },
-  "sgb_kaydi": 1214
+  "sgb_kaydi": 2542
 }
