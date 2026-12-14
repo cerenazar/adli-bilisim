@@ -48,6 +48,15 @@ def test_a_duzeyi_mesajdaki_url_yakalanan_sayfa(ortam):
     assert u["labels"]["etiketleyen"] == "otomatik_oneri" and u["labels"]["insan_onayi"] is False
 
 
+def test_mesru_ve_bahis_mesaji_oltalama_sayfasiyla_eslesmez(ortam):
+    # Aynı URL'yi taşısa bile meşru/bahis sınıfındaki mesaj oltalama üçlüsü olmaz
+    for no, sinif in (("M0101", "mesru"), ("M0102", "bahis")):
+        m = {"mesaj_id": no, **kayit_olustur("PTT: Adresiniz eksik hxxps://ptt-kargo[.]xyz/a", "bulwark", "sms",
+                                             sinif=sinif)}
+        ucluler, sayac = o.olustur([m], ortam, {})
+        assert ucluler == [] and sayac[f"sinif_disi_{sinif}"] == 1
+
+
 def test_c_duzeyi_ayni_marka_ve_tema(ortam):
     m = {"mesaj_id": "M0002", **kayit_olustur("PTT: Gonderiniz teslim edilemedi, adres bilgilerinizi guncelleyin <URL>",
                                               "forum", "sms")}

@@ -212,6 +212,11 @@ def olustur(mesajlar: list[dict], db: sqlite3.Connection, etiketler: dict[str, d
     ucluler: list[dict] = []
     sayac: Counter = Counter()
     for m in mesajlar:
+        # Yalnızca oltalama mesajları oltalama sayfalarıyla eşleşir. Meşru, bahis ve reklam mesajları burada
+        # üçlü olmaz (meşru üçlüler resmî sayfalarla ayrı kurulur); eski kayıtlarda sınıf alanı yok = oltalama.
+        if (sinif := m.get("sinif", "oltalama")) != "oltalama":
+            sayac[f"sinif_disi_{sinif}"] += 1
+            continue
         r = mesaj_url = None
         duzey = url_kaynak = None
         if m["sentetik"] and m.get("sentetik_icin"):

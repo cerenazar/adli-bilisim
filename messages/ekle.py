@@ -38,9 +38,11 @@ from analyzers.url import refang
 KOK = Path(__file__).resolve().parent.parent
 MESAJLAR = KOK / "data" / "messages" / "mesajlar.jsonl"
 ANAHTAR = KOK / "data" / "gizli" / "takma_ad_anahtari"
-KAYNAK_TURLERI = ("x_ekran", "sikayetvar", "haber", "forum", "imc25", "gonullu", "sentetik", "diger")
-KANALLAR = ("sms", "whatsapp", "eposta", "bilinmiyor")
-SINIFLAR = ("oltalama", "mesru")
+KAYNAK_TURLERI = ("x_ekran", "sikayetvar", "haber", "forum", "imc25", "bulwark", "gonullu", "kendi_telefon",
+                  "sentetik", "diger")
+KANALLAR = ("sms", "imessage", "whatsapp", "eposta", "bilinmiyor")
+# reklam: gerçek bir işletmenin yasal reklamı; bahis: yasa dışı bahis/kumar tanıtımı (kurum taklidi yok)
+SINIFLAR = ("oltalama", "mesru", "bahis", "reklam")
 
 # --- Maskeleme ----------------------------------------------------------------------------------
 
@@ -73,6 +75,21 @@ def tckn_gecerli(s: str) -> bool:
     d = [int(c) for c in s]
     on = ((d[0] + d[2] + d[4] + d[6] + d[8]) * 7 - (d[1] + d[3] + d[5] + d[7])) % 10
     return on == d[9] and sum(d[:10]) % 10 == d[10]
+
+
+# Şirket sicil numarası (MERSİS, 16 hane) kart numarası değildir; yasal reklamlarda zorunludur ve analizde işe yarar
+MERSIS_ONEK = re.compile(r"(?:mers[iİı]s|\bmrs|\bms|\bmn|\bm)\s*(?:no|numaras[ıi])?\s*[:.]?\s*$", re.I)
+
+
+def luhn_gecerli(s: str) -> bool:
+    """Kart numaralarının sağlama algoritması."""
+    d = [int(c) for c in re.sub(r"\D", "", s)][::-1]
+    return sum(x if i % 2 == 0 else (x * 2 - 9 if x * 2 > 9 else x * 2) for i, x in enumerate(d)) % 10 == 0
+
+
+def kart_mi(m: re.Match) -> bool:
+    onceki = m.string[max(0, m.start() - 20):m.start()]
+    return luhn_gecerli(m.group(0)) and not MERSIS_ONEK.search(onceki)
 
 
 def _anahtar(yol: Path | None = None) -> bytes:
@@ -108,7 +125,7 @@ def maskele(metin: str, mesru: bool = False, anahtar: bytes | None = None) -> tu
 
     degistir(E_POSTA, "EPOSTA")
     degistir(IBAN, "IBAN")
-    degistir(KART, "KART")
+    degistir(KART, "KART", kart_mi)
     degistir(ON_BIR_HANE, "TCKN", lambda m: tckn_gecerli(m.group(0)))
 
     def telefon(m: re.Match) -> str:

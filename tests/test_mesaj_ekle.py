@@ -26,10 +26,10 @@ ANAHTAR = b"test-anahtari-0123456789abcdef!!"
 def test_maskeleme_turleri():
     t = gecerli_tckn("123456789")
     metin = (f"Sayın AHMET YILMAZ, {t} TC nolu borcunuz icin 0532 111 22 33 arayin. "
-             "IBAN: TR12 0001 0002 0003 0004 0005 00 kart 4543 1234 5678 9012 mail a.b@ornek.com")
+             "IBAN: TR12 0001 0002 0003 0004 0005 00 kart 4111 1111 1111 1111 mail a.b@ornek.com")
     maskeli, turler = me.maskele(metin, anahtar=ANAHTAR)
     assert turler == ["AD", "EPOSTA", "IBAN", "KART", "TCKN", "TEL"]
-    for parca in (t, "0532", "AHMET", "TR12", "4543", "ornek.com"):
+    for parca in (t, "0532", "AHMET", "TR12", "4111", "ornek.com"):
         assert parca not in maskeli
     assert maskeli.startswith("Sayın <AD> ")
     assert re.search(r"<TEL:[0-9a-f]{10}>", maskeli)
@@ -111,3 +111,12 @@ def test_marka_ve_unvan_kisi_adi_sayilmaz_avukat_adi_maskelenir():
     assert me.maskele("Sayin Aday basvurunuz onaylandi")[1] == []
     maskeli, turler = me.maskele("Icra islemleri baslatilacaktir. Av.LEVENT KOC")
     assert turler == ["AD"] and "LEVENT" not in maskeli
+
+
+def test_mersis_numarasi_kart_sayilmaz_luhn_gecmeyen_de():
+    assert me.maskele("Kampanya! Mersis: 0123456789012345 iptal icin RET yaz")[1] == []
+    assert me.maskele("MN: 0859134191600001")[1] == []
+    assert me.maskele("SMSRET / MS: 0859134191600001 / Bilgi")[1] == []
+    assert me.maskele("iptal edebilirsin. Mrs: 0859134191600001")[1] == []
+    assert me.maskele("numara 1234 5678 9012 3456")[1] == []  # Luhn sağlamasını geçmiyor
+    assert me.maskele("kart 4111 1111 1111 1111 bloke")[1] == ["KART"]  # test kartı, Luhn geçerli

@@ -85,7 +85,15 @@ GET https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH&per-page=
 - Wayback Machine: oltalama sayfası arşivleme oranı muhtemelen düşük.
 
 ### 3. Mesajlar (en zor kısım)
-- Kamuya açık, hazır bir Türkçe oltalama SMS veri seti **yok**.
+- Hazır Türkçe setler (14.12.2026'da güncellendi). Hiçbirinde bağlantının sayfası yok; mesaj + URL + sayfa
+  üçlüsü içeren Türkçe set hâlâ bulunamadı.
+  - **Zenodo 10.5281/zenodo.23374309** (Özhan, Ekim 2026, CC BY 4.0, dosyalar erişim izniyle): 5.871 SMS
+    (3.129 meşru, 2.600 spam, **142 oltalama**). Yeni toplananlar 944/192/142; geri kalanı 2015–16
+    TurkishSMSCollection. Oltalamanın tamamı yeni, meşrunun %70'i eski → kaynak karışıklığı riski
+    (açıklamadaki sayılardan hesaplandı, veride ölçülmedi). Tarih ve gönderici yok.
+  - **Bulwark Bench TR** (Hugging Face `SavienWalker/bulwark-bench-tr`, CC BY 4.0): tek kişinin
+    telefonundan 2024–2026, 434 SMS: 193 meşru (85'i bağlantılı, alan adları korunmuş), 112 reklam,
+    125 yasa dışı bahis, bahis dışı gerçek oltalama yalnızca 4. Meşru ve bahis sınıfı için kaynak.
 - **TurkishSMSCollection** (Karasoy & Ballı, 4.751 SMS): spam'lerin ~%57'sinde URL var ama
   2014–2016'dan yasal reklamlar, bağlantılar ölü. Yalnızca "reklam / meşru" sınıfı olarak kullanılabilir.
 - **Gerçek mesajlar:** X'teki ekran görüntüleri, haber galerileri, Şikayetvar ("Kargo SMS Dolandırıcılığı"
