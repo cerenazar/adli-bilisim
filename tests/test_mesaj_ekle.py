@@ -120,3 +120,89 @@ def test_mersis_numarasi_kart_sayilmaz_luhn_gecmeyen_de():
     assert me.maskele("iptal edebilirsin. Mrs: 0859134191600001")[1] == []
     assert me.maskele("numara 1234 5678 9012 3456")[1] == []  # Luhn sağlamasını geçmiyor
     assert me.maskele("kart 4111 1111 1111 1111 bloke")[1] == ["KART"]  # test kartı, Luhn geçerli
+
+
+def test_numarasi_once_gelen_takip_numarasi_maskelenir():
+    maskeli, turler = me.maskele("907962092275 numaralı kargonuz gönderici müşterimizden teslim alınmıştır")
+    assert "907962092275" not in maskeli and maskeli.startswith("<TAKIP_NO> numaralı kargonuz") and turler == ["TAKIP_NO"]
+    assert "<TAKIP_NO> takip numaralı" in me.maskele("113361092409 takip numaralı gönderiniz yolda")[0]
+    # tutar ya da sıradan sayı maskelenmez
+    assert me.maskele("2 numaralı peron")[1] == []
+
+
+def test_sifirlanmis_yer_tutucu_yeniden_maskelenmez():
+    assert me.maskele("00000000000000 takip numarali kargonuz teslim edilmistir")[1] == []
+
+
+def test_nolu_takip_numarasi_maskelenir():
+    maskeli = me.maskele("6443 kodu ile temassız teslim alabilirsiniz, 6501262594721 no'lu kargonuz yolda")[0]
+    assert "6501262594721" not in maskeli and "<TAKIP_NO> no'lu kargonuz" in maskeli
+
+
+def test_kucuk_harfli_tl_tutari_mesru_mesajda_maskelenir():
+    metin, turler = me.maskele("kartınızla 279,99 tl tutarında harcama yaptınız. 50 Tl iade", mesru=True)
+    assert "279,99" not in metin and "50 Tl" not in metin
+    assert metin.count("<TUTAR>") == 2 and "TUTAR" in turler
+
+
+def test_bulwark_etiket_duzeltmesi_uygulanir():
+    from messages.bulwark_aktar import sinif_esle
+    assert sinif_esle({"id": "r-0f37796412", "label": "fraud", "category": "devlet"}) == "bahis"
+    assert sinif_esle({"id": "baska", "label": "fraud", "category": "devlet"}) == "oltalama"
+
+
+def test_ruhsat_sahibi_hitabi_ad_sayilmaz():
+    metin, turler = me.maskele("Sayın Ruhsat Sahibi, 2521 Sayılı Kanun gereği", mesru=True)
+    assert "<AD>" not in metin and "AD" not in turler
+
+
+def test_sabit_hat_takma_ada_cevrilir_kurumsal_numara_kalir():
+    maskeli, turler = me.maskele("Mağduriyet yaşamamak adına arayın: 0212 908 14 05, çağrı merkezi 444 0 333",
+                                 anahtar=b"test-anahtari")
+    assert "TEL" in turler and "908 14 05" not in maskeli and "444 0 333" in maskeli
+    # başında 0 ya da +90 olmayan on hane sabit hat sayılmaz (takip/sipariş numarası olabilir)
+    assert "TEL" not in me.maskele("Referans 2129081405", anahtar=b"test-anahtari")[1]
+
+
+def _yaz(yol, kayitlar):
+    import json
+    yol.write_text("".join(json.dumps(k, ensure_ascii=False) + "\n" for k in kayitlar), encoding="utf-8")
+
+
+def test_ayni_gozlem_url_ya_da_adressiz_elle_kayit(tmp_path):
+    yol = tmp_path / "m.jsonl"
+    _yaz(yol, [{"mesaj_id": "M0001", "metin": "sayın müşterimiz, paketiniz bekliyor.", "kaynak_turu": "forum",
+                "metin_ozeti": "x"}])
+    yeni = {"metin": "sayın müşterimiz, paketiniz bekliyor <URL>", "kaynak_turu": "forum",
+            "kaynak_url": "https://eksi.test/1", "metin_ozeti": "y"}
+    k, eklendi = me.ekle(dict(yeni), yol)
+    assert not eklendi and k["mesaj_id"] == "M0001"
+    # başka kaynak türünden gelen aynı metin ayrı gözlemdir
+    _, eklendi = me.ekle(dict(yeni, kaynak_turu="sikayetvar", kaynak_url="https://sv.test/2"), yol)
+    assert eklendi
+    # kaynak adresi olmayan toplu aktarım (Bulwark, IMC25) gevşek kurala girmez
+    _, eklendi = me.ekle({"metin": "sayın müşterimiz paketiniz bekliyor", "kaynak_turu": "forum",
+                          "metin_ozeti": "z"}, yol)
+    assert eklendi
+
+
+def test_birlestir_kimlik_bosluk_birakir_ve_yeniden_aktarimi_tanir(tmp_path):
+    yol = tmp_path / "m.jsonl"
+    _yaz(yol, [{"mesaj_id": "M0001", "metin": "teslimat durdurulmuştur. link: <URL>", "kaynak_turu": "forum",
+                "metin_ozeti": "a"},
+               {"mesaj_id": "M0002", "metin": "başka", "kaynak_turu": "forum", "metin_ozeti": "b"},
+               {"mesaj_id": "M0003", "metin": "durdurulmuştur <URL>", "kaynak_turu": "forum",
+                "kaynak_url": "https://eksi.test/9", "metin_ozeti": "c"}])
+    hedef = me.birlestir("M0001", ["M0003"], yol)
+    kayitlar = me.kayitlari_oku(yol)
+    assert [k["mesaj_id"] for k in kayitlar] == ["M0001", "M0002"]
+    assert hedef["birlestirilen"][0]["mesaj_id"] == "M0003"
+    # aynı adresten aynı metin tekrar gelirse birleştirilen kayıt sayesinde tanınır
+    k, eklendi = me.ekle({"metin": "durdurulmuştur. <URL>", "kaynak_turu": "forum",
+                          "kaynak_url": "https://eksi.test/9", "metin_ozeti": "d"}, yol)
+    assert not eklendi and k["mesaj_id"] == "M0001"
+    # silinen kimlik yeniden verilmez
+    k, eklendi = me.ekle({"metin": "yepyeni", "kaynak_turu": "forum", "metin_ozeti": "e"}, yol)
+    assert eklendi and k["mesaj_id"] == "M0004"
+    with pytest.raises(ValueError):
+        me.birlestir("M0001", ["M0001"], yol)

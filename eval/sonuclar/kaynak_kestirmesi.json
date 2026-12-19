@@ -1,0 +1,47 @@
+{
+  "aciklama": "Dengeli doğruluk; metnin içeriğine bakılmadan (bicim yalnızca uzunluk/bağlantı/alıntı türü). Şans düzeyi: ikili 0,50, dört sınıf 0,25.",
+  "sinif_x_kaynak": {
+    "bahis": {
+      "bulwark": 126,
+      "sikayetvar": 11,
+      "forum": 1
+    },
+    "mesru": {
+      "bulwark": 192,
+      "sikayetvar": 31,
+      "forum": 4,
+      "haber": 5,
+      "diger": 1,
+      "x_ekran": 1
+    },
+    "oltalama": {
+      "forum": 5,
+      "sikayetvar": 48,
+      "imc25": 77,
+      "bulwark": 3,
+      "haber": 5
+    },
+    "reklam": {
+      "bulwark": 112,
+      "sikayetvar": 1
+    }
+  },
+  "ikili_oltalama_mesru": {
+    "n": 372,
+    "kaynak": 0.899,
+    "ay": 0.839,
+    "kaynak+ay": 0.891,
+    "toplama_ayi": 0.843,
+    "bicim": 0.685,
+    "kaynak+bicim": 0.957
+  },
+  "dort_sinif": {
+    "n": 623,
+    "kaynak": 0.492,
+    "ay": 0.675,
+    "kaynak+ay": 0.692,
+    "toplama_ayi": 0.672,
+    "bicim": 0.634,
+    "kaynak+bicim": 0.794
+  }
+}

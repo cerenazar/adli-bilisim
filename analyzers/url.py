@@ -307,6 +307,10 @@ def analiz_et(url: str, kayit_tarihi: date | None = None, referans_tarih: date |
     if ana in EK_PAYLASIMLI and alt:
         *kalan, kullanici = alt.split(".")
         ana, alt, paylasimli = f"{kullanici}.{ana}", ".".join(kalan), True
+    if not ana and paylasimli:
+        # Joker özel uzantı ("*.localto.net"): adresin tamamı uzantı sayılır; kullanıcıya ait birim adresin kendisidir
+        ana = a.host
+        a.uzanti = a.host.split(".", 1)[1] if "." in a.host else a.uzanti
     a.kayitli_alan, a.alt_alan = ana or None, alt
 
     # 2. Resmî ya da bilinen site mi?
@@ -329,7 +333,7 @@ def analiz_et(url: str, kayit_tarihi: date | None = None, referans_tarih: date |
     # 3. Alan adında marka
     yaygin = yaygin_sozcukler()
     etiketler = a.host_unicode.split(".")
-    uzanti_sayisi = len(ex.suffix.split(".")) if ex.suffix else 0
+    uzanti_sayisi = len(a.uzanti.split(".")) if a.uzanti else 0
     ana_etiket_sayisi = len((ana or "").split(".")) - uzanti_sayisi
     govde = etiketler[:len(etiketler) - uzanti_sayisi] if uzanti_sayisi else etiketler
     for i, etiket in enumerate(govde):

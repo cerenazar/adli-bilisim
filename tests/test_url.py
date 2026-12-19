@@ -97,3 +97,11 @@ def test_alan_yasi_bulgusu():
 def test_markasiz_alan_markasi_yok():
     for adres in ("telefonmagazasi.com", "carfilovista.com.tr", "sozlesme.guvenilir-islemler.com"):
         assert url.analiz_et(adres).alan_markasi is None
+
+
+def test_joker_ozel_uzanti_cokmez():
+    # PSL'de "*.localto.net" özel uzantı: adresin tamamı uzantı sayılır, kayıtlı alan adı boş kalırdı
+    a = url.analiz_et("edevlet.localto.net")
+    assert a.kayitli_alan == "edevlet.localto.net"
+    assert "paylasimli_alan" in [b.kod for b in a.bulgular]
+    assert a.alan_markasi == "edevlet"

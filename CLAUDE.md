@@ -69,6 +69,8 @@ GET https://siberguvenlik.gov.tr/api/address/index?type=domain&desc=PH&per-page=
 - **Dikkat:** İstekte `page` 1'den başlar, yanıttaki `page` 0'dan sayar.
 - Kayıtlar en yeniden eskiye sıralı. Tarama sırasında sayfalar kayabilir; `id` ile tekilleştir.
 - `per-page` için kesin üst sınır bilinmiyor (kaynaklar 1000 ile 9999 arasında çelişiyor). 100–1000 arası kullan.
+- Arama: belgelenmiş `q` parametresi parça eşleşmesi yapar (`q=ngpmit` → `ngpmit.cc`). Araç: `collector/sgb_ara.py`
+  (14.12.2026'da doğrulandı). Marka sözcüğüyle aramada sonuçlar gürültülü ("toki" → "otokiralama"); sayım URL modülüyle yapılır.
 - `criticality_level` ölçeğinin yönü (1 mi 10 mu en kritik) doğrulanmadı.
 - İnsan okunur liste: https://siberguvenlik.gov.tr/zararli-baglantilar
 - Kullanım koşulları okunamadı; ham listeyi yeniden yayımlama, kaynak göstererek türetilmiş veri paylaş.
@@ -168,13 +170,15 @@ KVKK veri toplamayı ve hazır veri setlerini kullanmayı **engellemez**. Uygula
   `messages/ekle.py`.
   - **Silinir:** ad soyad, TCKN, IBAN, kart no, e-posta (`<AD>`, `<TCKN>`…), kargo takip/sipariş no
     (`<TAKIP_NO>`); meşru mesajlarda ayrıca tutar (`<TUTAR>`).
-  - **Takma ada çevrilir:** cep telefonu ve gönderici numarası → `<TEL:xxxxxxxxxx>` (gizli anahtarlı
+  - **Takma ada çevrilir:** cep telefonu, sabit hat (başında 0/+90) ve gönderici numarası → `<TEL:xxxxxxxxxx>` (gizli anahtarlı
     HMAC-SHA256). Aynı numara hep aynı takma ada dönüşür, kampanya ilişkilendirmesi korunur. Anahtar
     `data/gizli/` altında kalır, paylaşılmaz.
   - **Dokunulmaz:** kurum adı, bağlantı, alan adı, alfanumerik gönderici başlığı, kurumsal numaralar (444, 0850).
   - Paylaşan kişinin kullanıcı adı tutulmaz.
   - Sayfalardaki mağdur verisi maskeleme konusu değildir: hiç kaydedilmez (md. 16/4).
 - Ham veri (`data/`) GitHub'a gönderilmez (`.gitignore`).
+- Bağlantısız "arayın" dolandırıcılık SMS'leri `saldiri_yolu: geri_arama` ile oltalama sınıfında tutulur
+  (karar 20.12.2026); aramada verilen alan adı varsa ayrıca kaydedilir.
 - Defang, ay düzeyine indirme, tekillik kontrolü, veri belgesi gibi **yayın kuralları uygulanmaz**.
 - Sunumda bir slaytla "KVKK açısından ne yapıldı" anlatılır.
 

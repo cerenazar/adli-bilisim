@@ -37,7 +37,17 @@ YER_TUTUCU = [(re.compile(r"\bAd Soyad\b"), "<AD>"), (re.compile(r"\b0500 000 00
               (re.compile(r"\bTR00[\s\d…*.]*"), "<IBAN> ")]
 
 
+# Kaynak setteki açık etiket hataları: id -> (doğru sınıf, gerekçe). Her düzeltme kayda `etiket_duzeltmesi` olarak yazılır.
+ETIKET_DUZELTMELERI = {
+    "r-0f37796412": ("bahis", "Bulwark 'devlet' kategorisi ve açıklaması yalnızca 'e'; metin ve bağlantı (t.ly/pusulaco) "
+                              "Bulwark'ın kendi bahis olarak etiketlediği r-766cc81f01 ve r-10c42ed982 ile aynı kampanya "
+                              "(kampanya gruplaması, 15.12.2026)"),
+}
+
+
 def sinif_esle(r: dict) -> str:
+    if r.get("id") in ETIKET_DUZELTMELERI:
+        return ETIKET_DUZELTMELERI[r["id"]][0]
     if r["label"] == "legitimate":
         return "mesru"
     if r["label"] == "spam":
@@ -59,6 +69,9 @@ def main(yol: Path = KAYNAK) -> None:
         ek = {"alinti": "tam", "kaynak_ozeti": "Bulwark Bench TR (SavienWalker), CC BY 4.0",
               "bulwark": {k: r.get(k) for k in ("id", "label", "category", "difficulty", "hard_tags", "labeled_by",
                                                 "eval_split", "ambiguous", "explanation")}}
+        if r.get("id") in ETIKET_DUZELTMELERI:
+            ek["etiket_duzeltmesi"] = {"kaynak_etiketi": r.get("category") or r["label"], "yeni_sinif": sinif,
+                                       "gerekce": ETIKET_DUZELTMELERI[r["id"]][1]}
         gonderen = r.get("sender") if r.get("sender_type") == "alfanumerik" else None
         kayit = kayit_olustur(yer_tutuculari_cevir(r["text"]), "bulwark", KANAL.get(r.get("channel"), "bilinmiyor"),
                               str(r.get("date"))[:7] if r.get("date") else None,

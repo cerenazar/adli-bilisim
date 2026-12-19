@@ -5,14 +5,19 @@ Her mesaj data/messages/mesajlar.jsonl dosyasına bir satır olarak yazılır. K
      - Silinenler (geri döndürülemez): TCKN (resmî sağlama algoritmasıyla doğrulanan 11 hane), IBAN, kart
        numarası, e-posta, "Sayın AD SOYAD" kalıbı, avukat adları, kargo takip/sipariş numarası; meşru
        mesajlarda ayrıca tutar.
-     - Takma ada çevrilenler: cep telefonu numaraları <TEL:xxxxxxxxxx> olur. Değer, yalnızca yerelde duran
+     - Takma ada çevrilenler: cep ve sabit hat numaraları <TEL:xxxxxxxxxx> olur (sabit hat yalnızca başında
+       0 ya da +90 varsa; 444 ve 0850 gibi kurumsal numaralara dokunulmaz). Değer, yalnızca yerelde duran
        gizli bir anahtarla HMAC-SHA256'dan geçirilir. Aynı numara her mesajda aynı takma ada dönüşür, böylece
        kampanyalar ilişkilendirilebilir; anahtar olmadan numara geri bulunamaz (telefon numarası uzayı küçük
        olduğu için anahtarsız düz özet geri çözülebilirdi). Anahtar data/gizli/ altında kalır, kimseyle
        paylaşılmaz.
   2. URL'ler ayrılır (defang geri alınır), mesajın iddia ettiği marka ve tema metin modülünden ÖNERİ olarak
      eklenir (etiketleyen: otomatik_oneri). Son etiketi insan verir.
-  3. Tekillik: normalleştirilmiş metnin SHA-256 özeti. Aynı mesaj ikinci kez eklenmez.
+  3. Tekillik: normalleştirilmiş metnin SHA-256 özeti. Aynı mesaj ikinci kez eklenmez. Ayrıca kaynak adresi
+     olan bir kayıt, aynı adresten (ya da adressiz, aynı kaynak türünden elle girilmiş) bir kayıtla yalnızca
+     noktalama ve <URL> gibi belirteçlerde ayrılıyorsa aynı gözlem sayılır. Farklı kaynaklardaki aynı metin
+     ayrı gözlem olarak kalır (kampanya ölçümü için gerekli). Birleştirilen mükerrerler `birlestirilen`
+     alanında saklanır ve yeniden aktarımda da tanınır.
   4. Ekran görüntüsünden yazıya geçirildiyse görüntünün SHA-256 özeti ve UTC zamanı tutulur.
      Paylaşan kişinin kullanıcı adı ve gönderi bağlantısı TUTULMAZ; yalnızca kaynak türü ve ay.
 
@@ -49,6 +54,7 @@ SINIFLAR = ("oltalama", "mesru", "bahis", "reklam")
 E_POSTA = re.compile(r"\b[\w.+-]+@[\w-]+(?:\.[\w-]+)+\b")
 IBAN = re.compile(r"\bTR\s?\d{2}(?:\s?\d{4}){5}\s?\d{2}\b", re.I)
 KART = re.compile(r"\b\d{4}[\s-]?\d{4}[\s-]?\d{4}[\s-]?\d{4}\b")
+SABIT = re.compile(r"(?<![\d+])(?:\+90[\s-]?|0)[234]\d{2}[\s-]?\d{3}[\s-]?\d{2}[\s-]?\d{2}(?!\d)")
 CEP = re.compile(r"(?<![\d+])(?:\+?90[\s-]?)?0?5\d{2}[\s-]?\d{3}[\s-]?\d{2}[\s-]?\d{2}(?!\d)")
 ON_BIR_HANE = re.compile(r"(?<!\d)[1-9]\d{10}(?!\d)")
 HITAP = re.compile(r"\b(Say[ıi]n|Sn\.?|De[ğg]erli|Merhaba)\s+((?:[A-ZÇĞİÖŞÜ][a-zçğıöşüA-ZÇĞİÖŞÜ]+\.?\s?){1,3})")
@@ -57,15 +63,20 @@ AVUKAT = re.compile(r"\b(Av\.|Avukat)\s*((?:[A-ZÇĞİÖŞÜ][A-Za-zÇĞİÖŞÜ
 # Hitaptan sonra gelen ama kişi adı olmayan sözcükler ("Sayın Müşterimiz")
 AD_DEGIL = {"musterimiz", "musteri", "kullanici", "kullanicimiz", "abonemiz", "abone", "uyemiz", "vatandasimiz",
             "vatandas", "yetkili", "ilgili", "alici", "aliciya", "hesap", "kart", "sahibi", "aday", "sevgili",
-            "degerli", "uye", "musterilerimiz", "kullanicilarimiz", "veli", "hasta", "mukellef", "sigortali"}
+            "degerli", "uye", "musterilerimiz", "kullanicilarimiz", "veli", "hasta", "mukellef", "sigortali", "ruhsat",
+            "personel", "ogrenci", "ogrencimiz", "yolcu", "yolcumuz", "abonemiz"}
 # Kargo takip / sipariş / gönderi numarası: yalnızca önünde bu sözcüklerden biri varsa ("Takip no: 123…").
 # Numara en az 6 karakter ve en az bir rakam içermeli; "takip no" sonrası sıradan bir sözcük maskelenmez.
 TAKIP = re.compile(
     r"\b((?:kargo\s+)?(?:takip|g[öo]nderi|sipari[şs]|order|barkod|referans)"
     r"(?:\s+(?:no|numaras[ıi]|numaran[ıi]z|kodu|kodunuz))?\s*[:#]?\s*)"
     r"(?=[A-Z0-9-]*\d)([A-Z0-9][A-Z0-9-]{5,})\b", re.I)
+# Numaranın arkadan nitelendiği biçim: "907962092275 numaralı kargonuz", "1133… takip numaralı gönderiniz".
+TAKIP_ONCE = re.compile(
+    r"\b(?=[A-Z0-9-]*[1-9])([A-Z0-9][A-Z0-9-]{5,})(\s+(?:takip\s+)?(?:numaral[ıi]|no['’]?lu)\s+"
+    r"(?:kargo|g[öo]nderi|sipari[şs]|paket|teslimat))", re.I)
 # Tutar (yalnızca meşru mesajlarda: oltalamada tutarı dolandırıcı yazar ve analiz için anlamlıdır)
-TUTAR = re.compile(r"(?:₺\s?\d[\d.]*(?:,\d{1,2})?|\b\d[\d.]*(?:,\d{1,2})?\s?(?:(?:TL|TRY)\b|₺))")
+TUTAR = re.compile(r"(?:₺\s?\d[\d.]*(?:,\d{1,2})?|\b\d[\d.]*(?:,\d{1,2})?\s?(?:(?i:TL|TRY)\b|₺))")
 
 
 def tckn_gecerli(s: str) -> bool:
@@ -132,11 +143,17 @@ def maskele(metin: str, mesru: bool = False, anahtar: bytes | None = None) -> tu
         turler.append("TEL")
         return f"<TEL:{telefon_takma_adi(m.group(0), anahtar)}>"
     metin = CEP.sub(telefon, metin)
+    metin = SABIT.sub(telefon, metin)
 
     def takip(m: re.Match) -> str:
         turler.append("TAKIP_NO")
         return f"{m.group(1)}<TAKIP_NO>"
     metin = TAKIP.sub(takip, metin)
+
+    def takip_once(m: re.Match) -> str:
+        turler.append("TAKIP_NO")
+        return f"<TAKIP_NO>{m.group(2)}"
+    metin = TAKIP_ONCE.sub(takip_once, metin)
     if mesru:
         degistir(TUTAR, "TUTAR")
 
@@ -213,17 +230,65 @@ def kayit_olustur(metin: str, kaynak_turu: str, kanal: str = "bilinmiyor", ay: s
     return kayit
 
 
+def tekil_anahtar(metin: str) -> str:
+    """Gevşek karşılaştırma için: <URL>, <AD> gibi belirteçler ve noktalama atılmış metnin özeti."""
+    sade = re.sub(r"<[^>]*>", "", normallestir(refang(metin)))
+    return hashlib.sha256(re.sub(r"[\W_]+", "", sade).encode()).hexdigest()
+
+
+def ayni_gozlem(mevcut: dict, kayit: dict) -> bool:
+    """Kaynak adresi olan yeni kayıt, mevcut kaydın (ya da ona birleştirilmiş bir mükerrerin) aynı gözlemi mi?"""
+    url = kayit.get("kaynak_url")
+    if not url:
+        return False
+    anahtar = tekil_anahtar(kayit["metin"])
+    for k in [mevcut, *mevcut.get("birlestirilen", [])]:
+        if tekil_anahtar(k["metin"]) != anahtar:
+            continue
+        if k.get("kaynak_url") == url:
+            return True
+        if not k.get("kaynak_url") and k.get("kaynak_turu", mevcut["kaynak_turu"]) == kayit["kaynak_turu"]:
+            return True
+    return False
+
+
+def sonraki_kimlik(kayitlar: list[dict]) -> str:
+    """Silinen (birleştirilen) kayıtların kimliği yeniden verilmez: birleştirilenler dahil en büyük numara + 1."""
+    kimlikler = [k["mesaj_id"] for k in kayitlar] + [b["mesaj_id"] for k in kayitlar
+                                                      for b in k.get("birlestirilen", []) if "mesaj_id" in b]
+    return f"M{max((int(x[1:]) for x in kimlikler), default=0) + 1:04d}"
+
+
 def ekle(kayit: dict, yol: Path = MESAJLAR) -> tuple[dict, bool]:
-    """Kaydı ekler; aynı metin zaten varsa eklemez. (kayıt, yeni_mi)"""
+    """Kaydı ekler; aynı metin ya da aynı gözlem zaten varsa eklemez. (kayıt, yeni_mi)"""
     mevcut = kayitlari_oku(yol)
     for k in mevcut:
-        if k["metin_ozeti"] == kayit["metin_ozeti"]:
+        if k["metin_ozeti"] == kayit["metin_ozeti"] or ayni_gozlem(k, kayit):
             return k, False
-    kayit = {"mesaj_id": f"M{len(mevcut) + 1:04d}", **kayit}
+    kayit = {"mesaj_id": sonraki_kimlik(mevcut), **kayit}
     yol.parent.mkdir(parents=True, exist_ok=True)
     with yol.open("a", encoding="utf-8") as f:
         f.write(json.dumps(kayit, ensure_ascii=False) + "\n")
     return kayit, True
+
+
+def birlestir(kalan: str, silinecekler: list[str], yol: Path = MESAJLAR) -> dict:
+    """Mükerrer kayıtları `kalan` kaydın `birlestirilen` alanına taşır ve listeden çıkarır.
+    Kimlikler yeniden numaralanmaz; silinen kimlik boş kalır."""
+    kayitlar = kayitlari_oku(yol)
+    sozluk = {k["mesaj_id"]: k for k in kayitlar}
+    if kalan not in sozluk or any(s not in sozluk or s == kalan for s in silinecekler):
+        raise ValueError("kimlik bulunamadı ya da kalan kayıt silinecekler arasında")
+    hedef = sozluk[kalan]
+    for s in silinecekler:
+        eski = sozluk[s]
+        hedef.setdefault("birlestirilen", []).append({a: d for a, d in eski.items() if a != "birlestirilen"})
+        hedef["birlestirilen"].extend(eski.get("birlestirilen", []))
+    kalanlar = [k for k in kayitlar if k["mesaj_id"] not in silinecekler]
+    gecici = yol.with_suffix(".tmp")
+    gecici.write_text("".join(json.dumps(k, ensure_ascii=False) + "\n" for k in kalanlar), encoding="utf-8")
+    gecici.replace(yol)
+    return hedef
 
 
 def main() -> None:
