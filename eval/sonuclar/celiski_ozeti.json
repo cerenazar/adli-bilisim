@@ -1,0 +1,46 @@
+{
+  "aciklama": "Seçenek B taslağı; karar: çelişen ilişki ≥ 1 ve değerlendirilen ≥ 2 (eşik eğitimde seçilmedi). Tüm üçlüler oltalama: bu tablo bir başarım ölçümü değil, ilişki dağılımıdır.",
+  "uclu": 76,
+  "karar": {
+    "celiski_var": 76
+  },
+  "duzeye_gore_karar": {
+    "A_sentetik": {
+      "celiski_var": 34
+    },
+    "C_gercek": {
+      "celiski_var": 42
+    }
+  },
+  "iliski_durumlari": {
+    "mesaj_url": {
+      "bilinmiyor": 43,
+      "celisir": 33
+    },
+    "mesaj_sayfa": {
+      "bilinmiyor": 46,
+      "destekler": 30
+    },
+    "url_sayfa": {
+      "celisir": 73,
+      "bilinmiyor": 3
+    },
+    "niyet_veri": {
+      "destekler": 33,
+      "bilinmiyor": 40,
+      "celisir": 3
+    },
+    "yonlendirme": {
+      "destekler": 65,
+      "bilinmiyor": 9,
+      "celisir": 2
+    }
+  },
+  "oran_ile_0_5_esiginde_celiski_yok": 26,
+  "skor_dagilimi": {
+    "1": 44,
+    "2": 29,
+    "3": 3
+  },
+  "ortalama_kapsam": 0.629
+}

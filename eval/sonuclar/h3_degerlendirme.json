@@ -1,0 +1,2060 @@
+{
+  "aciklama": "Taslak. Oltalama ve meşru üçlüler farklı kaynaklardan (IMC25/Şikayetvar/sentetik ve Bulwark); 'kaynak' satırı bu sızıntının boyutunu gösterir. Meşru sayfalar alan adının ana sayfasıdır.",
+  "gercek": {
+    "n": {
+      "oltalama": 75,
+      "mesru": 117,
+      "kampanya_grubu": 157
+    },
+    "modeller": {
+      "celiski": {
+        "makro_f1": 0.864,
+        "makro_f1_%95": [
+          0.817,
+          0.911
+        ],
+        "oltalama": {
+          "kesinlik": 0.743,
+          "duyarlilik": 1.0
+        },
+        "mesru": {
+          "kesinlik": 1.0,
+          "duyarlilik": 0.778
+        },
+        "karisiklik": {
+          "dogru_oltalama": 75,
+          "kacan_oltalama": 0,
+          "yanlis_alarm": 26,
+          "dogru_mesru": 91
+        }
+      },
+      "metin": {
+        "makro_f1": 0.972,
+        "makro_f1_%95": [
+          0.947,
+          0.994
+        ],
+        "oltalama": {
+          "kesinlik": 0.986,
+          "duyarlilik": 0.947
+        },
+        "mesru": {
+          "kesinlik": 0.967,
+          "duyarlilik": 0.991
+        },
+        "karisiklik": {
+          "dogru_oltalama": 71,
+          "kacan_oltalama": 4,
+          "yanlis_alarm": 1,
+          "dogru_mesru": 116
+        }
+      },
+      "url_kural": {
+        "makro_f1": 0.499,
+        "makro_f1_%95": [
+          0.429,
+          0.566
+        ],
+        "oltalama": {
+          "kesinlik": 0.483,
+          "duyarlilik": 0.187
+        },
+        "mesru": {
+          "kesinlik": 0.626,
+          "duyarlilik": 0.872
+        },
+        "karisiklik": {
+          "dogru_oltalama": 14,
+          "kacan_oltalama": 61,
+          "yanlis_alarm": 15,
+          "dogru_mesru": 102
+        }
+      },
+      "url_lr": {
+        "makro_f1": 0.983,
+        "makro_f1_%95": [
+          0.962,
+          1.0
+        ],
+        "oltalama": {
+          "kesinlik": 1.0,
+          "duyarlilik": 0.96
+        },
+        "mesru": {
+          "kesinlik": 0.975,
+          "duyarlilik": 1.0
+        },
+        "karisiklik": {
+          "dogru_oltalama": 72,
+          "kacan_oltalama": 3,
+          "yanlis_alarm": 0,
+          "dogru_mesru": 117
+        }
+      },
+      "kaynak": {
+        "makro_f1": 0.967,
+        "makro_f1_%95": [
+          0.939,
+          0.989
+        ],
+        "oltalama": {
+          "kesinlik": 0.937,
+          "duyarlilik": 0.987
+        },
+        "mesru": {
+          "kesinlik": 0.991,
+          "duyarlilik": 0.957
+        },
+        "karisiklik": {
+          "dogru_oltalama": 74,
+          "kacan_oltalama": 1,
+          "yanlis_alarm": 5,
+          "dogru_mesru": 112
+        }
+      },
+      "kapsam": {
+        "makro_f1": 0.879,
+        "makro_f1_%95": [
+          0.832,
+          0.924
+        ],
+        "oltalama": {
+          "kesinlik": 0.765,
+          "duyarlilik": 1.0
+        },
+        "mesru": {
+          "kesinlik": 1.0,
+          "duyarlilik": 0.803
+        },
+        "karisiklik": {
+          "dogru_oltalama": 75,
+          "kacan_oltalama": 0,
+          "yanlis_alarm": 23,
+          "dogru_mesru": 94
+        }
+      },
+      "iliski_lr": {
+        "makro_f1": 0.941,
+        "makro_f1_%95": [
+          0.904,
+          0.972
+        ],
+        "oltalama": {
+          "kesinlik": 0.872,
+          "duyarlilik": 1.0
+        },
+        "mesru": {
+          "kesinlik": 1.0,
+          "duyarlilik": 0.906
+        },
+        "karisiklik": {
+          "dogru_oltalama": 75,
+          "kacan_oltalama": 0,
+          "yanlis_alarm": 11,
+          "dogru_mesru": 106
+        }
+      },
+      "birlesik": {
+        "makro_f1": 0.941,
+        "makro_f1_%95": [
+          0.903,
+          0.974
+        ],
+        "oltalama": {
+          "kesinlik": 0.872,
+          "duyarlilik": 1.0
+        },
+        "mesru": {
+          "kesinlik": 1.0,
+          "duyarlilik": 0.906
+        },
+        "karisiklik": {
+          "dogru_oltalama": 75,
+          "kacan_oltalama": 0,
+          "yanlis_alarm": 11,
+          "dogru_mesru": 106
+        }
+      }
+    },
+    "kaynak_disarida": {
+      "kaynaklar": {
+        "bulwark": {
+          "oltalama": 1,
+          "mesru": 78
+        },
+        "forum": {
+          "oltalama": 4,
+          "mesru": 0
+        },
+        "haber": {
+          "oltalama": 3,
+          "mesru": 0
+        },
+        "imc25": {
+          "oltalama": 43,
+          "mesru": 0
+        },
+        "kendi_telefon": {
+          "oltalama": 0,
+          "mesru": 34
+        },
+        "sikayetvar": {
+          "oltalama": 24,
+          "mesru": 5
+        }
+      },
+      "modeller": {
+        "celiski": {
+          "makro_f1": 0.864,
+          "makro_f1_%95": [
+            0.815,
+            0.911
+          ],
+          "oltalama": {
+            "kesinlik": 0.743,
+            "duyarlilik": 1.0
+          },
+          "mesru": {
+            "kesinlik": 1.0,
+            "duyarlilik": 0.778
+          },
+          "karisiklik": {
+            "dogru_oltalama": 75,
+            "kacan_oltalama": 0,
+            "yanlis_alarm": 26,
+            "dogru_mesru": 91
+          }
+        },
+        "metin": {
+          "makro_f1": 0.556,
+          "makro_f1_%95": [
+            0.487,
+            0.625
+          ],
+          "oltalama": {
+            "kesinlik": 0.464,
+            "duyarlilik": 0.427
+          },
+          "mesru": {
+            "kesinlik": 0.65,
+            "duyarlilik": 0.684
+          },
+          "karisiklik": {
+            "dogru_oltalama": 32,
+            "kacan_oltalama": 43,
+            "yanlis_alarm": 37,
+            "dogru_mesru": 80
+          }
+        },
+        "url_lr": {
+          "makro_f1": 0.842,
+          "makro_f1_%95": [
+            0.791,
+            0.895
+          ],
+          "oltalama": {
+            "kesinlik": 0.727,
+            "duyarlilik": 0.96
+          },
+          "mesru": {
+            "kesinlik": 0.968,
+            "duyarlilik": 0.769
+          },
+          "karisiklik": {
+            "dogru_oltalama": 72,
+            "kacan_oltalama": 3,
+            "yanlis_alarm": 27,
+            "dogru_mesru": 90
+          }
+        },
+        "kaynak": {
+          "makro_f1": 0.031,
+          "makro_f1_%95": [
+            0.01,
+            0.056
+          ],
+          "oltalama": {
+            "kesinlik": 0.009,
+            "duyarlilik": 0.013
+          },
+          "mesru": {
+            "kesinlik": 0.063,
+            "duyarlilik": 0.043
+          },
+          "karisiklik": {
+            "dogru_oltalama": 1,
+            "kacan_oltalama": 74,
+            "yanlis_alarm": 112,
+            "dogru_mesru": 5
+          }
+        },
+        "iliski_lr": {
+          "makro_f1": 0.925,
+          "makro_f1_%95": [
+            0.884,
+            0.958
+          ],
+          "oltalama": {
+            "kesinlik": 0.843,
+            "duyarlilik": 1.0
+          },
+          "mesru": {
+            "kesinlik": 1.0,
+            "duyarlilik": 0.88
+          },
+          "karisiklik": {
+            "dogru_oltalama": 75,
+            "kacan_oltalama": 0,
+            "yanlis_alarm": 14,
+            "dogru_mesru": 103
+          }
+        },
+        "birlesik": {
+          "makro_f1": 0.9,
+          "makro_f1_%95": [
+            0.854,
+            0.941
+          ],
+          "oltalama": {
+            "kesinlik": 0.798,
+            "duyarlilik": 1.0
+          },
+          "mesru": {
+            "kesinlik": 1.0,
+            "duyarlilik": 0.838
+          },
+          "karisiklik": {
+            "dogru_oltalama": 75,
+            "kacan_oltalama": 0,
+            "yanlis_alarm": 19,
+            "dogru_mesru": 98
+          }
+        }
+      },
+      "kaynak_basina_dogruluk": {
+        "celiski": {
+          "bulwark": 0.671,
+          "forum": 1.0,
+          "haber": 1.0,
+          "imc25": 1.0,
+          "kendi_telefon": 1.0,
+          "sikayetvar": 1.0
+        },
+        "metin": {
+          "bulwark": 0.544,
+          "forum": 1.0,
+          "haber": 1.0,
+          "imc25": 0.209,
+          "kendi_telefon": 0.971,
+          "sikayetvar": 0.69
+        },
+        "url_lr": {
+          "bulwark": 0.658,
+          "forum": 1.0,
+          "haber": 0.667,
+          "imc25": 0.953,
+          "kendi_telefon": 1.0,
+          "sikayetvar": 1.0
+        },
+        "kaynak": {
+          "bulwark": 0.013,
+          "forum": 0.0,
+          "haber": 0.0,
+          "imc25": 0.0,
+          "kendi_telefon": 0.0,
+          "sikayetvar": 0.172
+        },
+        "iliski_lr": {
+          "bulwark": 0.823,
+          "forum": 1.0,
+          "haber": 1.0,
+          "imc25": 1.0,
+          "kendi_telefon": 1.0,
+          "sikayetvar": 1.0
+        },
+        "birlesik": {
+          "bulwark": 0.759,
+          "forum": 1.0,
+          "haber": 1.0,
+          "imc25": 1.0,
+          "kendi_telefon": 1.0,
+          "sikayetvar": 1.0
+        }
+      }
+    },
+    "celiski_cekimser": {
+      "oltalama": 0,
+      "mesru": 76
+    },
+    "iliski_durumlari": {
+      "oltalama": {
+        "mesaj_url": {
+          "bilinmiyor": 75
+        },
+        "mesaj_sayfa": {
+          "bilinmiyor": 75
+        },
+        "url_sayfa": {
+          "celisir": 75
+        },
+        "niyet_veri": {
+          "destekler": 33,
+          "bilinmiyor": 40,
+          "celisir": 2
+        },
+        "yonlendirme": {
+          "destekler": 67,
+          "bilinmiyor": 8
+        }
+      },
+      "mesru": {
+        "mesaj_url": {
+          "bilinmiyor": 80,
+          "celisir": 24,
+          "destekler": 13
+        },
+        "mesaj_sayfa": {
+          "bilinmiyor": 99,
+          "destekler": 15,
+          "celisir": 3
+        },
+        "url_sayfa": {
+          "celisir": 13,
+          "destekler": 23,
+          "bilinmiyor": 81
+        },
+        "niyet_veri": {
+          "bilinmiyor": 114,
+          "celisir": 2,
+          "destekler": 1
+        },
+        "yonlendirme": {
+          "destekler": 60,
+          "bilinmiyor": 55,
+          "celisir": 2
+        }
+      }
+    },
+    "esik_egrisi": [
+      {
+        "esik": 1,
+        "yanlis_alarm_orani": 0.222,
+        "kacan_oltalama_orani": 0.0,
+        "makro_f1": 0.864
+      },
+      {
+        "esik": 2,
+        "yanlis_alarm_orani": 0.043,
+        "kacan_oltalama_orani": 0.973,
+        "makro_f1": 0.395
+      },
+      {
+        "esik": 3,
+        "yanlis_alarm_orani": 0.009,
+        "kacan_oltalama_orani": 1.0,
+        "makro_f1": 0.377
+      },
+      {
+        "esik": 4,
+        "yanlis_alarm_orani": 0.0,
+        "kacan_oltalama_orani": 1.0,
+        "makro_f1": 0.379
+      },
+      {
+        "esik": 5,
+        "yanlis_alarm_orani": 0.0,
+        "kacan_oltalama_orani": 1.0,
+        "makro_f1": 0.379
+      }
+    ],
+    "ablation_makro_f1": {
+      "mesaj_url_cikarilinca": 0.915,
+      "mesaj_sayfa_cikarilinca": 0.864,
+      "url_sayfa_cikarilinca": 0.345,
+      "niyet_veri_cikarilinca": 0.825,
+      "yonlendirme_cikarilinca": 0.688
+    },
+    "yanlis_alarmlar": [
+      {
+        "id": "tr-m0001",
+        "mesaj_id": "M0127",
+        "host": "sbm.org.tr",
+        "gerekceler": [
+          "Sayfa e-Devlet Kapısı görünümünde ama sbm.org.tr e-Devlet Kapısı'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0002",
+        "mesaj_id": "M0128",
+        "host": "dijital.li",
+        "gerekceler": [
+          "Mesaj Turkcell adına konuşuyor; dijital.li, Turkcell'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0003",
+        "mesaj_id": "M0130",
+        "host": "dijital.li",
+        "gerekceler": [
+          "Mesaj Turkcell adına konuşuyor; dijital.li, Turkcell'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0005",
+        "mesaj_id": "M0133",
+        "host": "arabam.com",
+        "gerekceler": [
+          "Sayfa sahibinden.com görünümünde ama www.arabam.com sahibinden.com'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0006",
+        "mesaj_id": "M0135",
+        "host": "www.findeks.com",
+        "gerekceler": [
+          "Sayfa cvv istiyor ama mesajda ödeme, iade ya da ödül sözü yok; mesajın söylediği iş bu veriyi gerektirmiyor."
+        ]
+      },
+      {
+        "id": "tr-m0009",
+        "mesaj_id": "M0147",
+        "host": "arabam.com",
+        "gerekceler": [
+          "Sayfa sahibinden.com görünümünde ama www.arabam.com sahibinden.com'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0015",
+        "mesaj_id": "M0161",
+        "host": "gib.detaysoft.com",
+        "gerekceler": [
+          "Sayfa Gelir İdaresi Başkanlığı görünümünde ama gib.detaysoft.com Gelir İdaresi Başkanlığı'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0018",
+        "mesaj_id": "M0174",
+        "host": "app.hps.im",
+        "gerekceler": [
+          "Mesaj Hepsiburada adına konuşuyor; app.hps.im, Hepsiburada'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0020",
+        "mesaj_id": "M0183",
+        "host": "www.akyatirim.com.tr",
+        "gerekceler": [
+          "Sayfa Akbank görünümünde ama www.akyatirim.com.tr Akbank'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0025",
+        "mesaj_id": "M0209",
+        "host": "app.hps.im",
+        "gerekceler": [
+          "Mesaj Hepsiburada adına konuşuyor; app.hps.im, Hepsiburada'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0026",
+        "mesaj_id": "M0253",
+        "host": "www.akyatirim.com.tr",
+        "gerekceler": [
+          "Mesaj WhatsApp adına konuşuyor; www.akyatirim.com.tr, WhatsApp'nın marka tabanındaki resmî alanlarından biri değil.",
+          "Mesaj WhatsApp adına konuşuyor ama sayfa Akbank görünümünde.",
+          "Sayfa Akbank görünümünde ama www.akyatirim.com.tr Akbank'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0028",
+        "mesaj_id": "M0279",
+        "host": "app.hps.im",
+        "gerekceler": [
+          "Mesaj Hepsiburada adına konuşuyor; app.hps.im, Hepsiburada'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0029",
+        "mesaj_id": "M0283",
+        "host": "turkcell.li",
+        "gerekceler": [
+          "Mesaj Turkcell adına konuşuyor; alan adı Turkcell adını taklit ediyor ama Turkcell'nın resmî alanı değil."
+        ]
+      },
+      {
+        "id": "tr-m0033",
+        "mesaj_id": "M0293",
+        "host": "mylifebox.com",
+        "gerekceler": [
+          "Sayfa Turkcell görünümünde ama mylifebox.com Turkcell'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0034",
+        "mesaj_id": "M0302",
+        "host": "dijital.li",
+        "gerekceler": [
+          "Mesaj Turkcell adına konuşuyor; dijital.li, Turkcell'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0035",
+        "mesaj_id": "M0303",
+        "host": "yedas.com",
+        "gerekceler": [
+          "Sayfa Yeşilırmak Elektrik (Çalık Enerji) görünümünde ama yedas.com Yeşilırmak Elektrik (Çalık Enerji)'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0036",
+        "mesaj_id": "M0306",
+        "host": "yepas.com",
+        "gerekceler": [
+          "Mesaj Yeşilırmak Elektrik (Çalık Enerji) adına konuşuyor; alan adı Yeşilırmak Elektrik (Çalık Enerji) adını taklit ediyor ama Yeşilırmak Elektrik (Çalık Enerji)'nın resmî alanı değil.",
+          "Sayfa Yeşilırmak Elektrik (Çalık Enerji) görünümünde ama yepas.com Yeşilırmak Elektrik (Çalık Enerji)'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0042",
+        "mesaj_id": "M0333",
+        "host": "suratkargo.com.tr",
+        "gerekceler": [
+          "Mesaj Hepsiburada adına konuşuyor ama bağlantı suratkargo.com.tr başka bir kurumun (Sürat Kargo) resmî alanında.",
+          "Mesaj Hepsiburada adına konuşuyor ama sayfa Sürat Kargo görünümünde."
+        ]
+      },
+      {
+        "id": "tr-m0044",
+        "mesaj_id": "M0343",
+        "host": "igs.otoyolas.com.tr",
+        "gerekceler": [
+          "Sayfa HGS (Hızlı Geçiş Sistemi) görünümünde ama isletme.otoyolas.com.tr HGS (Hızlı Geçiş Sistemi)'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0045",
+        "mesaj_id": "M0344",
+        "host": "dijital.gib.gov.tr",
+        "gerekceler": [
+          "Mesaj UYAP (Adalet Bakanlığı) adına konuşuyor ama bağlantı dijital.gib.gov.tr başka bir kurumun (Gelir İdaresi Başkanlığı) resmî alanında.",
+          "Mesaj UYAP (Adalet Bakanlığı) adına konuşuyor ama sayfa Gelir İdaresi Başkanlığı görünümünde."
+        ]
+      },
+      {
+        "id": "tr-m0058",
+        "mesaj_id": "M0444",
+        "host": "turkcell.li",
+        "gerekceler": [
+          "Mesaj Turkcell adına konuşuyor; alan adı Turkcell adını taklit ediyor ama Turkcell'nın resmî alanı değil."
+        ]
+      },
+      {
+        "id": "tr-m0059",
+        "mesaj_id": "M0445",
+        "host": "yedas.com",
+        "gerekceler": [
+          "Sayfa Yeşilırmak Elektrik (Çalık Enerji) görünümünde ama yedas.com Yeşilırmak Elektrik (Çalık Enerji)'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0063",
+        "mesaj_id": "M0470",
+        "host": "igs.otoyolas.com.tr",
+        "gerekceler": [
+          "Sayfa HGS (Hızlı Geçiş Sistemi) görünümünde ama isletme.otoyolas.com.tr HGS (Hızlı Geçiş Sistemi)'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0064",
+        "mesaj_id": "M0483",
+        "host": "qnb.mn",
+        "gerekceler": [
+          "Mesaj QNB Türkiye adına konuşuyor; alan adı QNB Türkiye adını taklit ediyor ama QNB Türkiye'nın resmî alanı değil."
+        ]
+      },
+      {
+        "id": "tr-m0071",
+        "mesaj_id": "M0520",
+        "host": "dijital.li",
+        "gerekceler": [
+          "Mesaj Turkcell adına konuşuyor; dijital.li, Turkcell'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0073",
+        "mesaj_id": "M0530",
+        "host": "www.garantibbvayatirim.com.tr",
+        "gerekceler": [
+          "Sayfa Garanti BBVA görünümünde ama www.garantibbvayatirim.com.tr Garanti BBVA'nın marka tabanındaki resmî alanlarından biri değil.",
+          "Sayfa cvv istiyor ama mesajda ödeme, iade ya da ödül sözü yok; mesajın söylediği iş bu veriyi gerektirmiyor."
+        ]
+      }
+    ]
+  },
+  "sentetik": {
+    "n": {
+      "oltalama": 59,
+      "mesru": 117,
+      "kampanya_grubu": 155
+    },
+    "modeller": {
+      "celiski": {
+        "makro_f1": 0.847,
+        "makro_f1_%95": [
+          0.79,
+          0.899
+        ],
+        "oltalama": {
+          "kesinlik": 0.694,
+          "duyarlilik": 1.0
+        },
+        "mesru": {
+          "kesinlik": 1.0,
+          "duyarlilik": 0.778
+        },
+        "karisiklik": {
+          "dogru_oltalama": 59,
+          "kacan_oltalama": 0,
+          "yanlis_alarm": 26,
+          "dogru_mesru": 91
+        }
+      },
+      "metin": {
+        "makro_f1": 0.949,
+        "makro_f1_%95": [
+          0.915,
+          0.979
+        ],
+        "oltalama": {
+          "kesinlik": 0.918,
+          "duyarlilik": 0.949
+        },
+        "mesru": {
+          "kesinlik": 0.974,
+          "duyarlilik": 0.957
+        },
+        "karisiklik": {
+          "dogru_oltalama": 56,
+          "kacan_oltalama": 3,
+          "yanlis_alarm": 5,
+          "dogru_mesru": 112
+        }
+      },
+      "url_kural": {
+        "makro_f1": 0.637,
+        "makro_f1_%95": [
+          0.561,
+          0.71
+        ],
+        "oltalama": {
+          "kesinlik": 0.605,
+          "duyarlilik": 0.39
+        },
+        "mesru": {
+          "kesinlik": 0.739,
+          "duyarlilik": 0.872
+        },
+        "karisiklik": {
+          "dogru_oltalama": 23,
+          "kacan_oltalama": 36,
+          "yanlis_alarm": 15,
+          "dogru_mesru": 102
+        }
+      },
+      "url_lr": {
+        "makro_f1": 0.92,
+        "makro_f1_%95": [
+          0.87,
+          0.96
+        ],
+        "oltalama": {
+          "kesinlik": 0.98,
+          "duyarlilik": 0.814
+        },
+        "mesru": {
+          "kesinlik": 0.913,
+          "duyarlilik": 0.991
+        },
+        "karisiklik": {
+          "dogru_oltalama": 48,
+          "kacan_oltalama": 11,
+          "yanlis_alarm": 1,
+          "dogru_mesru": 116
+        }
+      },
+      "kaynak": {
+        "makro_f1": 1.0,
+        "makro_f1_%95": [
+          1.0,
+          1.0
+        ],
+        "oltalama": {
+          "kesinlik": 1.0,
+          "duyarlilik": 1.0
+        },
+        "mesru": {
+          "kesinlik": 1.0,
+          "duyarlilik": 1.0
+        },
+        "karisiklik": {
+          "dogru_oltalama": 59,
+          "kacan_oltalama": 0,
+          "yanlis_alarm": 0,
+          "dogru_mesru": 117
+        }
+      },
+      "kapsam": {
+        "makro_f1": 0.848,
+        "makro_f1_%95": [
+          0.792,
+          0.896
+        ],
+        "oltalama": {
+          "kesinlik": 0.736,
+          "duyarlilik": 0.898
+        },
+        "mesru": {
+          "kesinlik": 0.942,
+          "duyarlilik": 0.838
+        },
+        "karisiklik": {
+          "dogru_oltalama": 53,
+          "kacan_oltalama": 6,
+          "yanlis_alarm": 19,
+          "dogru_mesru": 98
+        }
+      },
+      "iliski_lr": {
+        "makro_f1": 0.924,
+        "makro_f1_%95": [
+          0.877,
+          0.964
+        ],
+        "oltalama": {
+          "kesinlik": 0.898,
+          "duyarlilik": 0.898
+        },
+        "mesru": {
+          "kesinlik": 0.949,
+          "duyarlilik": 0.949
+        },
+        "karisiklik": {
+          "dogru_oltalama": 53,
+          "kacan_oltalama": 6,
+          "yanlis_alarm": 6,
+          "dogru_mesru": 111
+        }
+      },
+      "birlesik": {
+        "makro_f1": 0.942,
+        "makro_f1_%95": [
+          0.903,
+          0.975
+        ],
+        "oltalama": {
+          "kesinlik": 0.946,
+          "duyarlilik": 0.898
+        },
+        "mesru": {
+          "kesinlik": 0.95,
+          "duyarlilik": 0.974
+        },
+        "karisiklik": {
+          "dogru_oltalama": 53,
+          "kacan_oltalama": 6,
+          "yanlis_alarm": 3,
+          "dogru_mesru": 114
+        }
+      }
+    },
+    "kaynak_disarida": {
+      "kaynaklar": {
+        "bulwark": {
+          "oltalama": 0,
+          "mesru": 78
+        },
+        "kendi_telefon": {
+          "oltalama": 0,
+          "mesru": 34
+        },
+        "sentetik": {
+          "oltalama": 59,
+          "mesru": 0
+        },
+        "sikayetvar": {
+          "oltalama": 0,
+          "mesru": 5
+        }
+      },
+      "modeller": {
+        "celiski": {
+          "makro_f1": 0.847,
+          "makro_f1_%95": [
+            0.787,
+            0.898
+          ],
+          "oltalama": {
+            "kesinlik": 0.694,
+            "duyarlilik": 1.0
+          },
+          "mesru": {
+            "kesinlik": 1.0,
+            "duyarlilik": 0.778
+          },
+          "karisiklik": {
+            "dogru_oltalama": 59,
+            "kacan_oltalama": 0,
+            "yanlis_alarm": 26,
+            "dogru_mesru": 91
+          }
+        },
+        "metin": {
+          "makro_f1": 0.304,
+          "makro_f1_%95": [
+            0.27,
+            0.338
+          ],
+          "oltalama": {
+            "kesinlik": 0.0,
+            "duyarlilik": 0.0
+          },
+          "mesru": {
+            "kesinlik": 0.566,
+            "duyarlilik": 0.658
+          },
+          "karisiklik": {
+            "dogru_oltalama": 0,
+            "kacan_oltalama": 59,
+            "yanlis_alarm": 40,
+            "dogru_mesru": 77
+          }
+        },
+        "url_lr": {
+          "makro_f1": 0.315,
+          "makro_f1_%95": [
+            0.279,
+            0.348
+          ],
+          "oltalama": {
+            "kesinlik": 0.0,
+            "duyarlilik": 0.0
+          },
+          "mesru": {
+            "kesinlik": 0.579,
+            "duyarlilik": 0.692
+          },
+          "karisiklik": {
+            "dogru_oltalama": 0,
+            "kacan_oltalama": 59,
+            "yanlis_alarm": 36,
+            "dogru_mesru": 81
+          }
+        },
+        "kaynak": {
+          "makro_f1": 0.399,
+          "makro_f1_%95": [
+            0.374,
+            0.421
+          ],
+          "oltalama": {
+            "kesinlik": 0.0,
+            "duyarlilik": 0.0
+          },
+          "mesru": {
+            "kesinlik": 0.665,
+            "duyarlilik": 1.0
+          },
+          "karisiklik": {
+            "dogru_oltalama": 0,
+            "kacan_oltalama": 59,
+            "yanlis_alarm": 0,
+            "dogru_mesru": 117
+          }
+        },
+        "iliski_lr": {
+          "makro_f1": 0.343,
+          "makro_f1_%95": [
+            0.31,
+            0.374
+          ],
+          "oltalama": {
+            "kesinlik": 0.0,
+            "duyarlilik": 0.0
+          },
+          "mesru": {
+            "kesinlik": 0.609,
+            "duyarlilik": 0.786
+          },
+          "karisiklik": {
+            "dogru_oltalama": 0,
+            "kacan_oltalama": 59,
+            "yanlis_alarm": 25,
+            "dogru_mesru": 92
+          }
+        },
+        "birlesik": {
+          "makro_f1": 0.343,
+          "makro_f1_%95": [
+            0.31,
+            0.374
+          ],
+          "oltalama": {
+            "kesinlik": 0.0,
+            "duyarlilik": 0.0
+          },
+          "mesru": {
+            "kesinlik": 0.609,
+            "duyarlilik": 0.786
+          },
+          "karisiklik": {
+            "dogru_oltalama": 0,
+            "kacan_oltalama": 59,
+            "yanlis_alarm": 25,
+            "dogru_mesru": 92
+          }
+        }
+      },
+      "kaynak_basina_dogruluk": {
+        "celiski": {
+          "bulwark": 0.667,
+          "kendi_telefon": 1.0,
+          "sentetik": 1.0,
+          "sikayetvar": 1.0
+        },
+        "metin": {
+          "bulwark": 0.487,
+          "kendi_telefon": 1.0,
+          "sentetik": 0.0,
+          "sikayetvar": 1.0
+        },
+        "url_lr": {
+          "bulwark": 0.538,
+          "kendi_telefon": 1.0,
+          "sentetik": 0.0,
+          "sikayetvar": 1.0
+        },
+        "kaynak": {
+          "bulwark": 1.0,
+          "kendi_telefon": 1.0,
+          "sentetik": 0.0,
+          "sikayetvar": 1.0
+        },
+        "iliski_lr": {
+          "bulwark": 0.679,
+          "kendi_telefon": 1.0,
+          "sentetik": 0.0,
+          "sikayetvar": 1.0
+        },
+        "birlesik": {
+          "bulwark": 0.679,
+          "kendi_telefon": 1.0,
+          "sentetik": 0.0,
+          "sikayetvar": 1.0
+        }
+      }
+    },
+    "celiski_cekimser": {
+      "oltalama": 0,
+      "mesru": 76
+    },
+    "iliski_durumlari": {
+      "oltalama": {
+        "mesaj_url": {
+          "celisir": 56,
+          "bilinmiyor": 3
+        },
+        "mesaj_sayfa": {
+          "destekler": 53,
+          "bilinmiyor": 6
+        },
+        "url_sayfa": {
+          "celisir": 56,
+          "bilinmiyor": 3
+        },
+        "niyet_veri": {
+          "bilinmiyor": 31,
+          "destekler": 24,
+          "celisir": 4
+        },
+        "yonlendirme": {
+          "celisir": 2,
+          "destekler": 56,
+          "bilinmiyor": 1
+        }
+      },
+      "mesru": {
+        "mesaj_url": {
+          "bilinmiyor": 80,
+          "celisir": 24,
+          "destekler": 13
+        },
+        "mesaj_sayfa": {
+          "bilinmiyor": 99,
+          "destekler": 15,
+          "celisir": 3
+        },
+        "url_sayfa": {
+          "celisir": 13,
+          "destekler": 23,
+          "bilinmiyor": 81
+        },
+        "niyet_veri": {
+          "bilinmiyor": 114,
+          "celisir": 2,
+          "destekler": 1
+        },
+        "yonlendirme": {
+          "destekler": 60,
+          "bilinmiyor": 55,
+          "celisir": 2
+        }
+      }
+    },
+    "esik_egrisi": [
+      {
+        "esik": 1,
+        "yanlis_alarm_orani": 0.222,
+        "kacan_oltalama_orani": 0.0,
+        "makro_f1": 0.847
+      },
+      {
+        "esik": 2,
+        "yanlis_alarm_orani": 0.043,
+        "kacan_oltalama_orani": 0.102,
+        "makro_f1": 0.93
+      },
+      {
+        "esik": 3,
+        "yanlis_alarm_orani": 0.009,
+        "kacan_oltalama_orani": 0.898,
+        "makro_f1": 0.497
+      },
+      {
+        "esik": 4,
+        "yanlis_alarm_orani": 0.0,
+        "kacan_oltalama_orani": 1.0,
+        "makro_f1": 0.399
+      },
+      {
+        "esik": 5,
+        "yanlis_alarm_orani": 0.0,
+        "kacan_oltalama_orani": 1.0,
+        "makro_f1": 0.399
+      }
+    ],
+    "ablation_makro_f1": {
+      "mesaj_url_cikarilinca": 0.884,
+      "mesaj_sayfa_cikarilinca": 0.847,
+      "url_sayfa_cikarilinca": 0.884,
+      "niyet_veri_cikarilinca": 0.853,
+      "yonlendirme_cikarilinca": 0.901
+    },
+    "yanlis_alarmlar": [
+      {
+        "id": "tr-m0001",
+        "mesaj_id": "M0127",
+        "host": "sbm.org.tr",
+        "gerekceler": [
+          "Sayfa e-Devlet Kapısı görünümünde ama sbm.org.tr e-Devlet Kapısı'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0002",
+        "mesaj_id": "M0128",
+        "host": "dijital.li",
+        "gerekceler": [
+          "Mesaj Turkcell adına konuşuyor; dijital.li, Turkcell'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0003",
+        "mesaj_id": "M0130",
+        "host": "dijital.li",
+        "gerekceler": [
+          "Mesaj Turkcell adına konuşuyor; dijital.li, Turkcell'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0005",
+        "mesaj_id": "M0133",
+        "host": "arabam.com",
+        "gerekceler": [
+          "Sayfa sahibinden.com görünümünde ama www.arabam.com sahibinden.com'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0006",
+        "mesaj_id": "M0135",
+        "host": "www.findeks.com",
+        "gerekceler": [
+          "Sayfa cvv istiyor ama mesajda ödeme, iade ya da ödül sözü yok; mesajın söylediği iş bu veriyi gerektirmiyor."
+        ]
+      },
+      {
+        "id": "tr-m0009",
+        "mesaj_id": "M0147",
+        "host": "arabam.com",
+        "gerekceler": [
+          "Sayfa sahibinden.com görünümünde ama www.arabam.com sahibinden.com'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0015",
+        "mesaj_id": "M0161",
+        "host": "gib.detaysoft.com",
+        "gerekceler": [
+          "Sayfa Gelir İdaresi Başkanlığı görünümünde ama gib.detaysoft.com Gelir İdaresi Başkanlığı'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0018",
+        "mesaj_id": "M0174",
+        "host": "app.hps.im",
+        "gerekceler": [
+          "Mesaj Hepsiburada adına konuşuyor; app.hps.im, Hepsiburada'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0020",
+        "mesaj_id": "M0183",
+        "host": "www.akyatirim.com.tr",
+        "gerekceler": [
+          "Sayfa Akbank görünümünde ama www.akyatirim.com.tr Akbank'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0025",
+        "mesaj_id": "M0209",
+        "host": "app.hps.im",
+        "gerekceler": [
+          "Mesaj Hepsiburada adına konuşuyor; app.hps.im, Hepsiburada'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0026",
+        "mesaj_id": "M0253",
+        "host": "www.akyatirim.com.tr",
+        "gerekceler": [
+          "Mesaj WhatsApp adına konuşuyor; www.akyatirim.com.tr, WhatsApp'nın marka tabanındaki resmî alanlarından biri değil.",
+          "Mesaj WhatsApp adına konuşuyor ama sayfa Akbank görünümünde.",
+          "Sayfa Akbank görünümünde ama www.akyatirim.com.tr Akbank'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0028",
+        "mesaj_id": "M0279",
+        "host": "app.hps.im",
+        "gerekceler": [
+          "Mesaj Hepsiburada adına konuşuyor; app.hps.im, Hepsiburada'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0029",
+        "mesaj_id": "M0283",
+        "host": "turkcell.li",
+        "gerekceler": [
+          "Mesaj Turkcell adına konuşuyor; alan adı Turkcell adını taklit ediyor ama Turkcell'nın resmî alanı değil."
+        ]
+      },
+      {
+        "id": "tr-m0033",
+        "mesaj_id": "M0293",
+        "host": "mylifebox.com",
+        "gerekceler": [
+          "Sayfa Turkcell görünümünde ama mylifebox.com Turkcell'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0034",
+        "mesaj_id": "M0302",
+        "host": "dijital.li",
+        "gerekceler": [
+          "Mesaj Turkcell adına konuşuyor; dijital.li, Turkcell'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0035",
+        "mesaj_id": "M0303",
+        "host": "yedas.com",
+        "gerekceler": [
+          "Sayfa Yeşilırmak Elektrik (Çalık Enerji) görünümünde ama yedas.com Yeşilırmak Elektrik (Çalık Enerji)'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0036",
+        "mesaj_id": "M0306",
+        "host": "yepas.com",
+        "gerekceler": [
+          "Mesaj Yeşilırmak Elektrik (Çalık Enerji) adına konuşuyor; alan adı Yeşilırmak Elektrik (Çalık Enerji) adını taklit ediyor ama Yeşilırmak Elektrik (Çalık Enerji)'nın resmî alanı değil.",
+          "Sayfa Yeşilırmak Elektrik (Çalık Enerji) görünümünde ama yepas.com Yeşilırmak Elektrik (Çalık Enerji)'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0042",
+        "mesaj_id": "M0333",
+        "host": "suratkargo.com.tr",
+        "gerekceler": [
+          "Mesaj Hepsiburada adına konuşuyor ama bağlantı suratkargo.com.tr başka bir kurumun (Sürat Kargo) resmî alanında.",
+          "Mesaj Hepsiburada adına konuşuyor ama sayfa Sürat Kargo görünümünde."
+        ]
+      },
+      {
+        "id": "tr-m0044",
+        "mesaj_id": "M0343",
+        "host": "igs.otoyolas.com.tr",
+        "gerekceler": [
+          "Sayfa HGS (Hızlı Geçiş Sistemi) görünümünde ama isletme.otoyolas.com.tr HGS (Hızlı Geçiş Sistemi)'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0045",
+        "mesaj_id": "M0344",
+        "host": "dijital.gib.gov.tr",
+        "gerekceler": [
+          "Mesaj UYAP (Adalet Bakanlığı) adına konuşuyor ama bağlantı dijital.gib.gov.tr başka bir kurumun (Gelir İdaresi Başkanlığı) resmî alanında.",
+          "Mesaj UYAP (Adalet Bakanlığı) adına konuşuyor ama sayfa Gelir İdaresi Başkanlığı görünümünde."
+        ]
+      },
+      {
+        "id": "tr-m0058",
+        "mesaj_id": "M0444",
+        "host": "turkcell.li",
+        "gerekceler": [
+          "Mesaj Turkcell adına konuşuyor; alan adı Turkcell adını taklit ediyor ama Turkcell'nın resmî alanı değil."
+        ]
+      },
+      {
+        "id": "tr-m0059",
+        "mesaj_id": "M0445",
+        "host": "yedas.com",
+        "gerekceler": [
+          "Sayfa Yeşilırmak Elektrik (Çalık Enerji) görünümünde ama yedas.com Yeşilırmak Elektrik (Çalık Enerji)'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0063",
+        "mesaj_id": "M0470",
+        "host": "igs.otoyolas.com.tr",
+        "gerekceler": [
+          "Sayfa HGS (Hızlı Geçiş Sistemi) görünümünde ama isletme.otoyolas.com.tr HGS (Hızlı Geçiş Sistemi)'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0064",
+        "mesaj_id": "M0483",
+        "host": "qnb.mn",
+        "gerekceler": [
+          "Mesaj QNB Türkiye adına konuşuyor; alan adı QNB Türkiye adını taklit ediyor ama QNB Türkiye'nın resmî alanı değil."
+        ]
+      },
+      {
+        "id": "tr-m0071",
+        "mesaj_id": "M0520",
+        "host": "dijital.li",
+        "gerekceler": [
+          "Mesaj Turkcell adına konuşuyor; dijital.li, Turkcell'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0073",
+        "mesaj_id": "M0530",
+        "host": "www.garantibbvayatirim.com.tr",
+        "gerekceler": [
+          "Sayfa Garanti BBVA görünümünde ama www.garantibbvayatirim.com.tr Garanti BBVA'nın marka tabanındaki resmî alanlarından biri değil.",
+          "Sayfa cvv istiyor ama mesajda ödeme, iade ya da ödül sözü yok; mesajın söylediği iş bu veriyi gerektirmiyor."
+        ]
+      }
+    ]
+  },
+  "gercek_arti_tema": {
+    "n": {
+      "oltalama": 91,
+      "mesru": 117,
+      "kampanya_grubu": 172
+    },
+    "modeller": {
+      "celiski": {
+        "makro_f1": 0.875,
+        "makro_f1_%95": [
+          0.831,
+          0.918
+        ],
+        "oltalama": {
+          "kesinlik": 0.778,
+          "duyarlilik": 1.0
+        },
+        "mesru": {
+          "kesinlik": 1.0,
+          "duyarlilik": 0.778
+        },
+        "karisiklik": {
+          "dogru_oltalama": 91,
+          "kacan_oltalama": 0,
+          "yanlis_alarm": 26,
+          "dogru_mesru": 91
+        }
+      },
+      "metin": {
+        "makro_f1": 0.966,
+        "makro_f1_%95": [
+          0.941,
+          0.99
+        ],
+        "oltalama": {
+          "kesinlik": 0.977,
+          "duyarlilik": 0.945
+        },
+        "mesru": {
+          "kesinlik": 0.958,
+          "duyarlilik": 0.983
+        },
+        "karisiklik": {
+          "dogru_oltalama": 86,
+          "kacan_oltalama": 5,
+          "yanlis_alarm": 2,
+          "dogru_mesru": 115
+        }
+      },
+      "url_kural": {
+        "makro_f1": 0.534,
+        "makro_f1_%95": [
+          0.465,
+          0.608
+        ],
+        "oltalama": {
+          "kesinlik": 0.605,
+          "duyarlilik": 0.253
+        },
+        "mesru": {
+          "kesinlik": 0.6,
+          "duyarlilik": 0.872
+        },
+        "karisiklik": {
+          "dogru_oltalama": 23,
+          "kacan_oltalama": 68,
+          "yanlis_alarm": 15,
+          "dogru_mesru": 102
+        }
+      },
+      "url_lr": {
+        "makro_f1": 0.985,
+        "makro_f1_%95": [
+          0.966,
+          1.0
+        ],
+        "oltalama": {
+          "kesinlik": 1.0,
+          "duyarlilik": 0.967
+        },
+        "mesru": {
+          "kesinlik": 0.975,
+          "duyarlilik": 1.0
+        },
+        "karisiklik": {
+          "dogru_oltalama": 88,
+          "kacan_oltalama": 3,
+          "yanlis_alarm": 0,
+          "dogru_mesru": 117
+        }
+      },
+      "kaynak": {
+        "makro_f1": 0.971,
+        "makro_f1_%95": [
+          0.942,
+          0.99
+        ],
+        "oltalama": {
+          "kesinlik": 0.947,
+          "duyarlilik": 0.989
+        },
+        "mesru": {
+          "kesinlik": 0.991,
+          "duyarlilik": 0.957
+        },
+        "karisiklik": {
+          "dogru_oltalama": 90,
+          "kacan_oltalama": 1,
+          "yanlis_alarm": 5,
+          "dogru_mesru": 112
+        }
+      },
+      "kapsam": {
+        "makro_f1": 0.889,
+        "makro_f1_%95": [
+          0.844,
+          0.928
+        ],
+        "oltalama": {
+          "kesinlik": 0.798,
+          "duyarlilik": 1.0
+        },
+        "mesru": {
+          "kesinlik": 1.0,
+          "duyarlilik": 0.803
+        },
+        "karisiklik": {
+          "dogru_oltalama": 91,
+          "kacan_oltalama": 0,
+          "yanlis_alarm": 23,
+          "dogru_mesru": 94
+        }
+      },
+      "iliski_lr": {
+        "makro_f1": 0.937,
+        "makro_f1_%95": [
+          0.903,
+          0.966
+        ],
+        "oltalama": {
+          "kesinlik": 0.875,
+          "duyarlilik": 1.0
+        },
+        "mesru": {
+          "kesinlik": 1.0,
+          "duyarlilik": 0.889
+        },
+        "karisiklik": {
+          "dogru_oltalama": 91,
+          "kacan_oltalama": 0,
+          "yanlis_alarm": 13,
+          "dogru_mesru": 104
+        }
+      },
+      "birlesik": {
+        "makro_f1": 0.947,
+        "makro_f1_%95": [
+          0.913,
+          0.971
+        ],
+        "oltalama": {
+          "kesinlik": 0.892,
+          "duyarlilik": 1.0
+        },
+        "mesru": {
+          "kesinlik": 1.0,
+          "duyarlilik": 0.906
+        },
+        "karisiklik": {
+          "dogru_oltalama": 91,
+          "kacan_oltalama": 0,
+          "yanlis_alarm": 11,
+          "dogru_mesru": 106
+        }
+      }
+    },
+    "kaynak_disarida": {
+      "kaynaklar": {
+        "bulwark": {
+          "oltalama": 1,
+          "mesru": 78
+        },
+        "forum": {
+          "oltalama": 6,
+          "mesru": 0
+        },
+        "haber": {
+          "oltalama": 4,
+          "mesru": 0
+        },
+        "imc25": {
+          "oltalama": 45,
+          "mesru": 0
+        },
+        "kendi_telefon": {
+          "oltalama": 0,
+          "mesru": 34
+        },
+        "sikayetvar": {
+          "oltalama": 35,
+          "mesru": 5
+        }
+      },
+      "modeller": {
+        "celiski": {
+          "makro_f1": 0.875,
+          "makro_f1_%95": [
+            0.827,
+            0.917
+          ],
+          "oltalama": {
+            "kesinlik": 0.778,
+            "duyarlilik": 1.0
+          },
+          "mesru": {
+            "kesinlik": 1.0,
+            "duyarlilik": 0.778
+          },
+          "karisiklik": {
+            "dogru_oltalama": 91,
+            "kacan_oltalama": 0,
+            "yanlis_alarm": 26,
+            "dogru_mesru": 91
+          }
+        },
+        "metin": {
+          "makro_f1": 0.559,
+          "makro_f1_%95": [
+            0.493,
+            0.624
+          ],
+          "oltalama": {
+            "kesinlik": 0.5,
+            "duyarlilik": 0.538
+          },
+          "mesru": {
+            "kesinlik": 0.618,
+            "duyarlilik": 0.581
+          },
+          "karisiklik": {
+            "dogru_oltalama": 49,
+            "kacan_oltalama": 42,
+            "yanlis_alarm": 49,
+            "dogru_mesru": 68
+          }
+        },
+        "url_lr": {
+          "makro_f1": 0.856,
+          "makro_f1_%95": [
+            0.803,
+            0.904
+          ],
+          "oltalama": {
+            "kesinlik": 0.765,
+            "duyarlilik": 0.967
+          },
+          "mesru": {
+            "kesinlik": 0.968,
+            "duyarlilik": 0.769
+          },
+          "karisiklik": {
+            "dogru_oltalama": 88,
+            "kacan_oltalama": 3,
+            "yanlis_alarm": 27,
+            "dogru_mesru": 90
+          }
+        },
+        "kaynak": {
+          "makro_f1": 0.076,
+          "makro_f1_%95": [
+            0.043,
+            0.115
+          ],
+          "oltalama": {
+            "kesinlik": 0.089,
+            "duyarlilik": 0.121
+          },
+          "mesru": {
+            "kesinlik": 0.059,
+            "duyarlilik": 0.043
+          },
+          "karisiklik": {
+            "dogru_oltalama": 11,
+            "kacan_oltalama": 80,
+            "yanlis_alarm": 112,
+            "dogru_mesru": 5
+          }
+        },
+        "iliski_lr": {
+          "makro_f1": 0.932,
+          "makro_f1_%95": [
+            0.898,
+            0.966
+          ],
+          "oltalama": {
+            "kesinlik": 0.867,
+            "duyarlilik": 1.0
+          },
+          "mesru": {
+            "kesinlik": 1.0,
+            "duyarlilik": 0.88
+          },
+          "karisiklik": {
+            "dogru_oltalama": 91,
+            "kacan_oltalama": 0,
+            "yanlis_alarm": 14,
+            "dogru_mesru": 103
+          }
+        },
+        "birlesik": {
+          "makro_f1": 0.909,
+          "makro_f1_%95": [
+            0.869,
+            0.947
+          ],
+          "oltalama": {
+            "kesinlik": 0.827,
+            "duyarlilik": 1.0
+          },
+          "mesru": {
+            "kesinlik": 1.0,
+            "duyarlilik": 0.838
+          },
+          "karisiklik": {
+            "dogru_oltalama": 91,
+            "kacan_oltalama": 0,
+            "yanlis_alarm": 19,
+            "dogru_mesru": 98
+          }
+        }
+      },
+      "kaynak_basina_dogruluk": {
+        "celiski": {
+          "bulwark": 0.671,
+          "forum": 1.0,
+          "haber": 1.0,
+          "imc25": 1.0,
+          "kendi_telefon": 1.0,
+          "sikayetvar": 1.0
+        },
+        "metin": {
+          "bulwark": 0.43,
+          "forum": 0.833,
+          "haber": 1.0,
+          "imc25": 0.4,
+          "kendi_telefon": 0.882,
+          "sikayetvar": 0.65
+        },
+        "url_lr": {
+          "bulwark": 0.658,
+          "forum": 1.0,
+          "haber": 0.75,
+          "imc25": 0.956,
+          "kendi_telefon": 1.0,
+          "sikayetvar": 1.0
+        },
+        "kaynak": {
+          "bulwark": 0.013,
+          "forum": 1.0,
+          "haber": 1.0,
+          "imc25": 0.0,
+          "kendi_telefon": 0.0,
+          "sikayetvar": 0.125
+        },
+        "iliski_lr": {
+          "bulwark": 0.823,
+          "forum": 1.0,
+          "haber": 1.0,
+          "imc25": 1.0,
+          "kendi_telefon": 1.0,
+          "sikayetvar": 1.0
+        },
+        "birlesik": {
+          "bulwark": 0.759,
+          "forum": 1.0,
+          "haber": 1.0,
+          "imc25": 1.0,
+          "kendi_telefon": 1.0,
+          "sikayetvar": 1.0
+        }
+      }
+    },
+    "celiski_cekimser": {
+      "oltalama": 0,
+      "mesru": 76
+    },
+    "iliski_durumlari": {
+      "oltalama": {
+        "mesaj_url": {
+          "bilinmiyor": 91
+        },
+        "mesaj_sayfa": {
+          "bilinmiyor": 91
+        },
+        "url_sayfa": {
+          "celisir": 91
+        },
+        "niyet_veri": {
+          "destekler": 39,
+          "bilinmiyor": 50,
+          "celisir": 2
+        },
+        "yonlendirme": {
+          "destekler": 83,
+          "bilinmiyor": 8
+        }
+      },
+      "mesru": {
+        "mesaj_url": {
+          "bilinmiyor": 80,
+          "celisir": 24,
+          "destekler": 13
+        },
+        "mesaj_sayfa": {
+          "bilinmiyor": 99,
+          "destekler": 15,
+          "celisir": 3
+        },
+        "url_sayfa": {
+          "celisir": 13,
+          "destekler": 23,
+          "bilinmiyor": 81
+        },
+        "niyet_veri": {
+          "bilinmiyor": 114,
+          "celisir": 2,
+          "destekler": 1
+        },
+        "yonlendirme": {
+          "destekler": 60,
+          "bilinmiyor": 55,
+          "celisir": 2
+        }
+      }
+    },
+    "esik_egrisi": [
+      {
+        "esik": 1,
+        "yanlis_alarm_orani": 0.222,
+        "kacan_oltalama_orani": 0.0,
+        "makro_f1": 0.875
+      },
+      {
+        "esik": 2,
+        "yanlis_alarm_orani": 0.043,
+        "kacan_oltalama_orani": 0.978,
+        "makro_f1": 0.373
+      },
+      {
+        "esik": 3,
+        "yanlis_alarm_orani": 0.009,
+        "kacan_oltalama_orani": 1.0,
+        "makro_f1": 0.358
+      },
+      {
+        "esik": 4,
+        "yanlis_alarm_orani": 0.0,
+        "kacan_oltalama_orani": 1.0,
+        "makro_f1": 0.36
+      },
+      {
+        "esik": 5,
+        "yanlis_alarm_orani": 0.0,
+        "kacan_oltalama_orani": 1.0,
+        "makro_f1": 0.36
+      }
+    ],
+    "ablation_makro_f1": {
+      "mesaj_url_cikarilinca": 0.923,
+      "mesaj_sayfa_cikarilinca": 0.875,
+      "url_sayfa_cikarilinca": 0.327,
+      "niyet_veri_cikarilinca": 0.841,
+      "yonlendirme_cikarilinca": 0.671
+    },
+    "yanlis_alarmlar": [
+      {
+        "id": "tr-m0001",
+        "mesaj_id": "M0127",
+        "host": "sbm.org.tr",
+        "gerekceler": [
+          "Sayfa e-Devlet Kapısı görünümünde ama sbm.org.tr e-Devlet Kapısı'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0002",
+        "mesaj_id": "M0128",
+        "host": "dijital.li",
+        "gerekceler": [
+          "Mesaj Turkcell adına konuşuyor; dijital.li, Turkcell'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0003",
+        "mesaj_id": "M0130",
+        "host": "dijital.li",
+        "gerekceler": [
+          "Mesaj Turkcell adına konuşuyor; dijital.li, Turkcell'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0005",
+        "mesaj_id": "M0133",
+        "host": "arabam.com",
+        "gerekceler": [
+          "Sayfa sahibinden.com görünümünde ama www.arabam.com sahibinden.com'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0006",
+        "mesaj_id": "M0135",
+        "host": "www.findeks.com",
+        "gerekceler": [
+          "Sayfa cvv istiyor ama mesajda ödeme, iade ya da ödül sözü yok; mesajın söylediği iş bu veriyi gerektirmiyor."
+        ]
+      },
+      {
+        "id": "tr-m0009",
+        "mesaj_id": "M0147",
+        "host": "arabam.com",
+        "gerekceler": [
+          "Sayfa sahibinden.com görünümünde ama www.arabam.com sahibinden.com'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0015",
+        "mesaj_id": "M0161",
+        "host": "gib.detaysoft.com",
+        "gerekceler": [
+          "Sayfa Gelir İdaresi Başkanlığı görünümünde ama gib.detaysoft.com Gelir İdaresi Başkanlığı'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0018",
+        "mesaj_id": "M0174",
+        "host": "app.hps.im",
+        "gerekceler": [
+          "Mesaj Hepsiburada adına konuşuyor; app.hps.im, Hepsiburada'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0020",
+        "mesaj_id": "M0183",
+        "host": "www.akyatirim.com.tr",
+        "gerekceler": [
+          "Sayfa Akbank görünümünde ama www.akyatirim.com.tr Akbank'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0025",
+        "mesaj_id": "M0209",
+        "host": "app.hps.im",
+        "gerekceler": [
+          "Mesaj Hepsiburada adına konuşuyor; app.hps.im, Hepsiburada'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0026",
+        "mesaj_id": "M0253",
+        "host": "www.akyatirim.com.tr",
+        "gerekceler": [
+          "Mesaj WhatsApp adına konuşuyor; www.akyatirim.com.tr, WhatsApp'nın marka tabanındaki resmî alanlarından biri değil.",
+          "Mesaj WhatsApp adına konuşuyor ama sayfa Akbank görünümünde.",
+          "Sayfa Akbank görünümünde ama www.akyatirim.com.tr Akbank'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0028",
+        "mesaj_id": "M0279",
+        "host": "app.hps.im",
+        "gerekceler": [
+          "Mesaj Hepsiburada adına konuşuyor; app.hps.im, Hepsiburada'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0029",
+        "mesaj_id": "M0283",
+        "host": "turkcell.li",
+        "gerekceler": [
+          "Mesaj Turkcell adına konuşuyor; alan adı Turkcell adını taklit ediyor ama Turkcell'nın resmî alanı değil."
+        ]
+      },
+      {
+        "id": "tr-m0033",
+        "mesaj_id": "M0293",
+        "host": "mylifebox.com",
+        "gerekceler": [
+          "Sayfa Turkcell görünümünde ama mylifebox.com Turkcell'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0034",
+        "mesaj_id": "M0302",
+        "host": "dijital.li",
+        "gerekceler": [
+          "Mesaj Turkcell adına konuşuyor; dijital.li, Turkcell'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0035",
+        "mesaj_id": "M0303",
+        "host": "yedas.com",
+        "gerekceler": [
+          "Sayfa Yeşilırmak Elektrik (Çalık Enerji) görünümünde ama yedas.com Yeşilırmak Elektrik (Çalık Enerji)'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0036",
+        "mesaj_id": "M0306",
+        "host": "yepas.com",
+        "gerekceler": [
+          "Mesaj Yeşilırmak Elektrik (Çalık Enerji) adına konuşuyor; alan adı Yeşilırmak Elektrik (Çalık Enerji) adını taklit ediyor ama Yeşilırmak Elektrik (Çalık Enerji)'nın resmî alanı değil.",
+          "Sayfa Yeşilırmak Elektrik (Çalık Enerji) görünümünde ama yepas.com Yeşilırmak Elektrik (Çalık Enerji)'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0042",
+        "mesaj_id": "M0333",
+        "host": "suratkargo.com.tr",
+        "gerekceler": [
+          "Mesaj Hepsiburada adına konuşuyor ama bağlantı suratkargo.com.tr başka bir kurumun (Sürat Kargo) resmî alanında.",
+          "Mesaj Hepsiburada adına konuşuyor ama sayfa Sürat Kargo görünümünde."
+        ]
+      },
+      {
+        "id": "tr-m0044",
+        "mesaj_id": "M0343",
+        "host": "igs.otoyolas.com.tr",
+        "gerekceler": [
+          "Sayfa HGS (Hızlı Geçiş Sistemi) görünümünde ama isletme.otoyolas.com.tr HGS (Hızlı Geçiş Sistemi)'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0045",
+        "mesaj_id": "M0344",
+        "host": "dijital.gib.gov.tr",
+        "gerekceler": [
+          "Mesaj UYAP (Adalet Bakanlığı) adına konuşuyor ama bağlantı dijital.gib.gov.tr başka bir kurumun (Gelir İdaresi Başkanlığı) resmî alanında.",
+          "Mesaj UYAP (Adalet Bakanlığı) adına konuşuyor ama sayfa Gelir İdaresi Başkanlığı görünümünde."
+        ]
+      },
+      {
+        "id": "tr-m0058",
+        "mesaj_id": "M0444",
+        "host": "turkcell.li",
+        "gerekceler": [
+          "Mesaj Turkcell adına konuşuyor; alan adı Turkcell adını taklit ediyor ama Turkcell'nın resmî alanı değil."
+        ]
+      },
+      {
+        "id": "tr-m0059",
+        "mesaj_id": "M0445",
+        "host": "yedas.com",
+        "gerekceler": [
+          "Sayfa Yeşilırmak Elektrik (Çalık Enerji) görünümünde ama yedas.com Yeşilırmak Elektrik (Çalık Enerji)'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0063",
+        "mesaj_id": "M0470",
+        "host": "igs.otoyolas.com.tr",
+        "gerekceler": [
+          "Sayfa HGS (Hızlı Geçiş Sistemi) görünümünde ama isletme.otoyolas.com.tr HGS (Hızlı Geçiş Sistemi)'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0064",
+        "mesaj_id": "M0483",
+        "host": "qnb.mn",
+        "gerekceler": [
+          "Mesaj QNB Türkiye adına konuşuyor; alan adı QNB Türkiye adını taklit ediyor ama QNB Türkiye'nın resmî alanı değil."
+        ]
+      },
+      {
+        "id": "tr-m0071",
+        "mesaj_id": "M0520",
+        "host": "dijital.li",
+        "gerekceler": [
+          "Mesaj Turkcell adına konuşuyor; dijital.li, Turkcell'nın marka tabanındaki resmî alanlarından biri değil."
+        ]
+      },
+      {
+        "id": "tr-m0073",
+        "mesaj_id": "M0530",
+        "host": "www.garantibbvayatirim.com.tr",
+        "gerekceler": [
+          "Sayfa Garanti BBVA görünümünde ama www.garantibbvayatirim.com.tr Garanti BBVA'nın marka tabanındaki resmî alanlarından biri değil.",
+          "Sayfa cvv istiyor ama mesajda ödeme, iade ya da ödül sözü yok; mesajın söylediği iş bu veriyi gerektirmiyor."
+        ]
+      }
+    ]
+  }
+}
