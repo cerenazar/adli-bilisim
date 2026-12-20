@@ -41,7 +41,8 @@ markalar:
     tema: hgs
     resmi_alan_adlari: [kgm.gov.tr]
     logolar: [76011ee3, 2f2e1483]
-    anahtar_sozcukler: [kgm, karayolları genel müdürlüğü]
+    # karar h (20.12.2026): "Karayolları geçiş (borcu)" kurumu adıyla anar -> güçlü; "karayolları" tek başına zayıf kalır
+    anahtar_sozcukler: [kgm, karayolları genel müdürlüğü, karayolları geçiş, karayollarından geçiş]
     zayif_sozcukler: [karayolları, otoyol]
 
   - id: sgk

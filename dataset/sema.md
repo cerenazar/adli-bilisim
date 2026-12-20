@@ -10,7 +10,9 @@ sayfa etiketleri `data/etiketler/`. Üçlüler her çalıştırmada girdilerden 
 |---|---|---|
 | **A** | Mesajdaki bağlantının alan adı SGB'de var ve sayfası canlıyken yakalandı. Sentetik mesajlar da A'dır: mesaj, yakalanan sayfanın gerçek adresi için yazıldı. | `mesaj` |
 | **B** | Mesajdaki alan adının urlscan.io arşivi var. Henüz uygulanmadı. | — |
+| **M** | Meşru üçlü (K5, taslak 20.12.2026): meşru mesaj + kendi bağlantısı + o alan adının **bugünkü ana sayfası** (`crawler/resmi_yakala.py`, aynı Tor/konteyner hattı). Bağlantının yolu maskeli olduğundan sayfa mesajın gösterdiği sayfa değildir. Ayrı dosyada: `data/dataset/mesru_ucluler.jsonl`. Sayfa yakalanamadıysa `page.is_live: false`. | `mesaj` |
 | **C** | Mesajda bağlantı yok, maskeli ya da yakalanmamış. Aynı markayı ve temayı taklit eden başka bir canlı sayfayla eşleştirildi. `url` sayfanın adresidir, mesajın değil. | `sayfa_kaydi` |
+| **C_tema** | (20.12.2026) Gerçek mesaj **marka iddia etmiyor** ama bağlantı içeriyor ve metinde tema kanıtı var ("teslimat bilgilerinizdeki hata… <URL>"). Aynı temadaki bir canlı sayfayla eşleştirildi. Marka mesajdan gelmediği için zayıf düzeydir: **ayrı dosyada** (`data/dataset/tema_ucluler.jsonl`, kimlik `tt-NNNN`), başarımı ayrı raporlanır, mesaj↔sayfa markası ilişkisi ölçülemez. | `sayfa_kaydi` |
 
 **C düzeyinin kuralı:**
 - Mesajın iddia ettiği marka ile sayfanın taklit ettiği marka aynı olmalı.
@@ -21,12 +23,20 @@ sayfa etiketleri `data/etiketler/`. Üçlüler her çalıştırmada girdilerden 
   iletişim kanalıdır ("WhatsApp'tan yazın").
 - Uygun birden çok sayfa varsa en çok veri isteyen seçilir; eşitlikte en eski yakalama. Böylece sonuç her seferinde
   aynıdır.
+- Tema kuralı "farklı" dediği hâlde mesaj tek tek okunup kabul edilenler `ELLE_TEMA_KABUL` listesinde, gerekçesiyle
+  (`c_eslesme.tema_uyumu: elle_kabul`, `elle_kabul_gerekcesi`). Hepsinde marka metinde açık, tema yalnızca IMC25'in
+  kaba `scam_type` alanından ya da tek sözcükten geliyor (M0009, M0039, M0074; M0071 iş ilanı olduğu için reddedildi).
+
+**C_tema düzeyinin kuralı:** mesaj gerçek, markasız, bağlantılı; tema metin sözlüğünden geliyor ve "diğer" değil.
+Seçilen marka: temanın kendi adını taşıyan marka (edevlet, hgs), yoksa o temada en çok canlı sayfası olan marka
+(kargo → PTT, banka → DenizBank, yatırım → Binance); markanın sayfası C'deki gibi seçilir. Metin modülünün
+bulamadığı gizli marka iddiaları `C_TEMA_HARIC` ile elle dışarıda bırakılır (M0580: "e -d. E. V. L. E. T").
 
 ## Alanlar
 
 ```yaml
 id: tr-0001
-match_level: A                 # A | B | C
+match_level: A                 # A | B | C | C_tema (ayrı dosya) | M (ayrı dosya)
 synthetic: false               # mesaj sentetik mi (URL ve sayfa her zaman gerçek)
 message:
   mesaj_id: M0001
@@ -67,8 +77,10 @@ analiz:                        # üç modülün ham çıktısının özeti (çel
   metin: {iddia_edilen_marka, tema, sinyaller, gizleme}
   url:   {alan_markasi, resmi_marka, teknikler, bulgular, puan}
   sayfa: {sayfa_markasi, bulgular, tema}
-c_eslesme:                     # yalnızca C düzeyinde
-  {kural, mesaj_temasi, mesaj_temasi_kaynagi, sayfa_temasi, tema_uyumu}
+c_eslesme:                     # yalnızca C ve C_tema düzeyinde
+  {kural, mesaj_temasi, mesaj_temasi_kaynagi, sayfa_temasi, tema_uyumu}   # C (kural: ayni_marka_ve_tema)
+  # tema_uyumu elle_kabul ise + elle_kabul_gerekcesi
+  {kural: ayni_tema_markasiz, mesaj_temasi, mesaj_temasi_kaynagi, sayfa_temasi, secilen_marka, secim_kurali}  # C_tema
 labels:
   is_phishing: true
   is_phishing_kaynagi: sgb_listesi

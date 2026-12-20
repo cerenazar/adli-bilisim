@@ -1,3 +1,4 @@
+import json
 import re
 
 import pytest
@@ -206,3 +207,17 @@ def test_birlestir_kimlik_bosluk_birakir_ve_yeniden_aktarimi_tanir(tmp_path):
     assert eklendi and k["mesaj_id"] == "M0004"
     with pytest.raises(ValueError):
         me.birlestir("M0001", ["M0001"], yol)
+
+
+def test_onerileri_yenile_yalnizca_oneriyi_gunceller(tmp_path):
+    yol = tmp_path / "m.jsonl"
+    k = {"mesaj_id": "M0001", **me.kayit_olustur("Adınıza ait ödenmemiş Karayolları geçiş borcu var <URL>", "forum")}
+    k["oneri"]["iddia_edilen_marka"] = None  # eski marka tabanıyla hesaplanmış gibi
+    k["sinif"] = "oltalama"
+    yol.write_text(json.dumps(k, ensure_ascii=False) + "\n", encoding="utf-8")
+    degisen = me.onerileri_yenile(yol)
+    assert [d[0] for d in degisen] == ["M0001"]
+    yeni = me.kayitlari_oku(yol)[0]
+    assert yeni["oneri"]["iddia_edilen_marka"] == "kgm"
+    assert {a: v for a, v in yeni.items() if a != "oneri"} == {a: v for a, v in k.items() if a != "oneri"}
+    assert me.onerileri_yenile(yol) == []  # ikinci çalıştırma değiştirmez

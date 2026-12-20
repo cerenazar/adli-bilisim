@@ -291,7 +291,32 @@ def birlestir(kalan: str, silinecekler: list[str], yol: Path = MESAJLAR) -> dict
     return hedef
 
 
+def onerileri_yenile(yol: Path = MESAJLAR) -> list[tuple[str, dict, dict]]:
+    """`oneri` (otomatik marka/tema önerisi) eklendiği andaki metin modülüyle hesaplanmıştı; marka tabanı
+    değiştikten sonra güncel modülle yeniden hesaplar. Metne, maskelere, sınıfa ve insan etiketine dokunmaz.
+    Döner: [(mesaj_id, eski, yeni)] yalnızca değişenler."""
+    kayitlar = kayitlari_oku(yol)
+    degisen = []
+    for k in kayitlar:
+        a = analiz_et(k["metin"])
+        yeni = {**k["oneri"], "iddia_edilen_marka": a.iddia_edilen_marka, "tema": a.tema, "gizleme": a.gizleme}
+        if yeni != k["oneri"]:
+            degisen.append((k["mesaj_id"], k["oneri"], yeni))
+            k["oneri"] = yeni
+    if degisen:
+        gecici = yol.with_suffix(".tmp")
+        gecici.write_text("".join(json.dumps(k, ensure_ascii=False) + "\n" for k in kayitlar), encoding="utf-8")
+        gecici.replace(yol)
+    return degisen
+
+
 def main() -> None:
+    import sys
+    if sys.argv[1:] == ["--onerileri-yenile"]:  # marka tabanı değişince: uv run python -m messages.ekle --onerileri-yenile
+        for no, eski, yeni in onerileri_yenile():
+            print(no, eski.get("iddia_edilen_marka"), "->", yeni["iddia_edilen_marka"], "|",
+                  eski.get("tema"), "->", yeni["tema"])
+        return
     p = argparse.ArgumentParser(description="Oltalama mesajını maskeleyip kaydet")
     p.add_argument("--metin", required=True)
     p.add_argument("--kaynak", required=True, choices=KAYNAK_TURLERI)

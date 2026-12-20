@@ -91,3 +91,63 @@ def test_tema_uyumu():
     assert o.tema_uyumu("kargo", "eticaret") == "ayni"
     assert o.tema_uyumu(None, "banka") == "bilinmiyor"
     assert o.tema_uyumu("diger_dolandiricilik", "eticaret") == "farkli"
+    assert o.tema_uyumu("banka", "yatirim") == "ayni"  # karar f
+    assert o.tema_uyumu("edevlet", "hgs", {"edevlet": 2, "hgs": 1}) == "kanitta_var"  # karar g
+    assert o.tema_uyumu("edevlet", "hgs", {"edevlet": 2}) == "farkli"
+
+
+def test_mesru_ucluler_resmi_sayfa_ve_sayfasiz(ortam, tmp_path):
+    from crawler.resmi_yakala import SEMA
+    ortam.executescript(SEMA)
+    klasor = tmp_path / "data" / "pages_resmi" / "R" / "RS-R-001"
+    klasor.mkdir(parents=True)
+    (klasor / "info.json").write_text(json.dumps({"hedef_url": "https://www.ptt.gov.tr/"}))
+    (klasor / "html.txt").write_text("<html><head><title>PTT</title></head><body>" + "<p>PTT</p>" * 30
+                                     + "</body></html>", encoding="utf-8")
+    ortam.execute("INSERT INTO resmi_yakalama (yakalama_id, host, hedef_url, mesaj_idleri, canli_mi, klasor, "
+                  "butunluk_ok) VALUES ('RS-R-001', 'www.ptt.gov.tr', 'https://www.ptt.gov.tr/', '[]', 1, "
+                  "'data/pages_resmi/R/RS-R-001', 1)")
+    m1 = {"mesaj_id": "M0001", **kayit_olustur("PTT: Gonderiniz yola cikti https://www.ptt.gov.tr/takip",
+                                               "bulwark", "sms", sinif="mesru")}
+    m2 = {"mesaj_id": "M0002", **kayit_olustur("Kampanya detaylari https://bit.ly/abc", "bulwark", "sms",
+                                               sinif="mesru")}
+    m3 = {"mesaj_id": "M0003", **kayit_olustur("Toplantı yarın 10'da", "bulwark", "sms", sinif="mesru")}
+    ucluler, sayac = o.mesru_ucluler([m1, m2, m3], ortam)
+    assert [u["match_level"] for u in ucluler] == ["M", "M"]
+    assert ucluler[0]["page"]["is_live"] and ucluler[0]["page"]["kapsam"] == "alan_adinin_ana_sayfasi"
+    assert ucluler[0]["labels"]["is_phishing"] is False
+    assert ucluler[1]["page"]["is_live"] is False
+    assert sayac == {"sayfali": 1, "sayfasiz": 1, "baglantisiz": 1}
+
+
+def test_c_tema_markasiz_bagli_mesaj_ayri_listeye(ortam):
+    # Markasız ama kargo temalı, bağlantılı gerçek mesaj: C düzeyi olmaz, ayrı "C_tema" listesine girer.
+    m = {"mesaj_id": "M0005", **kayit_olustur("Gonderiniz adres eksikligi nedeniyle teslim edilemedi, "
+                                              "adresinizi guncelleyin <URL>", "sikayetvar", "sms")}
+    tema: list = []
+    ucluler, sayac = o.olustur([m], ortam, {}, tema_cikti=tema)
+    assert ucluler == [] and sayac["C_tema_gercek"] == 1 and len(tema) == 1
+    u = tema[0]
+    assert u["match_level"] == "C_tema" and u["id"].startswith("tt-")
+    assert u["c_eslesme"]["kural"] == "ayni_tema_markasiz" and u["c_eslesme"]["mesaj_temasi"] == "kargo"
+    assert u["message"]["claimed_brand"] is None and u["page"]["page_brand"] == "ptt"
+    # tema_cikti verilmezse eski davranış: eşleşmeyen sayılır
+    assert o.olustur([m], ortam, {})[1]["eslesmeyen_gercek"] == 1
+
+
+def test_c_tema_baglantisiz_ya_da_sentetik_mesaj_girmez(ortam):
+    linksiz = {"mesaj_id": "M0006", **kayit_olustur("Gonderiniz adres eksikligi nedeniyle teslim edilemedi",
+                                                    "sikayetvar", "sms")}
+    tema: list = []
+    _, sayac = o.olustur([linksiz], ortam, {}, tema_cikti=tema)
+    assert tema == [] and sayac["eslesmeyen_gercek"] == 1
+
+
+def test_elle_tema_kabulu(ortam, monkeypatch):
+    monkeypatch.setitem(o.ELLE_TEMA_KABUL, "M0003", "deneme gerekçesi")
+    m = {"mesaj_id": "M0003", **kayit_olustur("PTT: Bitcoin yatirimi ile gunluk 5000 TL kazanc, hemen katil",
+                                              "forum", "sms")}
+    ucluler, _ = o.olustur([m], ortam, {})
+    assert ucluler[0]["match_level"] == "C"
+    assert ucluler[0]["c_eslesme"]["tema_uyumu"] == "elle_kabul"
+    assert ucluler[0]["c_eslesme"]["elle_kabul_gerekcesi"] == "deneme gerekçesi"

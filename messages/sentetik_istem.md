@@ -30,3 +30,16 @@ modülün sözlüğüne göre "kolay" yazılmış olabilir. Bu yüzden:
 **Kapsam dışı bırakılan sayfalar:** sayfa modülünün markasını yanlış bulduğu `nixihe.shorts.gy` (URL kısaltıcı
 sitesi, entegrasyon logoları yüzünden "Amazon"). Aynı mobilya mağazası sayfasını gösteren `ptt-urunler-*.sbs`
 alanlarından yalnızca ikisi alındı.
+
+## sentetik-v2 (20.12.2026)
+
+Aynı kurallar, aynı üretici. Amaç: ana üçlü sayısını 150'ye tamamlamak (75 gerçek C + 16 C_tema + 59 sentetik;
+sentetik payı %39). Henüz sentetik mesaj yazılmamış canlı sayfalardan, markası sayfa başlığında açık olan 25 sayfa
+seçildi, 19 markaya yayıldı (FİLE, TÜVTÜRK ×2, A101, DenizBank, Hazine ve Maliye/e-Devlet, MHRS ×2, TEB,
+Garanti BBVA, İş Bankası ×2, sahibinden, Koop Market, Akbank ×2, Ziraat, KGM, HGS, TKGM, BİM, Yapı Kredi,
+Halkbank, Instagram, TOKİ). Mesaj, sayfanın başlığı ve istediği verilerle tutarlı yazıldı.
+
+**Seçim dışı:** sayfa başlığı markayla uyuşmayanlar (Sobamaks → "yurtici", Limitsiz AVM → "sgk", kariyer sayfası
+→ "turkcell", HepsiKredi → "qnb"), başlığı boş ya da genel olanlar ("Home", araskargos.com), eğitim demosu
+olduğunu söyleyen sayfa (ziraatbankcomtr.tuttd.com), Rusça A101 sayfası, APK indirme sayfası (Aptoide), haber
+sitesi görünümlü sayfa. Aynı kitin kopyalarından (FİLE 41, TÜVTÜRK 20) en çok 2 sayfa alındı.

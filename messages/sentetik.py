@@ -6,7 +6,7 @@ Kullanım: uv run python -m messages.sentetik
 
 from __future__ import annotations
 
-from messages.ekle import ekle, kayit_olustur
+from messages.ekle import ekle, kayit_olustur, kayitlari_oku
 
 URETICI = "claude-opus-5-5"
 ISTEM_SURUMU = "sentetik-v1"
@@ -75,15 +75,75 @@ MESAJLAR = [
     (1202266, "WhatsApp: Hesabınız başka bir cihazda açıldı. Güvenlik doğrulaması için: https://ws-help.help"),
 ]
 
+# sentetik-v2 (20.12.2026): aynı kurallar (sentetik_istem.md). Ana üçlü sayısını 150'ye tamamlamak için, henüz
+# kullanılmamış ve markası açık canlı sayfalardan 19 markaya yayılmış 25 sayfa. Seçim dışı bırakılanlar istem
+# belgesinde.
+MESAJLAR_V2 = [
+    (1200712, "FILE Market: Yilbasi alisverisinizde kapida odeme yok, kartla odemede ek %20 indirim! "
+              "Siparis: https://xn--marketspar-3ubda75d.site"),
+    (1203666, "TÜVTÜRK: Aracınızın muayene süresi doluyor. Gecikme cezası uygulanmadan randevunuzu oluşturun: "
+              "https://aracmuayenen.space"),
+    (1204212, "Arac muayene randevunuz onaylanmadi. Online on basvuru ucretini odeyerek yerinizi ayirtin. "
+              "TUVTURK https://aracmuayenenburada.sbs"),
+    (1203038, "A101 Haftanin Yildizlari: Secili urunlerde stoklarla sinirli %50 indirim, sadece online! "
+              "https://11111000000111111.gotdns.ch"),
+    (1203260, "MobilDeniz: Hesabiniza yeni yil kampanyasi kapsaminda 2.500 TL bonus tanimlanmistir. Aktif etmek "
+              "icin giris yapin: https://yeniiyilkmnpyabasvr1245.online"),
+    (1203880, "Hazine ve Maliye Bakanlığı: Adınıza iade edilecek vergi tutarı tespit edilmiştir. Başvuru son günü "
+              "yarın: https://trmahkemeadliye.org"),
+    (1204196, "MHRS: Muayene randevunuzun kesinlesmesi icin hizmet bedelinin odenmesi gerekmektedir, aksi halde "
+              "randevu iptal edilir. https://bnbtrdnyabrdaym.online"),
+    (1213950, "Hastane randevunuz sistem hatası nedeniyle askıya alındı. e-Devlet bilgilerinizle MHRS'ye giriş "
+              "yaparak onaylayın: https://hadibirazzsngrlmnnrr.rest"),
+    (1203754, "CEPTETEB: Aralik ayina ozel kampanyaya katilim hakkiniz dolmak uzere. Hemen giris yapin: "
+              "https://aralkayiikmpnyabsvr1245.online"),
+    (1203536, "Garanti BBVA Mobil: Uygulamaniz guncel degil, hesabiniz gecici olarak kisitlandi. Guncelleme: "
+              "https://melvani.sbs"),
+    (1203578, "Kimlik numaranıza 75.000 TL anında kredi onayı çıktı! Başvurunuzu bugün tamamlayın. İş Bankası "
+              "https://tradnloan.top"),
+    (1210380, "IS BANKASI: Internet subenize farkli bir cihazdan giris denemesi yapildi. Siz degilseniz "
+              "dogrulayin: https://msaksapakmsla-samksaapsas.sbs"),
+    (1202962, "sahibinden.com: Aracınız için alıcı ödemeyi Güvenli Ödeme hesabına yatırdı. Tutarı almak için "
+              "bilgilerinizi onaylayın: https://s-guvenlikaskosigortaodemenoktalarin.duckdns.org"),
+    (1210218, "Koop Market eylul kampanyasi: Un, seker, yag paketi 199 TL! Sinirli stok: https://eylul-burada.com.tr"),
+    (1210678, "Akbank: Kredi kartı limitiniz 40.000 TL artırılmak üzere onaylandı. Onaylamak için: "
+              "https://dataroid.auth-service.info"),
+    (1212862, "AKBANK: 0 faizli ihtiyac kredisi basvurunuz on onay aldi, son adim icin tiklayin "
+              "https://firsatsa0sahdhahsda.click"),
+    (1204782, "Ziraat Bankası: Hesabınızda şüpheli işlem tespit edildi, güvenliğiniz için internet şubenize giriş "
+              "yapıp doğrulayın: https://ziraatbank.netlify.app"),
+    (1203664, "KGM: Odenmemis kopru ve otoyol gecis ucretiniz bulunmaktadir. Cezali duruma dusmemek icin: "
+              "https://gecssetketyukbayniz.web.app"),
+    (1146188, "HGS bakiyeniz yetersiz, son geçişiniz ihlalli sayıldı. Bakiye yükleyerek cezadan kurtulun: "
+              "https://ptthizligecisbakiyenileme.web.app"),
+    (1210876, "Tapu ve Kadastro: Tapu randevunuz oluşturuldu, harç ödemesi yapılmazsa iptal edilecektir. "
+              "https://taputoplama.duckdns.org"),
+    (1214138, "BIM Aktuel: Bu cuma gelecek urunler online'da simdiden satista! https://bimaktuel.cfd"),
+    (1205204, "Yapi Kredi: Hesap guvenliginiz icin sifrenizi 24 saat icinde yenilemeniz gerekmektedir. "
+              "https://61726172615.servebeer.com"),
+    (1205980, "Halkbank: Esnaf destek kredisi başvurunuz ön değerlendirmeden geçti. Formu doldurarak "
+              "tamamlayın: https://onaylarbasvurular.xyz"),
+    (1211318, "Instagram: Hesabiniz mavi tik icin uygun bulundu. Basvuruyu tamamlamak icin giris yapin: "
+              "https://1nstagram.vercel.app"),
+    (1205120, "TOKİ sosyal konut kurası için ön başvurular başladı. Şartları ve başvuru formu: "
+              "https://toplukonuttbilgial.site"),
+]
+
 
 def main() -> None:
     yeni = 0
-    for sgb_id, metin in MESAJLAR:
-        ek = {"sentetik_icin": {"sgb_id": sgb_id}, "uretici": URETICI, "istem_surumu": ISTEM_SURUMU,
+    toplam = [(s, m, ISTEM_SURUMU) for s, m in MESAJLAR] + [(s, m, "sentetik-v2") for s, m in MESAJLAR_V2]
+    # Aynı sayfa için sentetik kayıt zaten varsa atla: maskeleme kuralı değiştiğinde (ör. 5555553535.sbs alan adı
+    # telefon sanılıp maskelendi) yeniden çalıştırma aynı mesajı yeni metin özetiyle ikinci kez eklemesin.
+    var = {k["sentetik_icin"]["sgb_id"] for k in kayitlari_oku() if k.get("sentetik_icin")}
+    for sgb_id, metin, surum in toplam:
+        if sgb_id in var:
+            continue
+        ek = {"sentetik_icin": {"sgb_id": sgb_id}, "uretici": URETICI, "istem_surumu": surum,
               "alinti": "yok"}
         _, y = ekle(kayit_olustur(metin, "sentetik", "sms", sentetik=True, ek=ek))
         yeni += y
-    print(f"Sentetik: {len(MESAJLAR)} mesaj, {yeni} yeni kayıt")
+    print(f"Sentetik: {len(toplam)} mesaj, {yeni} yeni kayıt")
 
 
 if __name__ == "__main__":

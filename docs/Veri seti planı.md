@@ -27,7 +27,7 @@ Her satır ölçülebilir. Teslimde bu tablo doldurulup raporlanacak.
 | # | Ölçüt | Zenodo | Bizim hedef | Şu an (14.12) |
 |---|---|---|---|---|
 | K1 | Gerçek oltalama mesajı (sentetik hariç) | 142 | **≥ 150** | 126 (15.12: 77 IMC25 maskeli, 34 Şikayetvar, 7 forum, 5 haber, 3 Bulwark); gerçek alan adı yalnızca 12 tanesinde |
-| K2 | Oltalama üçlüsü (mesaj + bağlantı + sayfa, SHA-256) | 0 | **≥ 150** | 74 (15.12: 34 A sentetik, 40 C gerçek) |
+| K2 | Oltalama üçlüsü (mesaj + bağlantı + sayfa, SHA-256) | 0 | **≥ 150** | 100 (20.12: 34 A sentetik, 66 C gerçek) + 83 meşru M üçlüsü = 183 |
 | K3 | Gerçek mesajın kendi bağlantısının canlı sayfası (A düzeyi gerçek) | 0 | **≥ 20** | 0 |
 | K4 | Bağlantılı meşru mesaj, 2024–2026 | bilinmiyor | **≥ 100** | 85 (Bulwark) |
 | K5 | Meşru üçlü (meşru mesaj + alan adı + resmî sayfa) | 0 | **≥ 80** | 0 |
@@ -38,6 +38,11 @@ Her satır ölçülebilir. Teslimde bu tablo doldurulup raporlanacak.
 | K10 | İkinci etiketleyici, Cohen's kappa | 0,913 (500 mesaj) | örneklerin ≥ %20'si, kappa raporlanır | yok |
 | K11 | Etiket kaynağı her kayıtta (insan / otomatik öneri / dış set) | — | %100 | var |
 | K12 | Maskeleme + delil bütünlüğü (SHA-256, UTC) | adlar maskeli | var, takma adlı telefon | var |
+
+**20.12.2026 durumu:** K1 158 (IMC25 77, Şikayetvar 68, forum 5, haber 5, Bulwark 3; gerçek alan adı yalnızca
+18'inde) ✓ · K2 100 (34 A sentetik, 66 C gerçek; f ve g kurallarıyla) · K3 0 · K4 83 bağlantılı meşru · K5 83 meşru üçlü (61'i sayfalı)
+✓ · K6 138 ✓ · K8 meşru hâlâ %80 Bulwark · K9 0,892 · K10 örneklem hazır (131 mesaj,
+`eval/ikinci_etiketleyici.py`, kılavuz `docs/Etiketleme kılavuzu.md`), etiketleyici bekleniyor.
 
 K1, K3 ve K9 bizi Zenodo'dan ayıran asıl üç sayı. K9, İngilizce deneyin bize öğrettiği şeyi kendi setimize
 uygulamak demek: setimizin aynı tuzağa düşmediğini sayıyla gösteririz.

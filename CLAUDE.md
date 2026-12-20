@@ -1,3 +1,9 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+**Yeni oturumda önce `agent.md`'yi oku:** güncel durum, sıradaki işler ve Ceren'in kararını bekleyenler orada.
+
 # Türkçe Oltalama Kısa Mesajlarında Metin–Bağlantı–Sayfa Çelişki Tespiti
 
 YZM365 Adli Bilişim dersi yıl sonu projesi · Samsun Üniversitesi · Ceren Azar (231118026)
@@ -188,19 +194,52 @@ KVKK veri toplamayı ve hazır veri setlerini kullanmayı **engellemez**. Uygula
 - Eşik analizi: çelişki skoru eşiği değiştikçe yanlış pozitif / yanlış negatif oranları.
 - Ek deneyler (zaman kalırsa): IDN/punycode benzer alan adları (ı, ş, ğ, Kiril harfleri), LLM ile yazılmış mesajlar.
 
-## Önerilen klasör yapısı
+## Komutlar
+```bash
+uv sync                                            # bağımlılıklar (Python 3.13, uv; paket değil, modüller -m ile)
+uv run pytest -q                                   # tüm testler
+uv run pytest tests/test_metin_aktar.py::test_geri_arama_kaydi_ve_aramada_verilen_alan_adi -q   # tek test
+uv run python -m collector.sgb                     # SGB'den yeni kayıtlar (artımlı)
+uv run python -m collector.sgb_ara <terim>         # SGB'de alan adı arama (istekler arası ~3 sn)
+uv run python -m crawler.run --limit 5             # sayfa yakalama (Docker gerekir; imajlar README'de)
+uv run python -m messages.metin_aktar              # açık kaynak SMS alıntılarını aktar
+uv run python -m messages.ekle --onerileri-yenile   # marka tabanı değişince mesajların otomatik marka/tema önerisini yenile
+uv run python -m messages.sentetik                 # sentetik mesajlar (v1+v2; aynı sayfa için olanı atlar)
+uv run python -m dataset.olustur                   # üçlüleri üret
+uv run python -m eval.kaynak_kestirmesi            # K9: sınıf, kaynaktan/biçimden kestirilebiliyor mu
+uv run python -m eval.kampanya_gruplari            # yakın kopya kampanya grupları, sınıf karışması
+uv run python -m eval.altyapi_ozeti                # günlük toplama kanıtı (H1)
 ```
-collector/     # API'den alan adı çekme, tekilleştirme (SQLite)
-crawler/       # izole ortamda sayfa yakalama (Playwright), SHA-256
-brands/        # Türk marka bilgi tabanı (alan adları, logolar, anahtar sözcükler)
-messages/      # anonimleştirilmiş mesaj kayıtları
-dataset/       # üçlü kayıtlar (YAML/JSONL)
-analyzers/     # metin, url, sayfa modülleri
-scoring/       # çelişki skoru
-report/        # PDF adli rapor üretimi
-eval/          # metrikler, eşik analizi, referans modeller
-docs/          # araştırma raporları, öneri formu
-```
+Toplama hattı `scripts/periyodik.sh` ile launchd üzerinden 2 saatte bir çalışır (SGB → RDAP → Docker'da
+yakalama); günlük `data/logs/<gün>.log`. Lint/biçimlendirici tanımlı değil.
+
+## Kod mimarisi (birden çok dosyaya yayılan kısım)
+- **Toplama → delil:** `collector/sgb.py` ham API yanıtlarını dosyaya yazar, SHA-256 ve UTC zamanını
+  `data/sgb.sqlite`'a (`sgb_kayit`, `calisma`) kaydeder; kayıtlar `id` ile tekilleşir. `analyzers/alan_yasi.py`
+  RDAP yanıtlarını aynı veritabanına (`alan_kayit`) yazar.
+- **Sayfa yakalama iki katmanlı:** `crawler/run.py` ana makinede çalışır ve sayfa AÇMAZ; `crawler/capture.py`'yi
+  iki konteynerde başlatır: `tr_erisim` (internete açık ağ, tarayıcısız HEAD) ve `yakala` (internete çıkışı
+  olmayan iç ağ, tek çıkış Tor konteyneri). Çıktı `data/pages/<…>/` (`shot.png`, `html.txt`, `info.json`);
+  ana makine her dosyanın SHA-256'sını yeniden hesaplayıp konteynerin bildirdiğiyle karşılaştırır
+  (`sayfa_yakalama` tablosu).
+- **Marka tabanı ortak:** `brands/markalar.yaml` (resmî alan adları, anahtar sözcükler) üç analiz modülünün de
+  girdisi. Modüller kural tabanlıdır ve her karar, metindeki/adresteki/sayfadaki kanıtı söyleyen bir cümleyle
+  döner; adli rapor cümleleri bunlardan kurulacak.
+  `analyzers/metin.py` (iddia edilen marka, tema, gizleme) · `url.py` (alan adında marka, IDN, PSL) ·
+  `sayfa.py` (sayfanın taklit ettiği marka, form alanları; HTML yalnızca ayrıştırılır).
+- **Mesajlar tek kapıdan girer:** her aktarıcı (`alintilar`, `imc25_aktar`, `bulwark_aktar`, `metin_aktar`,
+  `sentetik`) `messages/ekle.py`'deki `kayit_olustur` + `ekle`'yi kullanır: maskeleme (KVKK), `metin_ozeti` ile
+  tekillik, kaynağa bağlı gevşek tekillik, `birlestirilen` mükerrerler, kimlik = birleştirilenler dahil en büyük
+  numara + 1 (silinen kimlik yeniden verilmez). Kayıtlar `data/messages/mesajlar.jsonl`; sınıflar
+  oltalama/mesru/bahis/reklam (eski kayıtlarda boş = oltalama). `metin_aktar` girdisi
+  `messages/raw/aday_metinler.jsonl` (gitignore); yeniden çalıştırmak güvenli, var olan kaydı yerinde günceller.
+- **Üçlüler:** `dataset/olustur.py` mesajları sayfa yakalamalarıyla A/C düzeyinde eşler, üç modülü çalıştırır,
+  çelişki etiketlerini `etiketleyen: otomatik_oneri` olarak önerir → `data/dataset/ucluler.jsonl`
+  (şema `dataset/sema.md`). Markasız ama bağlantılı ve temalı gerçek mesajlar aynı temadaki sayfayla `C_tema`
+  düzeyinde ayrı dosyaya (`tema_ucluler.jsonl`) yazılır; başarımı ayrı raporlanır. Mesajın `oneri` alanı eklendiği
+  andaki metin modülüyle hesaplanır: `brands/markalar.yaml` değişince `--onerileri-yenile` çalıştırılmalı.
+- **Henüz yok:** `scoring/` (çelişki skoru, H3) ve `report/` (PDF rapor, H4).
+- Ölçüm sonuçları `eval/sonuclar/` altında ve git'e girer; ham veri (`data/`, `messages/raw/`) girmez.
 
 ## Bekleyen işler / açık sorular
 - (Yalnızca gönüllüden mesaj toplanırsa) Hocaya etik kurul onayı gerekip gerekmediğini sor.

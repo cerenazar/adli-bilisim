@@ -145,12 +145,32 @@ def test_tema_ve_sinyal_sozlugu_yanlis_alarmlari():
 
 
 def test_url_kalibi_dogrusal_surede():
-    bas = time.perf_counter()
-    metin.analiz_et("a." * 20000)
-    metin.analiz_et("a-" * 20000)
-    assert time.perf_counter() - bas < 2
+    # Mutlak süre makinenin yüküne bağlı (toplama hattı arka planda çalışıyor); geri izleme patlaması olsaydı
+    # girdi iki katına çıkınca süre katlanarak artardı. Doğrusal büyümeyi ve gevşek bir üst sınırı denetle.
+    def sure(n):
+        bas = time.perf_counter()
+        metin.analiz_et("a." * n)
+        metin.analiz_et("a-" * n)
+        return time.perf_counter() - bas
+    kisa, uzun = sure(10000), sure(20000)
+    assert uzun < 3 * kisa + 0.3 and uzun < 6
 
 
 def test_kisa_marka_siradan_sozcugun_parcasi_olmaz():
     for mesaj in ("Ayy hadi istediginiz gibi sonuclansin", "Bence dahada artti gibi", "Tebe gel"):
         assert metin.analiz_et(mesaj).iddia_edilen_marka is None
+
+
+def test_karayollari_gecis_borcu_kgm_iddiasidir():
+    # Karar h (20.12.2026): "Karayolları" tek başına zayıf, "Karayolları geçiş" kurumu adıyla anan bir iddia.
+    for m in ("Adınıza ait ödenmemiş Karayolları geçiş borcu bulunmaktadır. <URL>",
+              "adınıza ait ihlal karayolları geçiş bulunmaktadır. Yasal işlem başlatılacaktır. <URL> b277",
+              "Karayollarından geçiş borcunuz var"):
+        assert metin.analiz_et(m).iddia_edilen_marka == "kgm", m
+    assert metin.analiz_et("Karayollarında bakım çalışması nedeniyle yol kapalıdır").iddia_edilen_marka is None
+
+
+def test_gecis_borcu_hgs_tema_kanitidir():
+    for m in ("Adınıza ait ödenmemiş Karayolları geçiş borcu bulunmaktadır. İcra takibi başlatılmaması için <URL>",
+              "adınıza ait ihlal karayolları geçiş bulunmaktadır. <URL>", "Karayollarından geçiş borcunuz var"):
+        assert "hgs" in metin.analiz_et(m).tema_kanitlari, m
