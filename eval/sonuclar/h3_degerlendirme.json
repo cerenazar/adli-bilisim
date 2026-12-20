@@ -2,19 +2,19 @@
   "aciklama": "Taslak. Oltalama ve meşru üçlüler farklı kaynaklardan (IMC25/Şikayetvar/sentetik ve Bulwark); 'kaynak' satırı bu sızıntının boyutunu gösterir. Meşru sayfalar alan adının ana sayfasıdır.",
   "gercek": {
     "n": {
-      "oltalama": 75,
+      "oltalama": 72,
       "mesru": 117,
-      "kampanya_grubu": 157
+      "kampanya_grubu": 154
     },
     "modeller": {
       "celiski": {
-        "makro_f1": 0.864,
+        "makro_f1": 0.861,
         "makro_f1_%95": [
-          0.817,
-          0.911
+          0.807,
+          0.907
         ],
         "oltalama": {
-          "kesinlik": 0.743,
+          "kesinlik": 0.735,
           "duyarlilik": 1.0
         },
         "mesru": {
@@ -22,7 +22,7 @@
           "duyarlilik": 0.778
         },
         "karisiklik": {
-          "dogru_oltalama": 75,
+          "dogru_oltalama": 72,
           "kacan_oltalama": 0,
           "yanlis_alarm": 26,
           "dogru_mesru": 91
@@ -31,62 +31,62 @@
       "metin": {
         "makro_f1": 0.972,
         "makro_f1_%95": [
-          0.947,
+          0.945,
           0.994
         ],
         "oltalama": {
           "kesinlik": 0.986,
-          "duyarlilik": 0.947
+          "duyarlilik": 0.944
         },
         "mesru": {
           "kesinlik": 0.967,
           "duyarlilik": 0.991
         },
         "karisiklik": {
-          "dogru_oltalama": 71,
+          "dogru_oltalama": 68,
           "kacan_oltalama": 4,
           "yanlis_alarm": 1,
           "dogru_mesru": 116
         }
       },
       "url_kural": {
-        "makro_f1": 0.499,
+        "makro_f1": 0.517,
         "makro_f1_%95": [
-          0.429,
-          0.566
+          0.438,
+          0.594
         ],
         "oltalama": {
-          "kesinlik": 0.483,
-          "duyarlilik": 0.187
+          "kesinlik": 0.5,
+          "duyarlilik": 0.208
         },
         "mesru": {
-          "kesinlik": 0.626,
+          "kesinlik": 0.642,
           "duyarlilik": 0.872
         },
         "karisiklik": {
-          "dogru_oltalama": 14,
-          "kacan_oltalama": 61,
+          "dogru_oltalama": 15,
+          "kacan_oltalama": 57,
           "yanlis_alarm": 15,
           "dogru_mesru": 102
         }
       },
       "url_lr": {
-        "makro_f1": 0.983,
+        "makro_f1": 0.989,
         "makro_f1_%95": [
-          0.962,
+          0.97,
           1.0
         ],
         "oltalama": {
           "kesinlik": 1.0,
-          "duyarlilik": 0.96
+          "duyarlilik": 0.972
         },
         "mesru": {
-          "kesinlik": 0.975,
+          "kesinlik": 0.983,
           "duyarlilik": 1.0
         },
         "karisiklik": {
-          "dogru_oltalama": 72,
-          "kacan_oltalama": 3,
+          "dogru_oltalama": 70,
+          "kacan_oltalama": 2,
           "yanlis_alarm": 0,
           "dogru_mesru": 117
         }
@@ -94,32 +94,32 @@
       "kaynak": {
         "makro_f1": 0.967,
         "makro_f1_%95": [
-          0.939,
+          0.937,
           0.989
         ],
         "oltalama": {
-          "kesinlik": 0.937,
-          "duyarlilik": 0.987
+          "kesinlik": 0.934,
+          "duyarlilik": 0.986
         },
         "mesru": {
           "kesinlik": 0.991,
           "duyarlilik": 0.957
         },
         "karisiklik": {
-          "dogru_oltalama": 74,
+          "dogru_oltalama": 71,
           "kacan_oltalama": 1,
           "yanlis_alarm": 5,
           "dogru_mesru": 112
         }
       },
       "kapsam": {
-        "makro_f1": 0.879,
+        "makro_f1": 0.877,
         "makro_f1_%95": [
-          0.832,
-          0.924
+          0.824,
+          0.921
         ],
         "oltalama": {
-          "kesinlik": 0.765,
+          "kesinlik": 0.758,
           "duyarlilik": 1.0
         },
         "mesru": {
@@ -127,20 +127,20 @@
           "duyarlilik": 0.803
         },
         "karisiklik": {
-          "dogru_oltalama": 75,
+          "dogru_oltalama": 72,
           "kacan_oltalama": 0,
           "yanlis_alarm": 23,
           "dogru_mesru": 94
         }
       },
       "iliski_lr": {
-        "makro_f1": 0.941,
+        "makro_f1": 0.94,
         "makro_f1_%95": [
-          0.904,
+          0.903,
           0.972
         ],
         "oltalama": {
-          "kesinlik": 0.872,
+          "kesinlik": 0.867,
           "duyarlilik": 1.0
         },
         "mesru": {
@@ -148,20 +148,20 @@
           "duyarlilik": 0.906
         },
         "karisiklik": {
-          "dogru_oltalama": 75,
+          "dogru_oltalama": 72,
           "kacan_oltalama": 0,
           "yanlis_alarm": 11,
           "dogru_mesru": 106
         }
       },
       "birlesik": {
-        "makro_f1": 0.941,
+        "makro_f1": 0.94,
         "makro_f1_%95": [
           0.903,
-          0.974
+          0.972
         ],
         "oltalama": {
-          "kesinlik": 0.872,
+          "kesinlik": 0.867,
           "duyarlilik": 1.0
         },
         "mesru": {
@@ -169,7 +169,7 @@
           "duyarlilik": 0.906
         },
         "karisiklik": {
-          "dogru_oltalama": 75,
+          "dogru_oltalama": 72,
           "kacan_oltalama": 0,
           "yanlis_alarm": 11,
           "dogru_mesru": 106
@@ -183,15 +183,15 @@
           "mesru": 78
         },
         "forum": {
-          "oltalama": 4,
+          "oltalama": 5,
           "mesru": 0
         },
         "haber": {
-          "oltalama": 3,
+          "oltalama": 2,
           "mesru": 0
         },
         "imc25": {
-          "oltalama": 43,
+          "oltalama": 40,
           "mesru": 0
         },
         "kendi_telefon": {
@@ -205,13 +205,13 @@
       },
       "modeller": {
         "celiski": {
-          "makro_f1": 0.864,
+          "makro_f1": 0.861,
           "makro_f1_%95": [
-            0.815,
-            0.911
+            0.814,
+            0.908
           ],
           "oltalama": {
-            "kesinlik": 0.743,
+            "kesinlik": 0.735,
             "duyarlilik": 1.0
           },
           "mesru": {
@@ -219,50 +219,50 @@
             "duyarlilik": 0.778
           },
           "karisiklik": {
-            "dogru_oltalama": 75,
+            "dogru_oltalama": 72,
             "kacan_oltalama": 0,
             "yanlis_alarm": 26,
             "dogru_mesru": 91
           }
         },
         "metin": {
-          "makro_f1": 0.556,
+          "makro_f1": 0.572,
           "makro_f1_%95": [
-            0.487,
-            0.625
+            0.496,
+            0.646
           ],
           "oltalama": {
-            "kesinlik": 0.464,
-            "duyarlilik": 0.427
+            "kesinlik": 0.484,
+            "duyarlilik": 0.417
           },
           "mesru": {
-            "kesinlik": 0.65,
-            "duyarlilik": 0.684
+            "kesinlik": 0.669,
+            "duyarlilik": 0.726
           },
           "karisiklik": {
-            "dogru_oltalama": 32,
-            "kacan_oltalama": 43,
-            "yanlis_alarm": 37,
-            "dogru_mesru": 80
+            "dogru_oltalama": 30,
+            "kacan_oltalama": 42,
+            "yanlis_alarm": 32,
+            "dogru_mesru": 85
           }
         },
         "url_lr": {
-          "makro_f1": 0.842,
+          "makro_f1": 0.794,
           "makro_f1_%95": [
-            0.791,
-            0.895
+            0.735,
+            0.85
           ],
           "oltalama": {
-            "kesinlik": 0.727,
-            "duyarlilik": 0.96
+            "kesinlik": 0.693,
+            "duyarlilik": 0.847
           },
           "mesru": {
-            "kesinlik": 0.968,
+            "kesinlik": 0.891,
             "duyarlilik": 0.769
           },
           "karisiklik": {
-            "dogru_oltalama": 72,
-            "kacan_oltalama": 3,
+            "dogru_oltalama": 61,
+            "kacan_oltalama": 11,
             "yanlis_alarm": 27,
             "dogru_mesru": 90
           }
@@ -271,31 +271,31 @@
           "makro_f1": 0.031,
           "makro_f1_%95": [
             0.01,
-            0.056
+            0.057
           ],
           "oltalama": {
             "kesinlik": 0.009,
-            "duyarlilik": 0.013
+            "duyarlilik": 0.014
           },
           "mesru": {
-            "kesinlik": 0.063,
+            "kesinlik": 0.066,
             "duyarlilik": 0.043
           },
           "karisiklik": {
             "dogru_oltalama": 1,
-            "kacan_oltalama": 74,
+            "kacan_oltalama": 71,
             "yanlis_alarm": 112,
             "dogru_mesru": 5
           }
         },
         "iliski_lr": {
-          "makro_f1": 0.925,
+          "makro_f1": 0.924,
           "makro_f1_%95": [
-            0.884,
-            0.958
+            0.881,
+            0.961
           ],
           "oltalama": {
-            "kesinlik": 0.843,
+            "kesinlik": 0.837,
             "duyarlilik": 1.0
           },
           "mesru": {
@@ -303,20 +303,20 @@
             "duyarlilik": 0.88
           },
           "karisiklik": {
-            "dogru_oltalama": 75,
+            "dogru_oltalama": 72,
             "kacan_oltalama": 0,
             "yanlis_alarm": 14,
             "dogru_mesru": 103
           }
         },
         "birlesik": {
-          "makro_f1": 0.9,
+          "makro_f1": 0.898,
           "makro_f1_%95": [
-            0.854,
+            0.851,
             0.941
           ],
           "oltalama": {
-            "kesinlik": 0.798,
+            "kesinlik": 0.791,
             "duyarlilik": 1.0
           },
           "mesru": {
@@ -324,7 +324,7 @@
             "duyarlilik": 0.838
           },
           "karisiklik": {
-            "dogru_oltalama": 75,
+            "dogru_oltalama": 72,
             "kacan_oltalama": 0,
             "yanlis_alarm": 19,
             "dogru_mesru": 98
@@ -341,18 +341,18 @@
           "sikayetvar": 1.0
         },
         "metin": {
-          "bulwark": 0.544,
-          "forum": 1.0,
+          "bulwark": 0.608,
+          "forum": 0.8,
           "haber": 1.0,
-          "imc25": 0.209,
+          "imc25": 0.2,
           "kendi_telefon": 0.971,
           "sikayetvar": 0.69
         },
         "url_lr": {
           "bulwark": 0.658,
           "forum": 1.0,
-          "haber": 0.667,
-          "imc25": 0.953,
+          "haber": 1.0,
+          "imc25": 0.725,
           "kendi_telefon": 1.0,
           "sikayetvar": 1.0
         },
@@ -389,22 +389,23 @@
     "iliski_durumlari": {
       "oltalama": {
         "mesaj_url": {
-          "bilinmiyor": 75
+          "bilinmiyor": 72
         },
         "mesaj_sayfa": {
-          "bilinmiyor": 75
+          "bilinmiyor": 72
         },
         "url_sayfa": {
-          "celisir": 75
+          "celisir": 72
         },
         "niyet_veri": {
-          "destekler": 33,
-          "bilinmiyor": 40,
+          "destekler": 32,
+          "bilinmiyor": 38,
           "celisir": 2
         },
         "yonlendirme": {
-          "destekler": 67,
-          "bilinmiyor": 8
+          "celisir": 5,
+          "bilinmiyor": 8,
+          "destekler": 59
         }
       },
       "mesru": {
@@ -440,39 +441,39 @@
         "esik": 1,
         "yanlis_alarm_orani": 0.222,
         "kacan_oltalama_orani": 0.0,
-        "makro_f1": 0.864
+        "makro_f1": 0.861
       },
       {
         "esik": 2,
         "yanlis_alarm_orani": 0.043,
-        "kacan_oltalama_orani": 0.973,
-        "makro_f1": 0.395
+        "kacan_oltalama_orani": 0.903,
+        "makro_f1": 0.464
       },
       {
         "esik": 3,
         "yanlis_alarm_orani": 0.009,
         "kacan_oltalama_orani": 1.0,
-        "makro_f1": 0.377
+        "makro_f1": 0.38
       },
       {
         "esik": 4,
         "yanlis_alarm_orani": 0.0,
         "kacan_oltalama_orani": 1.0,
-        "makro_f1": 0.379
+        "makro_f1": 0.382
       },
       {
         "esik": 5,
         "yanlis_alarm_orani": 0.0,
         "kacan_oltalama_orani": 1.0,
-        "makro_f1": 0.379
+        "makro_f1": 0.382
       }
     ],
     "ablation_makro_f1": {
-      "mesaj_url_cikarilinca": 0.915,
-      "mesaj_sayfa_cikarilinca": 0.864,
-      "url_sayfa_cikarilinca": 0.345,
-      "niyet_veri_cikarilinca": 0.825,
-      "yonlendirme_cikarilinca": 0.688
+      "mesaj_url_cikarilinca": 0.913,
+      "mesaj_sayfa_cikarilinca": 0.861,
+      "url_sayfa_cikarilinca": 0.408,
+      "niyet_veri_cikarilinca": 0.821,
+      "yonlendirme_cikarilinca": 0.692
     },
     "yanlis_alarmlar": [
       {
@@ -702,7 +703,7 @@
         "makro_f1": 0.847,
         "makro_f1_%95": [
           0.79,
-          0.899
+          0.898
         ],
         "oltalama": {
           "kesinlik": 0.694,
@@ -722,8 +723,8 @@
       "metin": {
         "makro_f1": 0.949,
         "makro_f1_%95": [
-          0.915,
-          0.979
+          0.911,
+          0.98
         ],
         "oltalama": {
           "kesinlik": 0.918,
@@ -743,8 +744,8 @@
       "url_kural": {
         "makro_f1": 0.637,
         "makro_f1_%95": [
-          0.561,
-          0.71
+          0.558,
+          0.706
         ],
         "oltalama": {
           "kesinlik": 0.605,
@@ -765,7 +766,7 @@
         "makro_f1": 0.92,
         "makro_f1_%95": [
           0.87,
-          0.96
+          0.959
         ],
         "oltalama": {
           "kesinlik": 0.98,
@@ -804,66 +805,66 @@
         }
       },
       "kapsam": {
-        "makro_f1": 0.848,
+        "makro_f1": 0.841,
         "makro_f1_%95": [
-          0.792,
-          0.896
+          0.786,
+          0.892
         ],
         "oltalama": {
-          "kesinlik": 0.736,
-          "duyarlilik": 0.898
+          "kesinlik": 0.732,
+          "duyarlilik": 0.881
         },
         "mesru": {
-          "kesinlik": 0.942,
+          "kesinlik": 0.933,
           "duyarlilik": 0.838
         },
         "karisiklik": {
-          "dogru_oltalama": 53,
-          "kacan_oltalama": 6,
+          "dogru_oltalama": 52,
+          "kacan_oltalama": 7,
           "yanlis_alarm": 19,
           "dogru_mesru": 98
         }
       },
       "iliski_lr": {
-        "makro_f1": 0.924,
+        "makro_f1": 0.917,
         "makro_f1_%95": [
-          0.877,
-          0.964
+          0.87,
+          0.958
         ],
         "oltalama": {
-          "kesinlik": 0.898,
-          "duyarlilik": 0.898
+          "kesinlik": 0.897,
+          "duyarlilik": 0.881
         },
         "mesru": {
-          "kesinlik": 0.949,
+          "kesinlik": 0.941,
           "duyarlilik": 0.949
         },
         "karisiklik": {
-          "dogru_oltalama": 53,
-          "kacan_oltalama": 6,
+          "dogru_oltalama": 52,
+          "kacan_oltalama": 7,
           "yanlis_alarm": 6,
           "dogru_mesru": 111
         }
       },
       "birlesik": {
-        "makro_f1": 0.942,
+        "makro_f1": 0.917,
         "makro_f1_%95": [
-          0.903,
-          0.975
+          0.871,
+          0.957
         ],
         "oltalama": {
-          "kesinlik": 0.946,
-          "duyarlilik": 0.898
+          "kesinlik": 0.897,
+          "duyarlilik": 0.881
         },
         "mesru": {
-          "kesinlik": 0.95,
-          "duyarlilik": 0.974
+          "kesinlik": 0.941,
+          "duyarlilik": 0.949
         },
         "karisiklik": {
-          "dogru_oltalama": 53,
-          "kacan_oltalama": 6,
-          "yanlis_alarm": 3,
-          "dogru_mesru": 114
+          "dogru_oltalama": 52,
+          "kacan_oltalama": 7,
+          "yanlis_alarm": 6,
+          "dogru_mesru": 111
         }
       }
     },
@@ -891,7 +892,7 @@
           "makro_f1": 0.847,
           "makro_f1_%95": [
             0.787,
-            0.898
+            0.896
           ],
           "oltalama": {
             "kesinlik": 0.694,
@@ -932,8 +933,8 @@
         "url_lr": {
           "makro_f1": 0.315,
           "makro_f1_%95": [
-            0.279,
-            0.348
+            0.284,
+            0.346
           ],
           "oltalama": {
             "kesinlik": 0.0,
@@ -954,7 +955,7 @@
           "makro_f1": 0.399,
           "makro_f1_%95": [
             0.374,
-            0.421
+            0.425
           ],
           "oltalama": {
             "kesinlik": 0.0,
@@ -995,8 +996,8 @@
         "birlesik": {
           "makro_f1": 0.343,
           "makro_f1_%95": [
-            0.31,
-            0.374
+            0.307,
+            0.371
           ],
           "oltalama": {
             "kesinlik": 0.0,
@@ -1064,12 +1065,12 @@
           "bilinmiyor": 3
         },
         "mesaj_sayfa": {
-          "destekler": 53,
-          "bilinmiyor": 6
+          "destekler": 52,
+          "bilinmiyor": 7
         },
         "url_sayfa": {
-          "celisir": 56,
-          "bilinmiyor": 3
+          "celisir": 55,
+          "bilinmiyor": 4
         },
         "niyet_veri": {
           "bilinmiyor": 31,
@@ -1120,8 +1121,8 @@
       {
         "esik": 2,
         "yanlis_alarm_orani": 0.043,
-        "kacan_oltalama_orani": 0.102,
-        "makro_f1": 0.93
+        "kacan_oltalama_orani": 0.119,
+        "makro_f1": 0.923
       },
       {
         "esik": 3,
@@ -1143,11 +1144,11 @@
       }
     ],
     "ablation_makro_f1": {
-      "mesaj_url_cikarilinca": 0.884,
+      "mesaj_url_cikarilinca": 0.878,
       "mesaj_sayfa_cikarilinca": 0.847,
       "url_sayfa_cikarilinca": 0.884,
       "niyet_veri_cikarilinca": 0.853,
-      "yonlendirme_cikarilinca": 0.901
+      "yonlendirme_cikarilinca": 0.895
     },
     "yanlis_alarmlar": [
       {
@@ -1368,19 +1369,19 @@
   },
   "gercek_arti_tema": {
     "n": {
-      "oltalama": 91,
+      "oltalama": 87,
       "mesru": 117,
-      "kampanya_grubu": 172
+      "kampanya_grubu": 168
     },
     "modeller": {
       "celiski": {
-        "makro_f1": 0.875,
+        "makro_f1": 0.873,
         "makro_f1_%95": [
-          0.831,
-          0.918
+          0.823,
+          0.917
         ],
         "oltalama": {
-          "kesinlik": 0.778,
+          "kesinlik": 0.77,
           "duyarlilik": 1.0
         },
         "mesru": {
@@ -1388,83 +1389,83 @@
           "duyarlilik": 0.778
         },
         "karisiklik": {
-          "dogru_oltalama": 91,
+          "dogru_oltalama": 87,
           "kacan_oltalama": 0,
           "yanlis_alarm": 26,
           "dogru_mesru": 91
         }
       },
       "metin": {
-        "makro_f1": 0.966,
+        "makro_f1": 0.97,
         "makro_f1_%95": [
-          0.941,
+          0.944,
           0.99
         ],
         "oltalama": {
-          "kesinlik": 0.977,
-          "duyarlilik": 0.945
+          "kesinlik": 0.976,
+          "duyarlilik": 0.954
         },
         "mesru": {
-          "kesinlik": 0.958,
+          "kesinlik": 0.966,
           "duyarlilik": 0.983
         },
         "karisiklik": {
-          "dogru_oltalama": 86,
-          "kacan_oltalama": 5,
+          "dogru_oltalama": 83,
+          "kacan_oltalama": 4,
           "yanlis_alarm": 2,
           "dogru_mesru": 115
         }
       },
       "url_kural": {
-        "makro_f1": 0.534,
+        "makro_f1": 0.544,
         "makro_f1_%95": [
-          0.465,
-          0.608
+          0.472,
+          0.619
         ],
         "oltalama": {
           "kesinlik": 0.605,
-          "duyarlilik": 0.253
+          "duyarlilik": 0.264
         },
         "mesru": {
-          "kesinlik": 0.6,
+          "kesinlik": 0.614,
           "duyarlilik": 0.872
         },
         "karisiklik": {
           "dogru_oltalama": 23,
-          "kacan_oltalama": 68,
+          "kacan_oltalama": 64,
           "yanlis_alarm": 15,
           "dogru_mesru": 102
         }
       },
       "url_lr": {
-        "makro_f1": 0.985,
+        "makro_f1": 0.99,
         "makro_f1_%95": [
-          0.966,
+          0.975,
           1.0
         ],
         "oltalama": {
           "kesinlik": 1.0,
-          "duyarlilik": 0.967
+          "duyarlilik": 0.977
         },
         "mesru": {
-          "kesinlik": 0.975,
+          "kesinlik": 0.983,
           "duyarlilik": 1.0
         },
         "karisiklik": {
-          "dogru_oltalama": 88,
-          "kacan_oltalama": 3,
+          "dogru_oltalama": 85,
+          "kacan_oltalama": 2,
           "yanlis_alarm": 0,
           "dogru_mesru": 117
         }
       },
       "kaynak": {
-        "makro_f1": 0.971,
+        "makro_f1": 0.97,
         "makro_f1_%95": [
-          0.942,
+          0.945,
           0.99
         ],
         "oltalama": {
-          "kesinlik": 0.947,
+          "kesinlik": 0.945,
           "duyarlilik": 0.989
         },
         "mesru": {
@@ -1472,20 +1473,20 @@
           "duyarlilik": 0.957
         },
         "karisiklik": {
-          "dogru_oltalama": 90,
+          "dogru_oltalama": 86,
           "kacan_oltalama": 1,
           "yanlis_alarm": 5,
           "dogru_mesru": 112
         }
       },
       "kapsam": {
-        "makro_f1": 0.889,
+        "makro_f1": 0.887,
         "makro_f1_%95": [
-          0.844,
-          0.928
+          0.843,
+          0.926
         ],
         "oltalama": {
-          "kesinlik": 0.798,
+          "kesinlik": 0.791,
           "duyarlilik": 1.0
         },
         "mesru": {
@@ -1493,41 +1494,20 @@
           "duyarlilik": 0.803
         },
         "karisiklik": {
-          "dogru_oltalama": 91,
+          "dogru_oltalama": 87,
           "kacan_oltalama": 0,
           "yanlis_alarm": 23,
           "dogru_mesru": 94
         }
       },
       "iliski_lr": {
-        "makro_f1": 0.937,
+        "makro_f1": 0.946,
         "makro_f1_%95": [
-          0.903,
-          0.966
+          0.911,
+          0.975
         ],
         "oltalama": {
-          "kesinlik": 0.875,
-          "duyarlilik": 1.0
-        },
-        "mesru": {
-          "kesinlik": 1.0,
-          "duyarlilik": 0.889
-        },
-        "karisiklik": {
-          "dogru_oltalama": 91,
-          "kacan_oltalama": 0,
-          "yanlis_alarm": 13,
-          "dogru_mesru": 104
-        }
-      },
-      "birlesik": {
-        "makro_f1": 0.947,
-        "makro_f1_%95": [
-          0.913,
-          0.971
-        ],
-        "oltalama": {
-          "kesinlik": 0.892,
+          "kesinlik": 0.888,
           "duyarlilik": 1.0
         },
         "mesru": {
@@ -1535,7 +1515,28 @@
           "duyarlilik": 0.906
         },
         "karisiklik": {
-          "dogru_oltalama": 91,
+          "dogru_oltalama": 87,
+          "kacan_oltalama": 0,
+          "yanlis_alarm": 11,
+          "dogru_mesru": 106
+        }
+      },
+      "birlesik": {
+        "makro_f1": 0.946,
+        "makro_f1_%95": [
+          0.912,
+          0.975
+        ],
+        "oltalama": {
+          "kesinlik": 0.888,
+          "duyarlilik": 1.0
+        },
+        "mesru": {
+          "kesinlik": 1.0,
+          "duyarlilik": 0.906
+        },
+        "karisiklik": {
+          "dogru_oltalama": 87,
           "kacan_oltalama": 0,
           "yanlis_alarm": 11,
           "dogru_mesru": 106
@@ -1553,11 +1554,11 @@
           "mesru": 0
         },
         "haber": {
-          "oltalama": 4,
+          "oltalama": 3,
           "mesru": 0
         },
         "imc25": {
-          "oltalama": 45,
+          "oltalama": 42,
           "mesru": 0
         },
         "kendi_telefon": {
@@ -1571,13 +1572,13 @@
       },
       "modeller": {
         "celiski": {
-          "makro_f1": 0.875,
+          "makro_f1": 0.873,
           "makro_f1_%95": [
-            0.827,
+            0.823,
             0.917
           ],
           "oltalama": {
-            "kesinlik": 0.778,
+            "kesinlik": 0.77,
             "duyarlilik": 1.0
           },
           "mesru": {
@@ -1585,83 +1586,83 @@
             "duyarlilik": 0.778
           },
           "karisiklik": {
-            "dogru_oltalama": 91,
+            "dogru_oltalama": 87,
             "kacan_oltalama": 0,
             "yanlis_alarm": 26,
             "dogru_mesru": 91
           }
         },
         "metin": {
-          "makro_f1": 0.559,
+          "makro_f1": 0.568,
           "makro_f1_%95": [
-            0.493,
-            0.624
+            0.501,
+            0.634
           ],
           "oltalama": {
             "kesinlik": 0.5,
-            "duyarlilik": 0.538
+            "duyarlilik": 0.54
           },
           "mesru": {
-            "kesinlik": 0.618,
-            "duyarlilik": 0.581
+            "kesinlik": 0.636,
+            "duyarlilik": 0.598
           },
           "karisiklik": {
-            "dogru_oltalama": 49,
-            "kacan_oltalama": 42,
-            "yanlis_alarm": 49,
-            "dogru_mesru": 68
+            "dogru_oltalama": 47,
+            "kacan_oltalama": 40,
+            "yanlis_alarm": 47,
+            "dogru_mesru": 70
           }
         },
         "url_lr": {
-          "makro_f1": 0.856,
+          "makro_f1": 0.833,
           "makro_f1_%95": [
-            0.803,
-            0.904
+            0.779,
+            0.886
           ],
           "oltalama": {
-            "kesinlik": 0.765,
-            "duyarlilik": 0.967
+            "kesinlik": 0.726,
+            "duyarlilik": 0.977
           },
           "mesru": {
-            "kesinlik": 0.968,
-            "duyarlilik": 0.769
+            "kesinlik": 0.977,
+            "duyarlilik": 0.726
           },
           "karisiklik": {
-            "dogru_oltalama": 88,
-            "kacan_oltalama": 3,
-            "yanlis_alarm": 27,
-            "dogru_mesru": 90
+            "dogru_oltalama": 85,
+            "kacan_oltalama": 2,
+            "yanlis_alarm": 32,
+            "dogru_mesru": 85
           }
         },
         "kaynak": {
-          "makro_f1": 0.076,
+          "makro_f1": 0.073,
           "makro_f1_%95": [
-            0.043,
-            0.115
+            0.039,
+            0.107
           ],
           "oltalama": {
-            "kesinlik": 0.089,
-            "duyarlilik": 0.121
+            "kesinlik": 0.082,
+            "duyarlilik": 0.115
           },
           "mesru": {
-            "kesinlik": 0.059,
+            "kesinlik": 0.061,
             "duyarlilik": 0.043
           },
           "karisiklik": {
-            "dogru_oltalama": 11,
-            "kacan_oltalama": 80,
+            "dogru_oltalama": 10,
+            "kacan_oltalama": 77,
             "yanlis_alarm": 112,
             "dogru_mesru": 5
           }
         },
         "iliski_lr": {
-          "makro_f1": 0.932,
+          "makro_f1": 0.931,
           "makro_f1_%95": [
-            0.898,
-            0.966
+            0.895,
+            0.961
           ],
           "oltalama": {
-            "kesinlik": 0.867,
+            "kesinlik": 0.861,
             "duyarlilik": 1.0
           },
           "mesru": {
@@ -1669,20 +1670,20 @@
             "duyarlilik": 0.88
           },
           "karisiklik": {
-            "dogru_oltalama": 91,
+            "dogru_oltalama": 87,
             "kacan_oltalama": 0,
             "yanlis_alarm": 14,
             "dogru_mesru": 103
           }
         },
         "birlesik": {
-          "makro_f1": 0.909,
+          "makro_f1": 0.907,
           "makro_f1_%95": [
-            0.869,
-            0.947
+            0.866,
+            0.946
           ],
           "oltalama": {
-            "kesinlik": 0.827,
+            "kesinlik": 0.821,
             "duyarlilik": 1.0
           },
           "mesru": {
@@ -1690,7 +1691,7 @@
             "duyarlilik": 0.838
           },
           "karisiklik": {
-            "dogru_oltalama": 91,
+            "dogru_oltalama": 87,
             "kacan_oltalama": 0,
             "yanlis_alarm": 19,
             "dogru_mesru": 98
@@ -1707,18 +1708,18 @@
           "sikayetvar": 1.0
         },
         "metin": {
-          "bulwark": 0.43,
+          "bulwark": 0.456,
           "forum": 0.833,
           "haber": 1.0,
-          "imc25": 0.4,
+          "imc25": 0.429,
           "kendi_telefon": 0.882,
-          "sikayetvar": 0.65
+          "sikayetvar": 0.625
         },
         "url_lr": {
-          "bulwark": 0.658,
+          "bulwark": 0.595,
           "forum": 1.0,
-          "haber": 0.75,
-          "imc25": 0.956,
+          "haber": 1.0,
+          "imc25": 0.952,
           "kendi_telefon": 1.0,
           "sikayetvar": 1.0
         },
@@ -1755,22 +1756,23 @@
     "iliski_durumlari": {
       "oltalama": {
         "mesaj_url": {
-          "bilinmiyor": 91
+          "bilinmiyor": 87
         },
         "mesaj_sayfa": {
-          "bilinmiyor": 91
+          "bilinmiyor": 87
         },
         "url_sayfa": {
-          "celisir": 91
+          "celisir": 87
         },
         "niyet_veri": {
-          "destekler": 39,
-          "bilinmiyor": 50,
+          "destekler": 37,
+          "bilinmiyor": 48,
           "celisir": 2
         },
         "yonlendirme": {
-          "destekler": 83,
-          "bilinmiyor": 8
+          "celisir": 10,
+          "bilinmiyor": 8,
+          "destekler": 69
         }
       },
       "mesru": {
@@ -1806,38 +1808,38 @@
         "esik": 1,
         "yanlis_alarm_orani": 0.222,
         "kacan_oltalama_orani": 0.0,
-        "makro_f1": 0.875
+        "makro_f1": 0.873
       },
       {
         "esik": 2,
         "yanlis_alarm_orani": 0.043,
-        "kacan_oltalama_orani": 0.978,
-        "makro_f1": 0.373
+        "kacan_oltalama_orani": 0.862,
+        "makro_f1": 0.484
       },
       {
         "esik": 3,
         "yanlis_alarm_orani": 0.009,
         "kacan_oltalama_orani": 1.0,
-        "makro_f1": 0.358
+        "makro_f1": 0.362
       },
       {
         "esik": 4,
         "yanlis_alarm_orani": 0.0,
         "kacan_oltalama_orani": 1.0,
-        "makro_f1": 0.36
+        "makro_f1": 0.364
       },
       {
         "esik": 5,
         "yanlis_alarm_orani": 0.0,
         "kacan_oltalama_orani": 1.0,
-        "makro_f1": 0.36
+        "makro_f1": 0.364
       }
     ],
     "ablation_makro_f1": {
-      "mesaj_url_cikarilinca": 0.923,
-      "mesaj_sayfa_cikarilinca": 0.875,
-      "url_sayfa_cikarilinca": 0.327,
-      "niyet_veri_cikarilinca": 0.841,
+      "mesaj_url_cikarilinca": 0.921,
+      "mesaj_sayfa_cikarilinca": 0.873,
+      "url_sayfa_cikarilinca": 0.412,
+      "niyet_veri_cikarilinca": 0.838,
       "yonlendirme_cikarilinca": 0.671
     },
     "yanlis_alarmlar": [

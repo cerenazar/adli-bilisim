@@ -99,3 +99,12 @@ labels:
 | `page_brand_vs_domain` | Sayfa X'i taklit ediyor, alan adı X'in resmî alanı değil | MHRS sayfası 5555553535.sbs'te |
 
 Etiketler otomatik **öneridir**. İnsan gözden geçirir, gerekirse düzeltir ve `insan_onayi: true` yapar.
+
+Onay aracı: `uv run python -m dataset.onay`. Kararlar `data/etiketler/sayfa_onayli.jsonl` (yakalama_id → page_brand,
+istenen_veriler) ve `mesaj_onayli.jsonl` (mesaj_id → sinif, iddia_edilen_marka, tema) dosyalarına eklenir; aynı parça için
+son karar geçerlidir, her kararda o anki öneri ve hangi alanın değiştiği (`degisti`) saklanır. `olustur` bunları önerinin
+önüne koyar (`claimed_brand_kaynagi` / `page_brand_kaynagi: insan`). Üçlü insan onaylı = mesajı VE (varsa) sayfası onaylı;
+çelişki etiketleri onaylı parçalardan hesaplandığı için ayrıca onaylanmaz.
+Yapay zekâ ön incelemesi: `data/etiketler/mesaj_ajan_inceleme.jsonl` (`etiketleyen: ajan_inceleme`; durum katiliyor /
+itiraz / emin_degilim, önerdiği değişiklik, güven, gerekçe). Onay ekranında ipucu olarak görünür, itiraz edilenler önce
+gelir; hiçbir zaman insan kararı sayılmaz, `olustur` bu dosyayı okumaz.

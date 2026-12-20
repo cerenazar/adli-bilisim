@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Etiket onayı · Türkçe oltalama üçlüleri</title>
+<style>
+  :root {
+    --zemin: #f6f7f9; --kart: #ffffff; --metin: #1f2937; --soluk: #4b5563; --cizgi: #d1d5db;
+    --vurgu: #1e3a8a; --vurgu-acik: #eef2ff; --tamam: #166534; --tamam-acik: #dcfce7;
+    --uyari: #92400e; --uyari-acik: #fef3c7; --odak: #2563eb;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+         background: var(--zemin); color: var(--metin); }
+  header { position: sticky; top: 0; z-index: 2; background: var(--kart); border-bottom: 1px solid var(--cizgi);
+           padding: 10px 20px; display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; }
+  h1 { font-size: 17px; margin: 0; color: var(--vurgu); }
+  .sekmeler { display: flex; gap: 6px; }
+  .sekmeler button { min-height: 44px; padding: 0 16px; border: 1px solid var(--cizgi); background: var(--kart);
+                     border-radius: 8px; font: inherit; cursor: pointer; color: var(--metin); }
+  .sekmeler button[aria-selected="true"] { background: var(--vurgu); color: #fff; border-color: var(--vurgu); }
+  .ilerleme { font-size: 14px; color: var(--soluk); }
+  .ilerleme b { color: var(--metin); }
+  label.secim { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; cursor: pointer; }
+  main { padding: 20px; max-width: 1400px; margin: 0 auto; }
+  .kart { background: var(--kart); border: 1px solid var(--cizgi); border-radius: 10px; padding: 18px; }
+  .izgara { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(340px, 1fr); gap: 20px; }
+  @media (max-width: 900px) { .izgara { grid-template-columns: 1fr; } }
+  .goruntu { max-height: calc(100vh - 170px); overflow: auto; border: 1px solid var(--cizgi); border-radius: 8px;
+             background: #e5e7eb; }
+  .goruntu img { display: block; width: 100%; height: auto; }
+  .goruntu p { padding: 24px; margin: 0; color: var(--soluk); }
+  .ust { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; }
+  .rozet { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 13px; border: 1px solid var(--cizgi);
+           background: var(--zemin); color: var(--soluk); }
+  .rozet.tamam { background: var(--tamam-acik); color: var(--tamam); border-color: #86efac; }
+  .rozet.uyari { background: var(--uyari-acik); color: var(--uyari); border-color: #fcd34d; }
+  .bilgi { margin: 0 0 14px; display: grid; grid-template-columns: max-content 1fr; gap: 4px 12px; font-size: 14px; }
+  .bilgi dt { color: var(--soluk); }
+  .bilgi dd { margin: 0; overflow-wrap: anywhere; }
+  .taslak { background: var(--uyari-acik); border: 1px solid #fcd34d; border-radius: 8px; padding: 10px 12px;
+            font-size: 14px; margin-bottom: 14px; }
+  .taslak strong { color: var(--uyari); }
+  .mesaj { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 18px; line-height: 1.55; background: var(--zemin);
+           border: 1px solid var(--cizgi); border-radius: 8px; padding: 16px; margin: 0 0 14px; }
+  fieldset { border: 0; padding: 0; margin: 0 0 16px; }
+  legend, .alan > label { font-weight: 600; display: block; margin-bottom: 6px; }
+  .alan { margin-bottom: 16px; }
+  .oneri { font-size: 13px; color: var(--soluk); margin-top: 4px; }
+  .oneri.degisti { color: var(--uyari); font-weight: 600; }
+  select, input[type="text"] { width: 100%; min-height: 44px; padding: 8px 10px; font: inherit; color: var(--metin);
+           border: 1px solid #9ca3af; border-radius: 8px; background: #fff; }
+  .kutular { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 2px 10px; }
+  .kutular label, .radyolar label { display: flex; align-items: center; gap: 8px; min-height: 40px; cursor: pointer; }
+  .radyolar { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+  input[type="checkbox"], input[type="radio"] { width: 20px; height: 20px; accent-color: var(--vurgu); }
+  .dugmeler { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
+  .dugmeler button { min-height: 48px; padding: 0 18px; border-radius: 8px; font: inherit; cursor: pointer;
+                     border: 1px solid var(--cizgi); background: var(--kart); color: var(--metin); }
+  .dugmeler button.ana { background: var(--vurgu); color: #fff; border-color: var(--vurgu); font-weight: 600; flex: 1 1 220px; }
+  kbd { font: 12px ui-monospace, Menlo, monospace; border: 1px solid currentColor; border-radius: 4px; padding: 0 4px;
+        opacity: .85; }
+  :focus-visible { outline: 3px solid var(--odak); outline-offset: 2px; }
+  .durum { min-height: 24px; margin-top: 10px; font-size: 14px; }
+  .durum.hata { color: #b91c1c; font-weight: 600; }
+  .bitti { text-align: center; padding: 48px 20px; }
+  .bitti code { background: var(--zemin); padding: 2px 6px; border-radius: 4px; }
+  .gizli { display: none; }
+  .yardim { font-size: 13px; color: var(--soluk); margin-top: 14px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Etiket onayı</h1>
+  <div class="sekmeler" role="tablist" aria-label="Onaylanacak parça türü">
+    <button role="tab" id="sekme-sayfalar" aria-selected="true">Sayfalar</button>
+    <button role="tab" id="sekme-mesajlar" aria-selected="false">Mesajlar</button>
+  </div>
+  <div class="ilerleme" id="ilerleme" aria-live="polite"></div>
+  <label class="secim"><input type="checkbox" id="filtre" checked> Yalnızca onaylanmamışlar</label>
+</header>
+<main>
+  <div id="icerik" class="kart" role="region" aria-live="polite">Yükleniyor…</div>
+</main>
+
+<script>
+"use strict";
+const VERI_ADI = { sifre: "Şifre", tckn: "T.C. kimlik no", kart: "Kart numarası", cvv: "CVV", son_kullanma: "Son kullanma tarihi",
+  sms_kodu: "SMS / tek kullanımlık kod", telefon: "Telefon", iban: "IBAN", dogum_tarihi: "Doğum tarihi", ad_soyad: "Ad soyad",
+  adres: "Adres", eposta: "E-posta", kullanici: "Kullanıcı adı / müşteri no" };
+const SINIF_ADI = { oltalama: "Oltalama", mesru: "Meşru", reklam: "Reklam", bahis: "Yasa dışı bahis" };
+const TEMA_ADI = { banka: "Banka / kart", edevlet: "e-Devlet / kamu borcu", hgs: "HGS / geçiş ücreti", kargo: "Kargo",
+  operator: "Operatör", yatirim: "Yatırım / kripto", diger: "Diğer", diger_dolandiricilik: "Diğer dolandırıcılık (iş ilanı, çekiliş…)" };
+const KAYNAK_ADI = { ajan_taslak: "yapay zekâ taslağı", sayfa_modulu: "sayfa modülü", metin_modulu: "metin modülü",
+  imc25: "IMC25 veri seti etiketi", gonderen_adi: "gönderen adı", kurum_aciklamasi: "kurum açıklaması", yok: "bulunamadı" };
+
+let veri = null, sekme = "sayfalar", konum = 0;
+const $ = (id) => document.getElementById(id);
+const el = (etiket, ozellik = {}, ...cocuk) => {
+  const e = document.createElement(etiket);
+  for (const [k, v] of Object.entries(ozellik)) {
+    if (k === "class") e.className = v; else if (k === "text") e.textContent = v;
+    else if (k.startsWith("on")) e.addEventListener(k.slice(2), v); else e.setAttribute(k, v);
+  }
+  for (const c of cocuk) if (c != null) e.append(c);
+  return e;
+};
+const markaAdi = (id) => {
+  if (!id) return "—";
+  if (id.startsWith("diger:")) return `Tabanda yok: ${id.slice(6)}`;
+  const m = veri.secenekler.markalar.find((x) => x.id === id);
+  return m ? m.ad : id;
+};
+const liste = () => veri[sekme];
+const uygun = (x) => !$("filtre").checked || !x.karar;
+
+async function yukle(kalsinMi = false) {
+  const r = await fetch("/api/kuyruk");
+  const eskiId = kalsinMi && liste()?.[konum]?.id;
+  veri = await r.json();
+  if (eskiId) konum = Math.max(0, liste().findIndex((x) => x.id === eskiId));
+  else konum = ilkUygun(0, 1);
+  ciz();
+}
+function ilkUygun(bas, yon) {
+  const l = liste();
+  for (let i = bas; i >= 0 && i < l.length; i += yon) if (uygun(l[i])) return i;
+  return -1;
+}
+function ilerlemeYaz() {
+  const o = veri.ozet;
+  const d = (x) => Object.values(x.duzeltilen).reduce((a, b) => a + b, 0);
+  $("ilerleme").replaceChildren(
+    "Sayfalar ", el("b", { text: `${o.sayfa.onaylanan} / ${o.sayfa.toplam}` }),
+    ` (düzeltme ${d(o.sayfa)}) · Mesajlar `, el("b", { text: `${o.mesaj.onaylanan} / ${o.mesaj.toplam}` }),
+    ` (düzeltme ${d(o.mesaj)})`);
+}
+
+// Basılı tutulan Enter art arda onay yağdırmasın: tekrar eden tuş olayı yok sayılır ve her öğe ekrana geldikten
+// sonra en az 1,5 sn geçmeden onay alınmaz (öğeyi okumadan geçmek mümkün olmasın).
+const EN_AZ_BAKMA_MS = 1500;
+let gosterimZamani = 0;
+function ciz() {
+  gosterimZamani = performance.now();
+  ilerlemeYaz();
+  for (const s of ["sayfalar", "mesajlar"]) $(`sekme-${s}`).setAttribute("aria-selected", String(s === sekme));
+  const kutu = $("icerik");
+  const l = liste();
+  if (konum < 0 || konum >= l.length || !l[konum]) {
+    kutu.replaceChildren(el("div", { class: "bitti" },
+      el("h2", { text: sekme === "sayfalar" ? "Onaylanmamış sayfa kalmadı" : "Onaylanmamış mesaj kalmadı" }),
+      el("p", { text: sekme === "sayfalar" ? "Üstten “Mesajlar” sekmesine geçebilirsin." :
+        "Hepsini bitirdiysen terminalde Ctrl+C ile kapat, sonra üçlüleri yeniden üret:" }),
+      sekme === "mesajlar" ? el("p", {}, el("code", { text: "uv run python -m dataset.olustur" })) : null,
+      el("p", { class: "yardim", text: "Onaylanmışları yeniden görmek için “Yalnızca onaylanmamışlar” kutusunu kaldır." })));
+    return;
+  }
+  const x = l[konum];
+  kutu.replaceChildren(sekme === "sayfalar" ? sayfaCiz(x) : mesajCiz(x));
+  const ilk = kutu.querySelector("select, input");
+  if (ilk) ilk.focus({ preventScroll: true });
+}
+
+function ustSatir(x) {
+  const sira = `${konum + 1} / ${liste().length}`;
+  return el("div", { class: "ust" },
+    el("span", { class: "rozet", text: sira }),
+    el("span", { class: "rozet", text: x.id }),
+    x.karar ? el("span", { class: "rozet tamam", text: "Onaylandı" }) : el("span", { class: "rozet", text: "Onay bekliyor" }),
+    x.uclude_yok ? el("span", { class: "rozet uyari", text: "Kararından sonra üçlülerden çıktı" }) : null);
+}
+function oneriNotu(alanAdi, oneriMetni, kaynak) {
+  return el("div", { class: "oneri", "data-oneri": alanAdi,
+    text: `Öneri: ${oneriMetni}${kaynak ? ` (${KAYNAK_ADI[kaynak] || kaynak})` : ""}` });
+}
+function markaSecimi(id, deger) {
+  const sec = el("select", { id });
+  for (const m of veri.secenekler.markalar) sec.append(el("option", { value: m.id, text: m.ad }));
+  sec.append(el("option", { value: "__diger", text: "Tabanda olmayan bir kurum…" }));
+  const diger = el("input", { type: "text", id: `${id}-diger`, class: "gizli", placeholder: "Kurumun adı (örn. Papara)",
+    "aria-label": "Tabanda olmayan kurumun adı" });
+  if (deger && deger.startsWith("diger:")) { sec.value = "__diger"; diger.value = deger.slice(6); diger.classList.remove("gizli"); }
+  else sec.value = deger || "yok";
+  sec.addEventListener("change", () => { diger.classList.toggle("gizli", sec.value !== "__diger"); if (sec.value === "__diger") diger.focus(); });
+  return [sec, diger];
+}
+function markaDegeri(id) {
+  const v = $(id).value;
+  if (v !== "__diger") return v;
+  const ad = $(`${id}-diger`).value.trim().toLocaleLowerCase("tr").replace(/\s+/g, "_");
+  return ad ? `diger:${ad}` : null;
+}
+
+function sayfaCiz(x) {
+  const k = x.karar || {};
+  const marka = k.page_brand ?? x.oneri.page_brand;
+  const veriler = new Set(k.istenen_veriler ?? x.oneri.istenen_veriler);
+  const [sec, diger] = markaSecimi("f-marka", marka);
+  const kutular = el("div", { class: "kutular" });
+  for (const v of veri.secenekler.veriler) {
+    const cb = el("input", { type: "checkbox", value: v, name: "veri" });
+    cb.checked = veriler.has(v);
+    kutular.append(el("label", {}, cb, VERI_ADI[v] || v));
+  }
+  const goruntu = el("div", { class: "goruntu" });
+  if (x.screenshot) {
+    const img = el("img", { src: `/shot/${encodeURIComponent(x.id)}`, alt: `Ekran görüntüsü: ${x.baslik || x.host || x.id}` });
+    img.addEventListener("error", () => goruntu.replaceChildren(el("p", { text: "Ekran görüntüsü bulunamadı." })));
+    goruntu.append(img);
+  } else goruntu.append(el("p", { text: "Ekran görüntüsü yok." }));
+  const t = x.taslak || {};
+  return el("div", { class: "izgara" }, goruntu, el("div", {},
+    ustSatir(x),
+    el("dl", { class: "bilgi" },
+      el("dt", { text: "Tür" }), el("dd", { text: x.tur === "resmi" ? "Kurumun resmî sayfası (meşru mesajın bağlantısı)" : "Oltalama listesindeki sayfa" }),
+      el("dt", { text: "Alan adı" }), el("dd", { text: x.host || "—" }),
+      el("dt", { text: "Sayfa başlığı" }), el("dd", { text: x.baslik || "—" })),
+    t.gerekce ? el("div", { class: "taslak" }, el("strong", { text: "Yapay zekâ taslağı (doğrulanmadı): " }),
+      `${t.kategori ? `[${t.kategori}] ` : ""}${t.gerekce}`) : null,
+    el("div", { class: "alan" }, el("label", { for: "f-marka", text: "Sayfa hangi kurumu taklit ediyor / kime ait?" }), sec, diger,
+      oneriNotu("marka", markaAdi(x.oneri.page_brand), x.oneri.kaynak)),
+    el("fieldset", {}, el("legend", { text: "Sayfa hangi verileri istiyor? (ekranda görünen form alanları)" }), kutular,
+      oneriNotu("veri", x.oneri.istenen_veriler.map((v) => VERI_ADI[v] || v).join(", ") || "hiçbiri", "sayfa_modulu")),
+    notAlani(k.not), dugmeler(), el("div", { class: "durum", id: "durum", role: "status" }),
+    el("p", { class: "yardim", text: "Marka: ekranda gördüğün logo, ad ve renklere göre. Park sayfası, boş sayfa, hata ya da hiçbir kuruma benzemeyen sayfa için “Hiçbir markayı taklit etmiyor” seç." })));
+}
+
+function mesajCiz(x) {
+  const k = x.karar || {};
+  const sinif = k.sinif ?? x.oneri.sinif;
+  const radyolar = el("div", { class: "radyolar", role: "radiogroup", "aria-label": "Sınıf" });
+  for (const s of veri.secenekler.siniflar) {
+    const r = el("input", { type: "radio", name: "sinif", value: s });
+    r.checked = s === sinif;
+    radyolar.append(el("label", {}, r, SINIF_ADI[s] || s));
+  }
+  const [sec, diger] = markaSecimi("f-marka", k.iddia_edilen_marka ?? x.oneri.iddia_edilen_marka);
+  const tema = el("select", { id: "f-tema" });
+  for (const t of veri.secenekler.temalar) tema.append(el("option", { value: t, text: TEMA_ADI[t] || t }));
+  tema.value = k.tema ?? x.oneri.tema;
+  return el("div", { class: "izgara" }, el("div", {},
+    ustSatir(x),
+    el("p", { class: "mesaj", text: x.metin }),
+    el("dl", { class: "bilgi" },
+      el("dt", { text: "Mesajdaki bağlantı" }), el("dd", { text: x.url || "mesajda yok ya da maskeli (sayfa ayrıca eşleştirildi)" }),
+      el("dt", { text: "Eşleşme düzeyi" }), el("dd", { text: x.duzey || "—" })),
+    ajanCiz(x),
+    baglamCiz(x),
+    el("p", { class: "yardim", text: "Mesajdaki bağlantıyı açma (oltalama olabilir). Kaynak sayfası bağlantısı (Şikâyetvar, haber, forum) güvenlidir. Kurallar: docs/Etiketleme kılavuzu.md." })),
+    el("div", {},
+      el("fieldset", {}, el("legend", { text: "Sınıf" }), radyolar, oneriNotu("sinif", SINIF_ADI[x.oneri.sinif])),
+      el("div", { class: "alan" }, el("label", { for: "f-marka", text: "Mesaj hangi kurum adına konuşuyor?" }), sec, diger,
+        oneriNotu("marka", markaAdi(x.oneri.iddia_edilen_marka), x.oneri.kaynak)),
+      el("div", { class: "alan" }, el("label", { for: "f-tema", text: "Tema" }), tema, oneriNotu("tema", TEMA_ADI[x.oneri.tema] || x.oneri.tema)),
+      notAlani(k.not), dugmeler(), el("div", { class: "durum", id: "durum", role: "status" }),
+      el("p", { class: "yardim", text: "Kurum adı açıkça geçmiyorsa ya da yalnızca bozuk yazımla ima ediliyorsa (ör. “e -d. E. V. L. E. T”) yine o kurumu seç; hiç kurum yoksa “marka yok”." })));
+}
+const ALAN_ADI = { sinif: "Sınıf", iddia_edilen_marka: "Kurum", tema: "Tema" };
+const GUVEN_ADI = { yuksek: "yüksek güven", orta: "orta güven", dusuk: "düşük güven" };
+function degerAdi(alan, v) {
+  return alan === "sinif" ? (SINIF_ADI[v] || v) : alan === "tema" ? (TEMA_ADI[v] || v) : markaAdi(v);
+}
+function ajanCiz(x) {
+  const a = x.ajan;
+  if (!a) return null;
+  const itirazMi = a.durum !== "katiliyor";
+  const kutu = el("div", { class: "taslak", style: itirazMi ? "" : "background:#f0fdf4;border-color:#86efac" });
+  const baslik = a.durum === "katiliyor" ? "Yapay zekâ ön incelemesi: öneriye katılıyor"
+    : a.durum === "emin_degilim" ? "Yapay zekâ ön incelemesi: EMİN DEĞİL, dikkatle bak"
+    : "Yapay zekâ ön incelemesi: İTİRAZ";
+  kutu.append(el("strong", { style: itirazMi ? "" : "color:#166534", text: baslik }),
+    el("span", { text: `${a.guven ? ` (${GUVEN_ADI[a.guven] || a.guven})` : ""} · insan kararı değil` }));
+  const degisen = Object.entries(a.degisiklik || {});
+  if (degisen.length) {
+    const ul = el("ul", { style: "margin:6px 0 0;padding-left:20px" });
+    for (const [alan, v] of degisen) ul.append(el("li", { text: `${ALAN_ADI[alan] || alan}: ${degerAdi(alan, v)}` }));
+    kutu.append(ul);
+  }
+  if (a.gerekce) kutu.append(el("p", { style: "margin:6px 0 0", text: a.gerekce }));
+  if (degisen.length) kutu.append(el("button", { type: "button", style: "margin-top:8px;min-height:40px;padding:0 12px;border-radius:8px;border:1px solid #92400e;background:#fff;color:#92400e;font:inherit;cursor:pointer",
+    onclick: () => ajanUygula(a), text: "Bu öneriyi forma doldur (sonra sen onayla)" }));
+  return kutu;
+}
+function ajanUygula(a) {
+  const d = a.degisiklik || {};
+  if (d.sinif) { const r = document.querySelector(`input[name="sinif"][value="${CSS.escape(d.sinif)}"]`); if (r) r.checked = true; }
+  if (d.iddia_edilen_marka) { $("f-marka").value = d.iddia_edilen_marka; $("f-marka-diger").classList.add("gizli"); }
+  if (d.tema) $("f-tema").value = d.tema;
+  degisimleriIsaretle();
+  durum("Öneri forma dolduruldu; doğruysa Enter ile onayla.", false);
+}
+function degisimleriIsaretle() {
+  const x = liste()[konum];
+  if (!x || sekme !== "mesajlar") return;
+  const s = document.querySelector('input[name="sinif"]:checked')?.value;
+  const simdi = { sinif: s, marka: $("f-marka")?.value, tema: $("f-tema")?.value };
+  const o = { sinif: x.oneri.sinif, marka: x.oneri.iddia_edilen_marka, tema: x.oneri.tema };
+  for (const k of Object.keys(o)) {
+    const n = document.querySelector(`.oneri[data-oneri="${k}"]`);
+    if (n) n.classList.toggle("degisti", simdi[k] !== o[k]);
+  }
+}
+document.addEventListener("change", degisimleriIsaretle);
+const BAGLAM_ADI = { ozet: "Nereden alındı", gonderen: "Görünen gönderen", alinti: "Alıntı", tarih: "Tarih",
+  not: "Toplarken düşülen not", setin_etiketi: "Veri setinin kendi etiketi", saldiri_yolu: "Saldırı yolu", sentetik: "Sentetik" };
+const ALINTI_ADI = { tam: "birebir (tam metin)", kismi: "kısmi (şikâyetçi bir kısmını aktarmış)", yok: "yok" };
+function baglamCiz(x) {
+  const b = x.baglam || {};
+  const kutu = el("div", { class: "taslak", style: "background:#eef2ff;border-color:#c7d2fe" },
+    el("strong", { style: "color:#1e3a8a", text: `Kaynak: ${x.kaynak || "—"}${x.sentetik ? " · SENTETİK" : ""}` }));
+  const dl = el("dl", { class: "bilgi", style: "margin:8px 0 0" });
+  for (const k of ["ozet", "gonderen", "alinti", "tarih", "setin_etiketi", "saldiri_yolu", "not", "sentetik"]) {
+    if (!b[k]) continue;
+    dl.append(el("dt", { text: BAGLAM_ADI[k] }), el("dd", { text: k === "alinti" ? (ALINTI_ADI[b[k]] || b[k]) : String(b[k]) }));
+  }
+  if (b.url) {
+    let guvenli = false;
+    try { guvenli = ["https:", "http:"].includes(new URL(b.url).protocol); } catch (e) {}
+    dl.append(el("dt", { text: "Kaynak sayfası" }), el("dd", {}, guvenli
+      ? el("a", { href: b.url, target: "_blank", rel: "noopener noreferrer", text: b.url }) : b.url));
+  }
+  kutu.append(dl);
+  return kutu;
+}
+function notAlani(deger) {
+  const i = el("input", { type: "text", id: "f-not", placeholder: "İsteğe bağlı: kısa gerekçe (özellikle düzelttiysen)" });
+  i.value = deger || "";
+  return el("div", { class: "alan" }, el("label", { for: "f-not", text: "Not" }), i);
+}
+function dugmeler() {
+  return el("div", { class: "dugmeler" },
+    el("button", { type: "button", onclick: () => git(-1), text: "← Önceki" }),
+    el("button", { type: "button", class: "ana", onclick: onayla }, "Onayla ve sonraki ", el("kbd", { text: "Enter" })),
+    el("button", { type: "button", onclick: () => git(1), text: "Atla →" }));
+}
+
+function git(yon) {
+  const l = liste();
+  let i = konum + yon;
+  if ($("filtre").checked) i = ilkUygun(i, yon);
+  if (i >= 0 && i < l.length) { konum = i; ciz(); window.scrollTo({ top: 0 }); }
+}
+async function onayla() {
+  const gecen = performance.now() - gosterimZamani;
+  if (gecen < EN_AZ_BAKMA_MS) {
+    durum(`Çok hızlı: önce metni oku (${((EN_AZ_BAKMA_MS - gecen) / 1000).toFixed(1)} sn sonra onaylanabilir).`, true);
+    return;
+  }
+  const x = liste()[konum];
+  let govde;
+  const marka = markaDegeri("f-marka");
+  if (!marka) return durum("Tabanda olmayan kurumun adını yaz.", true);
+  if (sekme === "sayfalar") {
+    govde = { tur: "sayfa", id: x.id, page_brand: marka,
+      istenen_veriler: [...document.querySelectorAll('input[name="veri"]:checked')].map((c) => c.value), not: $("f-not").value };
+  } else {
+    const s = document.querySelector('input[name="sinif"]:checked');
+    if (!s) return durum("Bir sınıf seç.", true);
+    govde = { tur: "mesaj", id: x.id, sinif: s.value, iddia_edilen_marka: marka, tema: $("f-tema").value, not: $("f-not").value };
+  }
+  try {
+    const r = await fetch("/api/karar", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(govde) });
+    const j = await r.json();
+    if (!r.ok) return durum(`Kaydedilemedi: ${j.hata}`, true);
+    const eskiId = x.id;
+    const q = await (await fetch("/api/kuyruk")).json();
+    veri = q;
+    const yeniKonum = liste().findIndex((y) => y.id === eskiId);
+    konum = yeniKonum < 0 ? konum : yeniKonum;
+    const sonraki = $("filtre").checked ? ilkUygun(konum + 1, 1) : konum + 1;
+    konum = sonraki >= 0 && sonraki < liste().length ? sonraki : ilkUygun(0, 1);
+    ciz();
+    window.scrollTo({ top: 0 });
+  } catch (e) { durum("Sunucuya ulaşılamadı. Terminal açık mı?", true); }
+}
+function durum(metin, hata) { const d = $("durum"); if (d) { d.textContent = metin; d.className = hata ? "durum hata" : "durum"; } }
+
+document.addEventListener("keydown", (e) => {
+  const t = e.target;
+  if (e.key === "Enter" && !e.repeat && !e.isComposing && t.tagName !== "BUTTON" && t.tagName !== "TEXTAREA" && !e.shiftKey) {
+    e.preventDefault(); onayla();
+  }
+});
+for (const s of ["sayfalar", "mesajlar"]) $(`sekme-${s}`).addEventListener("click", () => { sekme = s; konum = ilkUygun(0, 1); ciz(); });
+$("filtre").addEventListener("change", () => { if ($("filtre").checked && liste()[konum]?.karar) konum = ilkUygun(konum, 1); ciz(); });
+yukle();
+</script>
+</body>
+</html>

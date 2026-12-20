@@ -35,6 +35,7 @@ KOK = Path(__file__).resolve().parent.parent
 DB = KOK / "data" / "sgb.sqlite"
 TASLAK = KOK / "data" / "etiketler" / "sayfa_taslak.jsonl"
 ONAYLI = KOK / "data" / "etiketler" / "sayfa_onayli.jsonl"
+MESAJ_ONAYLI = KOK / "data" / "etiketler" / "mesaj_onayli.jsonl"   # dataset/onay.py yazar
 CIKTI = KOK / "data" / "dataset" / "ucluler.jsonl"
 MESRU_CIKTI = KOK / "data" / "dataset" / "mesru_ucluler.jsonl"
 TEMA_CIKTI = KOK / "data" / "dataset" / "tema_ucluler.jsonl"
@@ -75,8 +76,38 @@ def sayfa_etiketleri() -> dict[str, dict]:
     return etiketler
 
 
+def _jsonl_son(yol: Path, anahtar: str) -> dict[str, dict]:
+    """Ekleme sırasıyla yazılmış karar dosyası: her anahtar için SON karar geçerlidir."""
+    kararlar: dict[str, dict] = {}
+    if yol.exists():
+        for s in yol.read_text(encoding="utf-8").splitlines():
+            if s.strip():
+                e = json.loads(s)
+                kararlar[e[anahtar]] = e
+    return kararlar
+
+
+def mesaj_onaylari(yol: Path = MESAJ_ONAYLI) -> dict[str, dict]:
+    return _jsonl_son(yol, "mesaj_id")
+
+
+def insan_etiketi_uygula(mesajlar: list[dict], onaylar: dict[str, dict]) -> list[dict]:
+    """İnsan kararı olan mesajların kopyasına `insan` alanını ekler; sınıfı insanınkiyle değiştirir.
+    mesajlar.jsonl'a dokunulmaz (o dosya toplama kaydıdır); karar dosyası ayrı durur."""
+    sonuc = []
+    for m in mesajlar:
+        o = onaylar.get(m["mesaj_id"])
+        if o:
+            m = {**m, "insan": o, "sinif": o.get("sinif") or m.get("sinif", "oltalama")}
+        sonuc.append(m)
+    return sonuc
+
+
 def iddia_edilen_marka(m: dict) -> tuple[str | None, str]:
-    """(marka, kaynağı): veri setinin kendi etiketi > metin modülü > görünen gönderen adı."""
+    """(marka, kaynağı): insan kararı > veri setinin kendi etiketi > metin modülü > görünen gönderen adı."""
+    if m.get("insan") and "iddia_edilen_marka" in m["insan"]:
+        marka = m["insan"]["iddia_edilen_marka"]
+        return (None if marka in (None, "", "yok") else marka), "insan"
     if (m.get("etiket") or {}).get("iddia_edilen_marka"):
         return m["etiket"]["iddia_edilen_marka"], m["etiket"].get("etiket_kaynagi", "etiket")
     if m["oneri"].get("iddia_edilen_marka"):
@@ -112,7 +143,9 @@ C_TEMA_HARIC: dict[str, str] = {
 
 
 def mesaj_temasi(m: dict) -> tuple[str | None, str]:
-    """Mesajın İÇERİĞİNDEN tema (markadan türetilmez). (tema, kaynağı)"""
+    """Mesajın İÇERİĞİNDEN tema (markadan türetilmez). (tema, kaynağı). İnsan kararı önce gelir."""
+    if (m.get("insan") or {}).get("tema"):
+        return m["insan"]["tema"], "insan"
     ma = metin.analiz_et(m["metin"])
     if ma.tema_kanitlari:
         return ma.tema, "metin_sozlugu"
@@ -168,6 +201,15 @@ class Sayfalar:
                 return marka, e.get("etiketleyen", "etiket")
         return self.analiz[r["yakalama_id"]].sayfa_markasi, "sayfa_modulu"
 
+    def istenen(self, r: dict) -> list[str]:
+        e = self.etiketler.get(r["yakalama_id"])
+        if e and e.get("etiketleyen") == "insan" and "istenen_veriler" in e:
+            return list(e["istenen_veriler"])
+        return self.analiz[r["yakalama_id"]].istenen_veriler
+
+    def insan_onayli(self, r: dict) -> bool:
+        return (self.etiketler.get(r["yakalama_id"]) or {}).get("etiketleyen") == "insan"
+
     def ayni_marka(self, marka: str) -> dict | None:
         """C düzeyi: aynı markayı taklit eden canlı sayfa; en çok veri isteyen önce (deterministik)."""
         adaylar = [r for r in self.satirlar if r["yakalama_id"] in self.analiz and self.marka(r)[0] == marka]
@@ -218,7 +260,7 @@ def uclu(no: int, m: dict, r: dict, duzey: str, url_kaynak: str, mesaj_url: str 
         "match_level": duzey,
         "synthetic": m["sentetik"],
         "message": {"mesaj_id": m["mesaj_id"], "text": m["metin"], "claimed_brand": iddia,
-                    "claimed_brand_kaynagi": iddia_kaynak, "theme": m["oneri"].get("tema"),
+                    "claimed_brand_kaynagi": iddia_kaynak, "theme": mesaj_teması_etiketi(m),
                     "source_type": m["kaynak_turu"], "channel": m["kanal"], "sender_type": m["gonderen_turu"],
                     "collected_month": m["toplama_ayi"], "maskeler": m["maskeler"]},
         "url": {"value": adres, "kaynak": url_kaynak, "domain": ua.kayitli_alan, "host": ua.host,
@@ -229,7 +271,7 @@ def uclu(no: int, m: dict, r: dict, duzey: str, url_kaynak: str, mesaj_url: str 
                  "sha256_screenshot": r["sha256_shot"], "sha256_html": r["sha256_html"],
                  "sha256_info": r["sha256_info"], "butunluk_ok": bool(r["butunluk_ok"]),
                  "page_brand": sayfa_markasi, "page_brand_kaynagi": sayfa_marka_kaynak,
-                 "has_login_form": sa.has_login_form, "istenen_veriler": sa.istenen_veriler,
+                 "has_login_form": sa.has_login_form, "istenen_veriler": sayfalar.istenen(r),
                  "baslik": sa.baslik},
         "analiz": {"metin": {"iddia_edilen_marka": ma.iddia_edilen_marka, "tema": ma.tema,
                              "sinyaller": ma.sinyaller, "gizleme": ma.gizleme},
@@ -241,8 +283,18 @@ def uclu(no: int, m: dict, r: dict, duzey: str, url_kaynak: str, mesaj_url: str 
         "c_eslesme": c_bilgi,
         "labels": {"is_phishing": True, "is_phishing_kaynagi": "sgb_listesi",
                    "contradictions": celiskiler(iddia, ua, sayfa_markasi),
-                   "etiketleyen": "otomatik_oneri", "insan_onayi": False},
+                   **onay_alani(bool(m.get("insan")) and sayfalar.insan_onayli(r))},
     }
+
+
+def mesaj_teması_etiketi(m: dict) -> str | None:
+    return (m.get("insan") or {}).get("tema") or m["oneri"].get("tema")
+
+
+def onay_alani(onayli: bool) -> dict:
+    """Üçlü insan onaylı = mesajı VE (varsa) sayfası insan tarafından onaylandı. Çelişkiler bu onaylı
+    parçalardan hesaplandığı için ayrıca onaylanmaz."""
+    return {"etiketleyen": "insan" if onayli else "otomatik_oneri", "insan_onayi": onayli}
 
 
 def olustur(mesajlar: list[dict], db: sqlite3.Connection, etiketler: dict[str, dict],
@@ -310,7 +362,9 @@ def c_tema_uclusu(m: dict, sayfalar: Sayfalar, db: sqlite3.Connection, no: int) 
     if m["mesaj_id"] in C_TEMA_HARIC or iddia_edilen_marka(m)[0] or not (m["urller"] or "<url>" in m["metin"].lower()):
         return None
     mt, mt_kaynak = mesaj_temasi(m)
-    if mt_kaynak != "metin_sozlugu" or mt in C_TEMA_DISI:
+    # Tema metin sözlüğünden ya da insan kararından gelmeli (insan onayı sözlük kanıtından zayıf değil);
+    # IMC25'in kaba scam_type alanı markasız eşleşme için yetmez.
+    if mt_kaynak not in ("metin_sozlugu", "insan") or mt in C_TEMA_DISI:
         return None
     marka = sayfalar.tema_markasi(mt)
     if not marka or not (r := sayfalar.ayni_marka(marka)):
@@ -329,7 +383,8 @@ SELECT * FROM resmi_yakalama r WHERE r.canli_mi = 1 AND r.yakalama_id = (
 """
 
 
-def mesru_ucluler(mesajlar: list[dict], db: sqlite3.Connection) -> tuple[list[dict], Counter]:
+def mesru_ucluler(mesajlar: list[dict], db: sqlite3.Connection,
+                  etiketler: dict[str, dict] | None = None) -> tuple[list[dict], Counter]:
     """Düzey M (K5): meşru mesaj + kendi bağlantısı + o alan adının bugünkü ana sayfası (crawler/resmi_yakala.py).
     Bağlantının yolu maskeli olduğundan sayfa mesajın gösterdiği sayfa değildir; bu ayrı raporlanır. Sayfa
     yakalanamadıysa (kısaltıcı, hata) üçlü yine kurulur, `page.is_live: false`: çelişki skoru sayfa ilişkilerini
@@ -356,12 +411,20 @@ def mesru_ucluler(mesajlar: list[dict], db: sqlite3.Connection) -> tuple[list[di
         ua = url.analiz_et(adres)
         sa = sayfa.analiz_et(KOK / r["klasor"]) if r else None
         sayac["sayfali" if r else "sayfasiz"] += 1
+        e = (etiketler or {}).get(r["yakalama_id"]) if r else None
+        sayfa_insan = bool(e and e.get("etiketleyen") == "insan")
+        s_marka, s_kaynak = (sa.sayfa_markasi, "sayfa_modulu") if sa else (None, None)
+        if sayfa_insan and "page_brand" in e:
+            s_marka = None if e["page_brand"] in (None, "", "yok") else e["page_brand"]
+            s_kaynak = "insan"
+        s_istenen = list(e["istenen_veriler"]) if sayfa_insan and "istenen_veriler" in e else (
+            sa.istenen_veriler if sa else [])
         ucluler.append({
             "id": f"tr-m{len(ucluler) + 1:04d}",
             "match_level": "M",
             "synthetic": False,
             "message": {"mesaj_id": m["mesaj_id"], "text": m["metin"], "claimed_brand": iddia,
-                        "claimed_brand_kaynagi": iddia_kaynak, "theme": m["oneri"].get("tema"),
+                        "claimed_brand_kaynagi": iddia_kaynak, "theme": mesaj_teması_etiketi(m),
                         "source_type": m["kaynak_turu"], "channel": m["kanal"], "sender_type": m["gonderen_turu"],
                         "collected_month": m["toplama_ayi"], "maskeler": m["maskeler"]},
             "url": {"value": adres, "kaynak": "mesaj", "domain": ua.kayitli_alan, "host": ua.host,
@@ -370,8 +433,8 @@ def mesru_ucluler(mesajlar: list[dict], db: sqlite3.Connection) -> tuple[list[di
                       "screenshot": f"{r['klasor']}/shot.png", "html": f"{r['klasor']}/html.txt",
                       "sha256_screenshot": r["sha256_shot"], "sha256_html": r["sha256_html"],
                       "sha256_info": r["sha256_info"], "butunluk_ok": bool(r["butunluk_ok"]),
-                      "page_brand": sa.sayfa_markasi, "page_brand_kaynagi": "sayfa_modulu",
-                      "has_login_form": sa.has_login_form, "istenen_veriler": sa.istenen_veriler,
+                      "page_brand": s_marka, "page_brand_kaynagi": s_kaynak,
+                      "has_login_form": sa.has_login_form, "istenen_veriler": s_istenen,
                       "baslik": sa.baslik, "kapsam": "alan_adinin_ana_sayfasi"}
                      if r else {"is_live": False, "page_brand": None, "istenen_veriler": [], "html": None}),
             "analiz": {"metin": {"iddia_edilen_marka": ma.iddia_edilen_marka, "tema": ma.tema,
@@ -382,20 +445,21 @@ def mesru_ucluler(mesajlar: list[dict], db: sqlite3.Connection) -> tuple[list[di
                                   "tema": sa.tema} if sa else None)},
             "c_eslesme": None,
             "labels": {"is_phishing": False, "is_phishing_kaynagi": "mesaj_sinif_etiketi",
-                       "contradictions": [], "etiketleyen": "otomatik_oneri", "insan_onayi": False},
+                       "contradictions": [], **onay_alani(bool(m.get("insan")) and (sayfa_insan or not r))},
         })
     return ucluler, sayac
 
 
 def main() -> None:
     db = sqlite3.connect(DB)
-    mesajlar = kayitlari_oku(MESAJLAR)
+    mesajlar = insan_etiketi_uygula(kayitlari_oku(MESAJLAR), mesaj_onaylari())
+    etiketler = sayfa_etiketleri()
     tema: list[dict] = []
-    ucluler, sayac = olustur(mesajlar, db, sayfa_etiketleri(), tema_cikti=tema)
+    ucluler, sayac = olustur(mesajlar, db, etiketler, tema_cikti=tema)
     CIKTI.parent.mkdir(parents=True, exist_ok=True)
     TEMA_CIKTI.write_text("".join(json.dumps(u, ensure_ascii=False) + "\n" for u in tema), encoding="utf-8")
     CIKTI.write_text("".join(json.dumps(u, ensure_ascii=False) + "\n" for u in ucluler), encoding="utf-8")
-    mesru, msayac = mesru_ucluler(mesajlar, db)
+    mesru, msayac = mesru_ucluler(mesajlar, db, etiketler)
     MESRU_CIKTI.write_text("".join(json.dumps(u, ensure_ascii=False) + "\n" for u in mesru), encoding="utf-8")
     print(f"{len(mesru)} meşru üçlü (M) -> {MESRU_CIKTI.relative_to(KOK)}  {dict(sorted(msayac.items()))}")
     print(f"{len(ucluler)} üçlü -> {CIKTI.relative_to(KOK)}")
@@ -404,6 +468,8 @@ def main() -> None:
     print("  düzey/tür:", dict(sorted(sayac.items())))
     print("  çelişki önerileri:", Counter(c for u in ucluler for c in u["labels"]["contradictions"]).most_common())
     print("  sayfa markası kaynağı:", Counter(u["page"]["page_brand_kaynagi"] for u in ucluler).most_common())
+    hepsi = ucluler + tema + mesru
+    print("  insan onaylı üçlü:", sum(u["labels"]["insan_onayi"] for u in hepsi), "/", len(hepsi))
     print("  bütünlük doğrulanmış sayfa:", sum(u["page"]["butunluk_ok"] for u in ucluler), "/", len(ucluler))
 
 

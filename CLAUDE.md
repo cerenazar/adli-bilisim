@@ -206,6 +206,7 @@ uv run python -m messages.metin_aktar              # açık kaynak SMS alıntıl
 uv run python -m messages.ekle --onerileri-yenile   # marka tabanı değişince mesajların otomatik marka/tema önerisini yenile
 uv run python -m messages.sentetik                 # sentetik mesajlar (v1+v2; aynı sayfa için olanı atlar)
 uv run python -m dataset.olustur                   # üçlüleri üret
+uv run python -m dataset.onay                      # etiketlerin insan onayı (yerel sayfa, 127.0.0.1:8765); sonra olustur
 uv run python -m eval.kaynak_kestirmesi            # K9: sınıf, kaynaktan/biçimden kestirilebiliyor mu
 uv run python -m eval.kampanya_gruplari            # yakın kopya kampanya grupları, sınıf karışması
 uv run python -m eval.altyapi_ozeti                # günlük toplama kanıtı (H1)
@@ -238,6 +239,9 @@ yakalama); günlük `data/logs/<gün>.log`. Lint/biçimlendirici tanımlı deği
   (şema `dataset/sema.md`). Markasız ama bağlantılı ve temalı gerçek mesajlar aynı temadaki sayfayla `C_tema`
   düzeyinde ayrı dosyaya (`tema_ucluler.jsonl`) yazılır; başarımı ayrı raporlanır. Mesajın `oneri` alanı eklendiği
   andaki metin modülüyle hesaplanır: `brands/markalar.yaml` değişince `--onerileri-yenile` çalıştırılmalı.
+- **İnsan onayı:** `dataset/onay.py` parça parça onaylatır (sayfa: marka + istenen veri; mesaj: sınıf + marka + tema) ve
+  kararları `data/etiketler/sayfa_onayli.jsonl` / `mesaj_onayli.jsonl`'a EKLER (son karar geçerli, önerisiyle birlikte).
+  `olustur` insan kararını önerinin önüne koyar; mesajı ve sayfası onaylı üçlü `insan_onayi: true` olur.
 - **Henüz yok:** `scoring/` (çelişki skoru, H3) ve `report/` (PDF rapor, H4).
 - Ölçüm sonuçları `eval/sonuclar/` altında ve git'e girer; ham veri (`data/`, `messages/raw/`) girmez.
 
