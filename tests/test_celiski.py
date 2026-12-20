@@ -102,3 +102,18 @@ def test_url_sayfa_yonlendirmeden_sonraki_alana_bakar():
               "yonlendirme_zinciri": ["https://ptt-kargo.xyz/a", "https://ptt-odeme.top/"]}
     s2 = c.skorla(uclu(), bilgi2)
     assert durum(s2, "url_sayfa") == c.CELISIR and durum(s2, "yonlendirme") == c.CELISIR
+
+
+def test_ilgi_eki_unlu_uyumu_kisaltma_ve_istisnalar():
+    beklenen = {"Yurtiçi Kargo": "Yurtiçi Kargo'nun", "PTT": "PTT'nin", "Sosyal Güvenlik Kurumu": "Sosyal Güvenlik Kurumu'nun",
+                "Garanti BBVA": "Garanti BBVA'nın", "Türk Telekom": "Türk Telekom'un", "HGS (Hızlı Geçiş Sistemi)": "HGS'nin",
+                "Karayolları Genel Müdürlüğü": "Karayolları Genel Müdürlüğü'nün", "TÜVTÜRK": "TÜVTÜRK'ün",
+                "UYAP (Adalet Bakanlığı)": "UYAP'ın", "A101": "A101'in", "sahibinden.com": "sahibinden.com'un",
+                "Binance": "Binance'in", "e-Devlet Kapısı": "e-Devlet Kapısı'nın"}
+    for ad, ek in beklenen.items():
+        assert c.ilgi_eki(ad) == ek
+
+
+def test_gerekcede_veri_adlari_okunur():
+    assert c._liste({"son_kullanma", "cvv", "kart"}, c.VERI_ADI, c.HASSAS) == "kart numarası, CVV ve son kullanma tarihi"
+    assert c._liste({"iban"}, c.VERI_ADI, c.HASSAS) == "IBAN"

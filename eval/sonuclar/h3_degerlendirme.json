@@ -488,7 +488,7 @@
         "mesaj_id": "M0128",
         "host": "dijital.li",
         "gerekceler": [
-          "Mesaj Turkcell adına konuşuyor; dijital.li, Turkcell'nın marka tabanındaki resmî alanlarından biri değil."
+          "Mesaj Turkcell adına konuşuyor; dijital.li, Turkcell'in marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -496,7 +496,7 @@
         "mesaj_id": "M0130",
         "host": "dijital.li",
         "gerekceler": [
-          "Mesaj Turkcell adına konuşuyor; dijital.li, Turkcell'nın marka tabanındaki resmî alanlarından biri değil."
+          "Mesaj Turkcell adına konuşuyor; dijital.li, Turkcell'in marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -504,7 +504,7 @@
         "mesaj_id": "M0133",
         "host": "arabam.com",
         "gerekceler": [
-          "Sayfa sahibinden.com görünümünde ama www.arabam.com sahibinden.com'nın marka tabanındaki resmî alanlarından biri değil."
+          "Sayfa sahibinden.com görünümünde ama www.arabam.com sahibinden.com'un marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -512,7 +512,7 @@
         "mesaj_id": "M0135",
         "host": "www.findeks.com",
         "gerekceler": [
-          "Sayfa cvv istiyor ama mesajda ödeme, iade ya da ödül sözü yok; mesajın söylediği iş bu veriyi gerektirmiyor."
+          "Sayfa CVV istiyor ama mesajda ödeme, iade ya da ödül sözü yok; mesajın söylediği iş bu veriyi gerektirmiyor."
         ]
       },
       {
@@ -520,7 +520,7 @@
         "mesaj_id": "M0147",
         "host": "arabam.com",
         "gerekceler": [
-          "Sayfa sahibinden.com görünümünde ama www.arabam.com sahibinden.com'nın marka tabanındaki resmî alanlarından biri değil."
+          "Sayfa sahibinden.com görünümünde ama www.arabam.com sahibinden.com'un marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -544,7 +544,7 @@
         "mesaj_id": "M0183",
         "host": "www.akyatirim.com.tr",
         "gerekceler": [
-          "Sayfa Akbank görünümünde ama www.akyatirim.com.tr Akbank'nın marka tabanındaki resmî alanlarından biri değil."
+          "Sayfa Akbank görünümünde ama www.akyatirim.com.tr Akbank'ın marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -560,9 +560,9 @@
         "mesaj_id": "M0253",
         "host": "www.akyatirim.com.tr",
         "gerekceler": [
-          "Mesaj WhatsApp adına konuşuyor; www.akyatirim.com.tr, WhatsApp'nın marka tabanındaki resmî alanlarından biri değil.",
+          "Mesaj WhatsApp adına konuşuyor; www.akyatirim.com.tr, WhatsApp'ın marka tabanındaki resmî alanlarından biri değil.",
           "Mesaj WhatsApp adına konuşuyor ama sayfa Akbank görünümünde.",
-          "Sayfa Akbank görünümünde ama www.akyatirim.com.tr Akbank'nın marka tabanındaki resmî alanlarından biri değil."
+          "Sayfa Akbank görünümünde ama www.akyatirim.com.tr Akbank'ın marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -578,7 +578,7 @@
         "mesaj_id": "M0283",
         "host": "turkcell.li",
         "gerekceler": [
-          "Mesaj Turkcell adına konuşuyor; alan adı Turkcell adını taklit ediyor ama Turkcell'nın resmî alanı değil."
+          "Mesaj Turkcell adına konuşuyor; alan adı Turkcell adını taklit ediyor ama Turkcell'in resmî alanı değil."
         ]
       },
       {
@@ -586,7 +586,7 @@
         "mesaj_id": "M0293",
         "host": "mylifebox.com",
         "gerekceler": [
-          "Sayfa Turkcell görünümünde ama mylifebox.com Turkcell'nın marka tabanındaki resmî alanlarından biri değil."
+          "Sayfa Turkcell görünümünde ama mylifebox.com Turkcell'in marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -594,7 +594,7 @@
         "mesaj_id": "M0302",
         "host": "dijital.li",
         "gerekceler": [
-          "Mesaj Turkcell adına konuşuyor; dijital.li, Turkcell'nın marka tabanındaki resmî alanlarından biri değil."
+          "Mesaj Turkcell adına konuşuyor; dijital.li, Turkcell'in marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -602,7 +602,7 @@
         "mesaj_id": "M0303",
         "host": "yedas.com",
         "gerekceler": [
-          "Sayfa Yeşilırmak Elektrik (Çalık Enerji) görünümünde ama yedas.com Yeşilırmak Elektrik (Çalık Enerji)'nın marka tabanındaki resmî alanlarından biri değil."
+          "Sayfa Yeşilırmak Elektrik (Çalık Enerji) görünümünde ama yedas.com Yeşilırmak Elektrik'in marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -610,8 +610,8 @@
         "mesaj_id": "M0306",
         "host": "yepas.com",
         "gerekceler": [
-          "Mesaj Yeşilırmak Elektrik (Çalık Enerji) adına konuşuyor; alan adı Yeşilırmak Elektrik (Çalık Enerji) adını taklit ediyor ama Yeşilırmak Elektrik (Çalık Enerji)'nın resmî alanı değil.",
-          "Sayfa Yeşilırmak Elektrik (Çalık Enerji) görünümünde ama yepas.com Yeşilırmak Elektrik (Çalık Enerji)'nın marka tabanındaki resmî alanlarından biri değil."
+          "Mesaj Yeşilırmak Elektrik (Çalık Enerji) adına konuşuyor; alan adı Yeşilırmak Elektrik (Çalık Enerji) adını taklit ediyor ama Yeşilırmak Elektrik'in resmî alanı değil.",
+          "Sayfa Yeşilırmak Elektrik (Çalık Enerji) görünümünde ama yepas.com Yeşilırmak Elektrik'in marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -628,7 +628,7 @@
         "mesaj_id": "M0343",
         "host": "igs.otoyolas.com.tr",
         "gerekceler": [
-          "Sayfa HGS (Hızlı Geçiş Sistemi) görünümünde ama isletme.otoyolas.com.tr HGS (Hızlı Geçiş Sistemi)'nın marka tabanındaki resmî alanlarından biri değil."
+          "Sayfa HGS (Hızlı Geçiş Sistemi) görünümünde ama isletme.otoyolas.com.tr HGS'nin marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -645,7 +645,7 @@
         "mesaj_id": "M0444",
         "host": "turkcell.li",
         "gerekceler": [
-          "Mesaj Turkcell adına konuşuyor; alan adı Turkcell adını taklit ediyor ama Turkcell'nın resmî alanı değil."
+          "Mesaj Turkcell adına konuşuyor; alan adı Turkcell adını taklit ediyor ama Turkcell'in resmî alanı değil."
         ]
       },
       {
@@ -653,7 +653,7 @@
         "mesaj_id": "M0445",
         "host": "yedas.com",
         "gerekceler": [
-          "Sayfa Yeşilırmak Elektrik (Çalık Enerji) görünümünde ama yedas.com Yeşilırmak Elektrik (Çalık Enerji)'nın marka tabanındaki resmî alanlarından biri değil."
+          "Sayfa Yeşilırmak Elektrik (Çalık Enerji) görünümünde ama yedas.com Yeşilırmak Elektrik'in marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -661,7 +661,7 @@
         "mesaj_id": "M0470",
         "host": "igs.otoyolas.com.tr",
         "gerekceler": [
-          "Sayfa HGS (Hızlı Geçiş Sistemi) görünümünde ama isletme.otoyolas.com.tr HGS (Hızlı Geçiş Sistemi)'nın marka tabanındaki resmî alanlarından biri değil."
+          "Sayfa HGS (Hızlı Geçiş Sistemi) görünümünde ama isletme.otoyolas.com.tr HGS'nin marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -669,7 +669,7 @@
         "mesaj_id": "M0483",
         "host": "qnb.mn",
         "gerekceler": [
-          "Mesaj QNB Türkiye adına konuşuyor; alan adı QNB Türkiye adını taklit ediyor ama QNB Türkiye'nın resmî alanı değil."
+          "Mesaj QNB Türkiye adına konuşuyor; alan adı QNB Türkiye adını taklit ediyor ama QNB Türkiye'nin resmî alanı değil."
         ]
       },
       {
@@ -677,7 +677,7 @@
         "mesaj_id": "M0520",
         "host": "dijital.li",
         "gerekceler": [
-          "Mesaj Turkcell adına konuşuyor; dijital.li, Turkcell'nın marka tabanındaki resmî alanlarından biri değil."
+          "Mesaj Turkcell adına konuşuyor; dijital.li, Turkcell'in marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -686,7 +686,7 @@
         "host": "www.garantibbvayatirim.com.tr",
         "gerekceler": [
           "Sayfa Garanti BBVA görünümünde ama www.garantibbvayatirim.com.tr Garanti BBVA'nın marka tabanındaki resmî alanlarından biri değil.",
-          "Sayfa cvv istiyor ama mesajda ödeme, iade ya da ödül sözü yok; mesajın söylediği iş bu veriyi gerektirmiyor."
+          "Sayfa CVV istiyor ama mesajda ödeme, iade ya da ödül sözü yok; mesajın söylediği iş bu veriyi gerektirmiyor."
         ]
       }
     ]
@@ -1163,7 +1163,7 @@
         "mesaj_id": "M0128",
         "host": "dijital.li",
         "gerekceler": [
-          "Mesaj Turkcell adına konuşuyor; dijital.li, Turkcell'nın marka tabanındaki resmî alanlarından biri değil."
+          "Mesaj Turkcell adına konuşuyor; dijital.li, Turkcell'in marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -1171,7 +1171,7 @@
         "mesaj_id": "M0130",
         "host": "dijital.li",
         "gerekceler": [
-          "Mesaj Turkcell adına konuşuyor; dijital.li, Turkcell'nın marka tabanındaki resmî alanlarından biri değil."
+          "Mesaj Turkcell adına konuşuyor; dijital.li, Turkcell'in marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -1179,7 +1179,7 @@
         "mesaj_id": "M0133",
         "host": "arabam.com",
         "gerekceler": [
-          "Sayfa sahibinden.com görünümünde ama www.arabam.com sahibinden.com'nın marka tabanındaki resmî alanlarından biri değil."
+          "Sayfa sahibinden.com görünümünde ama www.arabam.com sahibinden.com'un marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -1187,7 +1187,7 @@
         "mesaj_id": "M0135",
         "host": "www.findeks.com",
         "gerekceler": [
-          "Sayfa cvv istiyor ama mesajda ödeme, iade ya da ödül sözü yok; mesajın söylediği iş bu veriyi gerektirmiyor."
+          "Sayfa CVV istiyor ama mesajda ödeme, iade ya da ödül sözü yok; mesajın söylediği iş bu veriyi gerektirmiyor."
         ]
       },
       {
@@ -1195,7 +1195,7 @@
         "mesaj_id": "M0147",
         "host": "arabam.com",
         "gerekceler": [
-          "Sayfa sahibinden.com görünümünde ama www.arabam.com sahibinden.com'nın marka tabanındaki resmî alanlarından biri değil."
+          "Sayfa sahibinden.com görünümünde ama www.arabam.com sahibinden.com'un marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -1219,7 +1219,7 @@
         "mesaj_id": "M0183",
         "host": "www.akyatirim.com.tr",
         "gerekceler": [
-          "Sayfa Akbank görünümünde ama www.akyatirim.com.tr Akbank'nın marka tabanındaki resmî alanlarından biri değil."
+          "Sayfa Akbank görünümünde ama www.akyatirim.com.tr Akbank'ın marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -1235,9 +1235,9 @@
         "mesaj_id": "M0253",
         "host": "www.akyatirim.com.tr",
         "gerekceler": [
-          "Mesaj WhatsApp adına konuşuyor; www.akyatirim.com.tr, WhatsApp'nın marka tabanındaki resmî alanlarından biri değil.",
+          "Mesaj WhatsApp adına konuşuyor; www.akyatirim.com.tr, WhatsApp'ın marka tabanındaki resmî alanlarından biri değil.",
           "Mesaj WhatsApp adına konuşuyor ama sayfa Akbank görünümünde.",
-          "Sayfa Akbank görünümünde ama www.akyatirim.com.tr Akbank'nın marka tabanındaki resmî alanlarından biri değil."
+          "Sayfa Akbank görünümünde ama www.akyatirim.com.tr Akbank'ın marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -1253,7 +1253,7 @@
         "mesaj_id": "M0283",
         "host": "turkcell.li",
         "gerekceler": [
-          "Mesaj Turkcell adına konuşuyor; alan adı Turkcell adını taklit ediyor ama Turkcell'nın resmî alanı değil."
+          "Mesaj Turkcell adına konuşuyor; alan adı Turkcell adını taklit ediyor ama Turkcell'in resmî alanı değil."
         ]
       },
       {
@@ -1261,7 +1261,7 @@
         "mesaj_id": "M0293",
         "host": "mylifebox.com",
         "gerekceler": [
-          "Sayfa Turkcell görünümünde ama mylifebox.com Turkcell'nın marka tabanındaki resmî alanlarından biri değil."
+          "Sayfa Turkcell görünümünde ama mylifebox.com Turkcell'in marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -1269,7 +1269,7 @@
         "mesaj_id": "M0302",
         "host": "dijital.li",
         "gerekceler": [
-          "Mesaj Turkcell adına konuşuyor; dijital.li, Turkcell'nın marka tabanındaki resmî alanlarından biri değil."
+          "Mesaj Turkcell adına konuşuyor; dijital.li, Turkcell'in marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -1277,7 +1277,7 @@
         "mesaj_id": "M0303",
         "host": "yedas.com",
         "gerekceler": [
-          "Sayfa Yeşilırmak Elektrik (Çalık Enerji) görünümünde ama yedas.com Yeşilırmak Elektrik (Çalık Enerji)'nın marka tabanındaki resmî alanlarından biri değil."
+          "Sayfa Yeşilırmak Elektrik (Çalık Enerji) görünümünde ama yedas.com Yeşilırmak Elektrik'in marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -1285,8 +1285,8 @@
         "mesaj_id": "M0306",
         "host": "yepas.com",
         "gerekceler": [
-          "Mesaj Yeşilırmak Elektrik (Çalık Enerji) adına konuşuyor; alan adı Yeşilırmak Elektrik (Çalık Enerji) adını taklit ediyor ama Yeşilırmak Elektrik (Çalık Enerji)'nın resmî alanı değil.",
-          "Sayfa Yeşilırmak Elektrik (Çalık Enerji) görünümünde ama yepas.com Yeşilırmak Elektrik (Çalık Enerji)'nın marka tabanındaki resmî alanlarından biri değil."
+          "Mesaj Yeşilırmak Elektrik (Çalık Enerji) adına konuşuyor; alan adı Yeşilırmak Elektrik (Çalık Enerji) adını taklit ediyor ama Yeşilırmak Elektrik'in resmî alanı değil.",
+          "Sayfa Yeşilırmak Elektrik (Çalık Enerji) görünümünde ama yepas.com Yeşilırmak Elektrik'in marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -1303,7 +1303,7 @@
         "mesaj_id": "M0343",
         "host": "igs.otoyolas.com.tr",
         "gerekceler": [
-          "Sayfa HGS (Hızlı Geçiş Sistemi) görünümünde ama isletme.otoyolas.com.tr HGS (Hızlı Geçiş Sistemi)'nın marka tabanındaki resmî alanlarından biri değil."
+          "Sayfa HGS (Hızlı Geçiş Sistemi) görünümünde ama isletme.otoyolas.com.tr HGS'nin marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -1320,7 +1320,7 @@
         "mesaj_id": "M0444",
         "host": "turkcell.li",
         "gerekceler": [
-          "Mesaj Turkcell adına konuşuyor; alan adı Turkcell adını taklit ediyor ama Turkcell'nın resmî alanı değil."
+          "Mesaj Turkcell adına konuşuyor; alan adı Turkcell adını taklit ediyor ama Turkcell'in resmî alanı değil."
         ]
       },
       {
@@ -1328,7 +1328,7 @@
         "mesaj_id": "M0445",
         "host": "yedas.com",
         "gerekceler": [
-          "Sayfa Yeşilırmak Elektrik (Çalık Enerji) görünümünde ama yedas.com Yeşilırmak Elektrik (Çalık Enerji)'nın marka tabanındaki resmî alanlarından biri değil."
+          "Sayfa Yeşilırmak Elektrik (Çalık Enerji) görünümünde ama yedas.com Yeşilırmak Elektrik'in marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -1336,7 +1336,7 @@
         "mesaj_id": "M0470",
         "host": "igs.otoyolas.com.tr",
         "gerekceler": [
-          "Sayfa HGS (Hızlı Geçiş Sistemi) görünümünde ama isletme.otoyolas.com.tr HGS (Hızlı Geçiş Sistemi)'nın marka tabanındaki resmî alanlarından biri değil."
+          "Sayfa HGS (Hızlı Geçiş Sistemi) görünümünde ama isletme.otoyolas.com.tr HGS'nin marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -1344,7 +1344,7 @@
         "mesaj_id": "M0483",
         "host": "qnb.mn",
         "gerekceler": [
-          "Mesaj QNB Türkiye adına konuşuyor; alan adı QNB Türkiye adını taklit ediyor ama QNB Türkiye'nın resmî alanı değil."
+          "Mesaj QNB Türkiye adına konuşuyor; alan adı QNB Türkiye adını taklit ediyor ama QNB Türkiye'nin resmî alanı değil."
         ]
       },
       {
@@ -1352,7 +1352,7 @@
         "mesaj_id": "M0520",
         "host": "dijital.li",
         "gerekceler": [
-          "Mesaj Turkcell adına konuşuyor; dijital.li, Turkcell'nın marka tabanındaki resmî alanlarından biri değil."
+          "Mesaj Turkcell adına konuşuyor; dijital.li, Turkcell'in marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -1361,7 +1361,7 @@
         "host": "www.garantibbvayatirim.com.tr",
         "gerekceler": [
           "Sayfa Garanti BBVA görünümünde ama www.garantibbvayatirim.com.tr Garanti BBVA'nın marka tabanındaki resmî alanlarından biri değil.",
-          "Sayfa cvv istiyor ama mesajda ödeme, iade ya da ödül sözü yok; mesajın söylediği iş bu veriyi gerektirmiyor."
+          "Sayfa CVV istiyor ama mesajda ödeme, iade ya da ödül sözü yok; mesajın söylediği iş bu veriyi gerektirmiyor."
         ]
       }
     ]
@@ -1854,7 +1854,7 @@
         "mesaj_id": "M0128",
         "host": "dijital.li",
         "gerekceler": [
-          "Mesaj Turkcell adına konuşuyor; dijital.li, Turkcell'nın marka tabanındaki resmî alanlarından biri değil."
+          "Mesaj Turkcell adına konuşuyor; dijital.li, Turkcell'in marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -1862,7 +1862,7 @@
         "mesaj_id": "M0130",
         "host": "dijital.li",
         "gerekceler": [
-          "Mesaj Turkcell adına konuşuyor; dijital.li, Turkcell'nın marka tabanındaki resmî alanlarından biri değil."
+          "Mesaj Turkcell adına konuşuyor; dijital.li, Turkcell'in marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -1870,7 +1870,7 @@
         "mesaj_id": "M0133",
         "host": "arabam.com",
         "gerekceler": [
-          "Sayfa sahibinden.com görünümünde ama www.arabam.com sahibinden.com'nın marka tabanındaki resmî alanlarından biri değil."
+          "Sayfa sahibinden.com görünümünde ama www.arabam.com sahibinden.com'un marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -1878,7 +1878,7 @@
         "mesaj_id": "M0135",
         "host": "www.findeks.com",
         "gerekceler": [
-          "Sayfa cvv istiyor ama mesajda ödeme, iade ya da ödül sözü yok; mesajın söylediği iş bu veriyi gerektirmiyor."
+          "Sayfa CVV istiyor ama mesajda ödeme, iade ya da ödül sözü yok; mesajın söylediği iş bu veriyi gerektirmiyor."
         ]
       },
       {
@@ -1886,7 +1886,7 @@
         "mesaj_id": "M0147",
         "host": "arabam.com",
         "gerekceler": [
-          "Sayfa sahibinden.com görünümünde ama www.arabam.com sahibinden.com'nın marka tabanındaki resmî alanlarından biri değil."
+          "Sayfa sahibinden.com görünümünde ama www.arabam.com sahibinden.com'un marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -1910,7 +1910,7 @@
         "mesaj_id": "M0183",
         "host": "www.akyatirim.com.tr",
         "gerekceler": [
-          "Sayfa Akbank görünümünde ama www.akyatirim.com.tr Akbank'nın marka tabanındaki resmî alanlarından biri değil."
+          "Sayfa Akbank görünümünde ama www.akyatirim.com.tr Akbank'ın marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -1926,9 +1926,9 @@
         "mesaj_id": "M0253",
         "host": "www.akyatirim.com.tr",
         "gerekceler": [
-          "Mesaj WhatsApp adına konuşuyor; www.akyatirim.com.tr, WhatsApp'nın marka tabanındaki resmî alanlarından biri değil.",
+          "Mesaj WhatsApp adına konuşuyor; www.akyatirim.com.tr, WhatsApp'ın marka tabanındaki resmî alanlarından biri değil.",
           "Mesaj WhatsApp adına konuşuyor ama sayfa Akbank görünümünde.",
-          "Sayfa Akbank görünümünde ama www.akyatirim.com.tr Akbank'nın marka tabanındaki resmî alanlarından biri değil."
+          "Sayfa Akbank görünümünde ama www.akyatirim.com.tr Akbank'ın marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -1944,7 +1944,7 @@
         "mesaj_id": "M0283",
         "host": "turkcell.li",
         "gerekceler": [
-          "Mesaj Turkcell adına konuşuyor; alan adı Turkcell adını taklit ediyor ama Turkcell'nın resmî alanı değil."
+          "Mesaj Turkcell adına konuşuyor; alan adı Turkcell adını taklit ediyor ama Turkcell'in resmî alanı değil."
         ]
       },
       {
@@ -1952,7 +1952,7 @@
         "mesaj_id": "M0293",
         "host": "mylifebox.com",
         "gerekceler": [
-          "Sayfa Turkcell görünümünde ama mylifebox.com Turkcell'nın marka tabanındaki resmî alanlarından biri değil."
+          "Sayfa Turkcell görünümünde ama mylifebox.com Turkcell'in marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -1960,7 +1960,7 @@
         "mesaj_id": "M0302",
         "host": "dijital.li",
         "gerekceler": [
-          "Mesaj Turkcell adına konuşuyor; dijital.li, Turkcell'nın marka tabanındaki resmî alanlarından biri değil."
+          "Mesaj Turkcell adına konuşuyor; dijital.li, Turkcell'in marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -1968,7 +1968,7 @@
         "mesaj_id": "M0303",
         "host": "yedas.com",
         "gerekceler": [
-          "Sayfa Yeşilırmak Elektrik (Çalık Enerji) görünümünde ama yedas.com Yeşilırmak Elektrik (Çalık Enerji)'nın marka tabanındaki resmî alanlarından biri değil."
+          "Sayfa Yeşilırmak Elektrik (Çalık Enerji) görünümünde ama yedas.com Yeşilırmak Elektrik'in marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -1976,8 +1976,8 @@
         "mesaj_id": "M0306",
         "host": "yepas.com",
         "gerekceler": [
-          "Mesaj Yeşilırmak Elektrik (Çalık Enerji) adına konuşuyor; alan adı Yeşilırmak Elektrik (Çalık Enerji) adını taklit ediyor ama Yeşilırmak Elektrik (Çalık Enerji)'nın resmî alanı değil.",
-          "Sayfa Yeşilırmak Elektrik (Çalık Enerji) görünümünde ama yepas.com Yeşilırmak Elektrik (Çalık Enerji)'nın marka tabanındaki resmî alanlarından biri değil."
+          "Mesaj Yeşilırmak Elektrik (Çalık Enerji) adına konuşuyor; alan adı Yeşilırmak Elektrik (Çalık Enerji) adını taklit ediyor ama Yeşilırmak Elektrik'in resmî alanı değil.",
+          "Sayfa Yeşilırmak Elektrik (Çalık Enerji) görünümünde ama yepas.com Yeşilırmak Elektrik'in marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -1994,7 +1994,7 @@
         "mesaj_id": "M0343",
         "host": "igs.otoyolas.com.tr",
         "gerekceler": [
-          "Sayfa HGS (Hızlı Geçiş Sistemi) görünümünde ama isletme.otoyolas.com.tr HGS (Hızlı Geçiş Sistemi)'nın marka tabanındaki resmî alanlarından biri değil."
+          "Sayfa HGS (Hızlı Geçiş Sistemi) görünümünde ama isletme.otoyolas.com.tr HGS'nin marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -2011,7 +2011,7 @@
         "mesaj_id": "M0444",
         "host": "turkcell.li",
         "gerekceler": [
-          "Mesaj Turkcell adına konuşuyor; alan adı Turkcell adını taklit ediyor ama Turkcell'nın resmî alanı değil."
+          "Mesaj Turkcell adına konuşuyor; alan adı Turkcell adını taklit ediyor ama Turkcell'in resmî alanı değil."
         ]
       },
       {
@@ -2019,7 +2019,7 @@
         "mesaj_id": "M0445",
         "host": "yedas.com",
         "gerekceler": [
-          "Sayfa Yeşilırmak Elektrik (Çalık Enerji) görünümünde ama yedas.com Yeşilırmak Elektrik (Çalık Enerji)'nın marka tabanındaki resmî alanlarından biri değil."
+          "Sayfa Yeşilırmak Elektrik (Çalık Enerji) görünümünde ama yedas.com Yeşilırmak Elektrik'in marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -2027,7 +2027,7 @@
         "mesaj_id": "M0470",
         "host": "igs.otoyolas.com.tr",
         "gerekceler": [
-          "Sayfa HGS (Hızlı Geçiş Sistemi) görünümünde ama isletme.otoyolas.com.tr HGS (Hızlı Geçiş Sistemi)'nın marka tabanındaki resmî alanlarından biri değil."
+          "Sayfa HGS (Hızlı Geçiş Sistemi) görünümünde ama isletme.otoyolas.com.tr HGS'nin marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -2035,7 +2035,7 @@
         "mesaj_id": "M0483",
         "host": "qnb.mn",
         "gerekceler": [
-          "Mesaj QNB Türkiye adına konuşuyor; alan adı QNB Türkiye adını taklit ediyor ama QNB Türkiye'nın resmî alanı değil."
+          "Mesaj QNB Türkiye adına konuşuyor; alan adı QNB Türkiye adını taklit ediyor ama QNB Türkiye'nin resmî alanı değil."
         ]
       },
       {
@@ -2043,7 +2043,7 @@
         "mesaj_id": "M0520",
         "host": "dijital.li",
         "gerekceler": [
-          "Mesaj Turkcell adına konuşuyor; dijital.li, Turkcell'nın marka tabanındaki resmî alanlarından biri değil."
+          "Mesaj Turkcell adına konuşuyor; dijital.li, Turkcell'in marka tabanındaki resmî alanlarından biri değil."
         ]
       },
       {
@@ -2052,7 +2052,7 @@
         "host": "www.garantibbvayatirim.com.tr",
         "gerekceler": [
           "Sayfa Garanti BBVA görünümünde ama www.garantibbvayatirim.com.tr Garanti BBVA'nın marka tabanındaki resmî alanlarından biri değil.",
-          "Sayfa cvv istiyor ama mesajda ödeme, iade ya da ödül sözü yok; mesajın söylediği iş bu veriyi gerektirmiyor."
+          "Sayfa CVV istiyor ama mesajda ödeme, iade ya da ödül sözü yok; mesajın söylediği iş bu veriyi gerektirmiyor."
         ]
       }
     ]

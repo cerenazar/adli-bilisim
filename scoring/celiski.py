@@ -97,6 +97,58 @@ def _ad(marka: str | None) -> str:
     return (marka_adi(marka) or marka) if marka else "?"
 
 
+# --- Türkçe ilgi eki (-ın/-in/-un/-ün): rapor cümleleri "Kargo'nın" gibi hatalı çıkmasın ---
+_UNLU = "aıoueiöü"
+_EK = {"a": "ın", "ı": "ın", "o": "un", "u": "un", "e": "in", "i": "in", "ö": "ün", "ü": "ün"}
+# Kısaltmalar harf harf okunur (PTT -> "te" -> PTT'nin); son harfin okunuşu:
+_HARF = {"A": "a", "B": "be", "C": "ce", "Ç": "çe", "D": "de", "E": "e", "F": "fe", "G": "ge", "Ğ": "ge", "H": "he",
+         "I": "ı", "İ": "i", "J": "je", "K": "ka", "L": "le", "M": "me", "N": "ne", "O": "o", "Ö": "ö", "P": "pe",
+         "Q": "kü", "R": "re", "S": "se", "Ş": "şe", "T": "te", "U": "u", "Ü": "ü", "V": "ve", "W": "ve", "X": "iks",
+         "Y": "ye", "Z": "ze"}
+_RAKAM = {"0": "sıfır", "1": "bir", "2": "iki", "3": "üç", "4": "dört", "5": "beş", "6": "altı", "7": "yedi",
+          "8": "sekiz", "9": "dokuz"}
+# Yazılışından farklı okunan adlar (kelime gibi okunan kısaltmalar, yabancı adlar): son sözcük -> ek
+_ISTISNA = {"UYAP": "ın", "AFAD": "ın", "BİM": "in", "TÜVTÜRK": "ün", "Binance": "in", "Superonline": "ın",
+            "Spotify": "ın", "Snapchat": "in", "eCommerce": "un"}
+
+
+def _kucuk(s: str) -> str:
+    return s.replace("I", "ı").replace("İ", "i").lower()
+
+
+def ilgi_eki(ad: str) -> str:
+    """'Yurtiçi Kargo' -> "Yurtiçi Kargo'nun", 'PTT' -> "PTT'nin", 'HGS (Hızlı Geçiş Sistemi)' -> "HGS'nin"."""
+    ad = ad.split(" (")[0].strip()
+    son = ad.split()[-1] if ad.split() else ad
+    if son in _ISTISNA:
+        return f"{ad}'{_ISTISNA[son]}"
+    if son[-1].isdigit():
+        okunus = _RAKAM[son[-1]]
+    elif len(son) > 1 and son.isupper():
+        okunus = _HARF.get(son[-1], _kucuk(son[-1]))
+    else:
+        okunus = _kucuk(son)
+    unlu = next((h for h in reversed(okunus) if h in _UNLU), "e")
+    return f"{ad}'{'n' if okunus[-1] in _UNLU else ''}{_EK[unlu]}"
+
+
+def _adin(marka: str | None) -> str:
+    return ilgi_eki(_ad(marka))
+
+
+# Hassas veri ve mesaj sinyali kodlarının rapordaki okunur adları (kanıt alanında kodlar kalır)
+VERI_ADI = {"sifre": "şifre", "tckn": "T.C. kimlik numarası", "kart": "kart numarası", "cvv": "CVV",
+            "sms_kodu": "SMS kodu", "iban": "IBAN", "son_kullanma": "son kullanma tarihi"}
+SINYAL_ADI = {"odeme_talebi": "ödeme talebi", "odul": "ödül vaadi", "bilgi_talebi": "bilgi talebi",
+              "tiklama_cagrisi": "tıklama çağrısı", "aciliyet": "aciliyet", "tehdit": "tehdit"}
+
+
+def _liste(kodlar, adlar: dict, sira=()) -> str:
+    kodlar = sorted(kodlar, key=lambda k: (list(sira).index(k) if k in sira else len(sira), k))
+    ogeler = [adlar.get(k, k.replace("_", " ")) for k in kodlar]
+    return ogeler[0] if len(ogeler) == 1 else ", ".join(ogeler[:-1]) + " ve " + ogeler[-1]
+
+
 def mesaj_url(u: dict, ua: url_modulu.UrlAnalizi) -> Iliski:
     iddia = u["message"].get("claimed_brand")
     if u["url"].get("kaynak") != "mesaj":
@@ -107,7 +159,7 @@ def mesaj_url(u: dict, ua: url_modulu.UrlAnalizi) -> Iliski:
     kanit = {"iddia": iddia, "host": ua.host, "resmi_marka": ua.resmi_marka, "alan_markasi": ua.alan_markasi}
     if ua.resmi_marka == iddia:
         return Iliski("mesaj_url", DESTEKLER, f"Mesaj {_ad(iddia)} adına konuşuyor ve bağlantı {ua.host}, "
-                      f"{_ad(iddia)}'nın marka tabanındaki resmî alanında.", kanit)
+                      f"{_adin(iddia)} marka tabanındaki resmî alanında.", kanit)
     if ua.resmi_marka:
         return Iliski("mesaj_url", CELISIR, f"Mesaj {_ad(iddia)} adına konuşuyor ama bağlantı {ua.host} başka bir "
                       f"kurumun ({_ad(ua.resmi_marka)}) resmî alanında.", kanit)
@@ -118,11 +170,11 @@ def mesaj_url(u: dict, ua: url_modulu.UrlAnalizi) -> Iliski:
         return Iliski("mesaj_url", BILINMIYOR, f"{ua.host} bilinen meşru bir alan, ama marka tabanında "
                       f"{_ad(iddia)} ile bağı kayıtlı değil.", kanit)
     if ua.alan_markasi == iddia:
-        neden = f"alan adı {_ad(iddia)} adını taklit ediyor ama {_ad(iddia)}'nın resmî alanı değil"
+        neden = f"alan adı {_ad(iddia)} adını taklit ediyor ama {_adin(iddia)} resmî alanı değil"
     elif ua.alan_markasi:
         neden = f"alan adı başka bir kurumu ({_ad(ua.alan_markasi)}) çağrıştırıyor"
     else:
-        neden = f"{ua.host}, {_ad(iddia)}'nın marka tabanındaki resmî alanlarından biri değil"
+        neden = f"{ua.host}, {_adin(iddia)} marka tabanındaki resmî alanlarından biri değil"
     return Iliski("mesaj_url", CELISIR, f"Mesaj {_ad(iddia)} adına konuşuyor; {neden}.", kanit)
 
 
@@ -163,9 +215,9 @@ def url_sayfa(u: dict, ua: url_modulu.UrlAnalizi, bilgi: dict | None = None) -> 
         yer = ua
     kanit = {"sayfa_markasi": sm, "host": yer.host, "ilk_host": ua.host, "resmi_marka": yer.resmi_marka}
     if yer.resmi_marka == sm:
-        return Iliski("url_sayfa", DESTEKLER, f"Sayfa {_ad(sm)} görünümünde ve {yer.host}, {_ad(sm)}'nın resmî "
+        return Iliski("url_sayfa", DESTEKLER, f"Sayfa {_ad(sm)} görünümünde ve {yer.host}, {_adin(sm)} resmî "
                       "alanında.", kanit)
-    return Iliski("url_sayfa", CELISIR, f"Sayfa {_ad(sm)} görünümünde ama {yer.host} {_ad(sm)}'nın marka "
+    return Iliski("url_sayfa", CELISIR, f"Sayfa {_ad(sm)} görünümünde ama {yer.host} {_adin(sm)} marka "
                   "tabanındaki resmî alanlarından biri değil.", kanit)
 
 
@@ -187,13 +239,13 @@ def niyet_veri(u: dict) -> Iliski:
         elif celiski_verir:
             aciklanmayan.append(grup)
     if aciklanmayan:
-        veri = ", ".join(sorted(istenen & set().union(*(VERI_GRUPLARI[g][0] for g in aciklanmayan))))
+        veri = _liste(istenen & set().union(*(VERI_GRUPLARI[g][0] for g in aciklanmayan)), VERI_ADI, HASSAS)
         return Iliski("niyet_veri", CELISIR, f"Sayfa {veri} istiyor ama mesajda ödeme, iade ya da ödül sözü yok; "
                       "mesajın söylediği iş bu veriyi gerektirmiyor.", kanit)
     if aciklanan:
-        return Iliski("niyet_veri", DESTEKLER, f"Sayfanın istediği veri ({', '.join(sorted(istenen))}) mesajın "
-                      f"istediği eylemle uyumlu ({', '.join(sorted(sinyaller))}).", kanit)
-    return Iliski("niyet_veri", BILINMIYOR, f"Sayfa giriş bilgisi ({', '.join(sorted(istenen))}) istiyor; mesaj "
+        return Iliski("niyet_veri", DESTEKLER, f"Sayfanın istediği veri ({_liste(istenen, VERI_ADI, HASSAS)}) mesajın "
+                      f"istediği eylemle uyumlu ({_liste(sinyaller, SINYAL_ADI)}).", kanit)
+    return Iliski("niyet_veri", BILINMIYOR, f"Sayfa giriş bilgisi ({_liste(istenen, VERI_ADI, HASSAS)}) istiyor; mesaj "
                   "bir eylem istemiyor. Bu tek başına çelişki sayılmaz.", kanit)
 
 
@@ -222,7 +274,7 @@ def yonlendirme(u: dict, bilgi: dict | None) -> Iliski:
         return Iliski("yonlendirme", DESTEKLER, f"Bağlantı kendi alanında kaldı ({b.host}).", kanit)
     markalar = {m for m in (u["message"].get("claimed_brand"), u["page"].get("page_brand")) if m}
     if b.resmi_marka and b.resmi_marka in markalar:
-        return Iliski("yonlendirme", DESTEKLER, f"Bağlantı {a.host} adresinden {_ad(b.resmi_marka)}'nın resmî "
+        return Iliski("yonlendirme", DESTEKLER, f"Bağlantı {a.host} adresinden {_adin(b.resmi_marka)} resmî "
                       f"alanına ({b.host}) yönlendirdi.", kanit)
     return Iliski("yonlendirme", CELISIR, f"Bağlantı {a.host} adresinden başka bir alana ({b.host}) "
                   "yönlendirdi.", kanit)
